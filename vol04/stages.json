@@ -1,0 +1,1290 @@
+[
+  {
+    "id": 1,
+    "level": "Gentle",
+    "title": "Along the River",
+    "discussion": "What do you like to hear as you walk?",
+    "rest": [
+      {
+        "id": 3,
+        "label": "Tree shade"
+      },
+      {
+        "id": 4,
+        "label": "Sunny bench"
+      }
+    ],
+    "visit": [
+      {
+        "id": 2,
+        "label": "Lakeshore walk"
+      },
+      {
+        "id": 1,
+        "label": "River walk"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Ruth",
+        "text": "I’d like to sit in the shade of a tree.",
+        "require": 3
+      },
+      {
+        "kind": "visit",
+        "speaker": "Tom",
+        "text": "Let’s follow the river for a while.",
+        "require": 1
+      }
+    ],
+    "hint": "Start with the branches. Then look for moving water.",
+    "answer": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "level": "Gentle",
+    "title": "Saturday Sounds",
+    "discussion": "Which song would you ask the musicians to play?",
+    "rest": [
+      {
+        "id": 15,
+        "label": "Lake gazebo"
+      },
+      {
+        "id": 4,
+        "label": "Sunny bench"
+      }
+    ],
+    "visit": [
+      {
+        "id": 5,
+        "label": "Outdoor band"
+      },
+      {
+        "id": 6,
+        "label": "Solo guitar"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Alma",
+        "text": "I’d enjoy a bench in the sunshine.",
+        "require": 4
+      },
+      {
+        "kind": "visit",
+        "speaker": "Ben",
+        "text": "I’d love to hear a whole band.",
+        "require": 5
+      }
+    ],
+    "hint": "Look for the sun over a seat and several people playing together.",
+    "answer": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": 3,
+    "level": "Gentle",
+    "title": "Market Morning",
+    "discussion": "What might you bring home from the market?",
+    "rest": [
+      {
+        "id": 21,
+        "label": "Picnic"
+      },
+      {
+        "id": 22,
+        "label": "Tea shop"
+      }
+    ],
+    "visit": [
+      {
+        "id": 7,
+        "label": "Teacup stall"
+      },
+      {
+        "id": 8,
+        "label": "Book stall"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Jo",
+        "text": "How about a pot of tea at the shop?",
+        "require": 22
+      },
+      {
+        "kind": "visit",
+        "speaker": "Ray",
+        "text": "I hope to find an old paperback.",
+        "require": 8
+      }
+    ],
+    "hint": "Find the shop shaped like a teapot. Then look for shelves of books.",
+    "answer": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": 4,
+    "level": "Gentle",
+    "title": "A Treat to Share",
+    "discussion": "What would you split with a friend?",
+    "rest": [
+      {
+        "id": 16,
+        "label": "Café terrace"
+      },
+      {
+        "id": 3,
+        "label": "Tree shade"
+      }
+    ],
+    "visit": [
+      {
+        "id": 9,
+        "label": "Bakery"
+      },
+      {
+        "id": 10,
+        "label": "Fruit market"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Dan",
+        "text": "I’d like a table at the café.",
+        "require": 16
+      },
+      {
+        "kind": "visit",
+        "speaker": "May",
+        "text": "Could we pick up a loaf of bread?",
+        "require": 9
+      }
+    ],
+    "hint": "Find an umbrella over a table and a croissant above a door.",
+    "answer": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 5,
+    "level": "Gentle",
+    "title": "Among the Flowers",
+    "discussion": "Is there a flower you always stop to look at?",
+    "rest": [
+      {
+        "id": 22,
+        "label": "Tea shop"
+      },
+      {
+        "id": 15,
+        "label": "Lake gazebo"
+      }
+    ],
+    "visit": [
+      {
+        "id": 11,
+        "label": "Garden path"
+      },
+      {
+        "id": 12,
+        "label": "Plant shop"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Iris",
+        "text": "A seat in the gazebo would suit me.",
+        "require": 15
+      },
+      {
+        "kind": "visit",
+        "speaker": "Nell",
+        "text": "I’d love a stroll down the garden path.",
+        "require": 11
+      }
+    ],
+    "hint": "Look for an open shelter by the lake and a path under a flower arch.",
+    "answer": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": 6,
+    "level": "Gentle",
+    "title": "The Long Way Home",
+    "discussion": "Where might you stop to take a picture?",
+    "rest": [
+      {
+        "id": 21,
+        "label": "Picnic"
+      },
+      {
+        "id": 4,
+        "label": "Sunny bench"
+      }
+    ],
+    "visit": [
+      {
+        "id": 13,
+        "label": "Wooden bridge"
+      },
+      {
+        "id": 14,
+        "label": "Stone lane"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Ed",
+        "text": "Let’s unpack a picnic for lunch.",
+        "require": 21
+      },
+      {
+        "kind": "visit",
+        "speaker": "Cal",
+        "text": "I’d love to cross a wooden bridge.",
+        "require": 13
+      }
+    ],
+    "hint": "Find a basket of food, then look for wooden railings.",
+    "answer": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 7,
+    "level": "Gentle",
+    "title": "An Afternoon Show",
+    "discussion": "What would you like to see up close?",
+    "rest": [
+      {
+        "id": 3,
+        "label": "Tree shade"
+      },
+      {
+        "id": 16,
+        "label": "Café terrace"
+      }
+    ],
+    "visit": [
+      {
+        "id": 20,
+        "label": "Landscape show"
+      },
+      {
+        "id": 19,
+        "label": "Pottery show"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Grace",
+        "text": "Can we spread a blanket under that tree?",
+        "require": 3
+      },
+      {
+        "kind": "visit",
+        "speaker": "Sam",
+        "text": "I’d like a good look at the pottery.",
+        "require": 19
+      }
+    ],
+    "hint": "Choose the tree first. Then look for a vase on display.",
+    "answer": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 8,
+    "level": "Gentle",
+    "title": "As the Lights Come On",
+    "discussion": "What makes a place inviting after supper?",
+    "rest": [
+      {
+        "id": 21,
+        "label": "Picnic"
+      },
+      {
+        "id": 18,
+        "label": "Bus stop"
+      }
+    ],
+    "visit": [
+      {
+        "id": 23,
+        "label": "Sunset wharf"
+      },
+      {
+        "id": 24,
+        "label": "Evening square"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Lou",
+        "text": "Let’s sit at the bus stop for a bit.",
+        "require": 18
+      },
+      {
+        "kind": "visit",
+        "speaker": "Jean",
+        "text": "I’d like to see the square after dark.",
+        "require": 24
+      }
+    ],
+    "hint": "Find the bus sign, then the moon above a fountain.",
+    "answer": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": 9,
+    "level": "Steady",
+    "title": "A View of the Lake",
+    "discussion": "Where would you linger if you had all afternoon?",
+    "rest": [
+      {
+        "id": 15,
+        "label": "Lake gazebo"
+      },
+      {
+        "id": 4,
+        "label": "Sunny bench"
+      },
+      {
+        "id": 16,
+        "label": "Café terrace"
+      }
+    ],
+    "visit": [
+      {
+        "id": 1,
+        "label": "River walk"
+      },
+      {
+        "id": 13,
+        "label": "Wooden bridge"
+      },
+      {
+        "id": 2,
+        "label": "Lakeshore walk"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Tom",
+        "text": "Let’s head for the little roofed pavilion by the water.",
+        "require": 15
+      },
+      {
+        "kind": "visit",
+        "speaker": "Ruth",
+        "text": "I’d like to walk along the shore of a lake.",
+        "require": 2
+      }
+    ],
+    "hint": "Find the gazebo, then look for a lake with mountains behind it.",
+    "answer": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": 10,
+    "level": "Steady",
+    "title": "One More Song",
+    "discussion": "What kind of music makes you want to stay?",
+    "rest": [
+      {
+        "id": 18,
+        "label": "Bus stop"
+      },
+      {
+        "id": 21,
+        "label": "Picnic"
+      },
+      {
+        "id": 16,
+        "label": "Café terrace"
+      }
+    ],
+    "visit": [
+      {
+        "id": 6,
+        "label": "Solo guitar"
+      },
+      {
+        "id": 24,
+        "label": "Evening square"
+      },
+      {
+        "id": 5,
+        "label": "Outdoor band"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Ben",
+        "text": "A little table under an umbrella sounds good.",
+        "require": 16
+      },
+      {
+        "kind": "visit",
+        "speaker": "Alma",
+        "text": "I’m hoping to hear a solo guitarist.",
+        "require": 6
+      }
+    ],
+    "hint": "Find the outdoor café, then the single guitar beside its case.",
+    "answer": [
+      2,
+      0
+    ]
+  },
+  {
+    "id": 11,
+    "level": "Steady",
+    "title": "A Place at My Table",
+    "discussion": "What small treasure would catch your eye?",
+    "rest": [
+      {
+        "id": 22,
+        "label": "Tea shop"
+      },
+      {
+        "id": 4,
+        "label": "Sunny bench"
+      },
+      {
+        "id": 3,
+        "label": "Tree shade"
+      }
+    ],
+    "visit": [
+      {
+        "id": 8,
+        "label": "Book stall"
+      },
+      {
+        "id": 7,
+        "label": "Teacup stall"
+      },
+      {
+        "id": 19,
+        "label": "Pottery show"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Ray",
+        "text": "I want a sunny seat out in the open.",
+        "require": 4
+      },
+      {
+        "kind": "visit",
+        "speaker": "Jo",
+        "text": "I’m looking for a secondhand cup with a saucer.",
+        "require": 7
+      }
+    ],
+    "hint": "Find a bench in full sun, then a market stall with matching cups.",
+    "answer": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": 12,
+    "level": "Steady",
+    "title": "Fresh from the Farm",
+    "discussion": "What would you put in a picnic basket?",
+    "rest": [
+      {
+        "id": 21,
+        "label": "Picnic"
+      },
+      {
+        "id": 15,
+        "label": "Lake gazebo"
+      },
+      {
+        "id": 16,
+        "label": "Café terrace"
+      }
+    ],
+    "visit": [
+      {
+        "id": 10,
+        "label": "Fruit market"
+      },
+      {
+        "id": 12,
+        "label": "Plant shop"
+      },
+      {
+        "id": 9,
+        "label": "Bakery"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "May",
+        "text": "We packed lunch. Let’s open our basket.",
+        "require": 21
+      },
+      {
+        "kind": "visit",
+        "speaker": "Dan",
+        "text": "I’d like to buy some fruit to take along.",
+        "require": 10
+      }
+    ],
+    "hint": "Look for a basket with a handle and a vendor handing over an apple.",
+    "answer": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": 13,
+    "level": "Steady",
+    "title": "A Little Greenery",
+    "discussion": "Which plant would you put by a kitchen window?",
+    "rest": [
+      {
+        "id": 3,
+        "label": "Tree shade"
+      },
+      {
+        "id": 18,
+        "label": "Bus stop"
+      },
+      {
+        "id": 22,
+        "label": "Tea shop"
+      }
+    ],
+    "visit": [
+      {
+        "id": 14,
+        "label": "Stone lane"
+      },
+      {
+        "id": 12,
+        "label": "Plant shop"
+      },
+      {
+        "id": 11,
+        "label": "Garden path"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Nell",
+        "text": "A hot drink in the little teapot shop would hit the spot.",
+        "require": 22
+      },
+      {
+        "kind": "visit",
+        "speaker": "Iris",
+        "text": "I’d love to buy a plant for my windowsill.",
+        "require": 12
+      }
+    ],
+    "hint": "Look for a spout above a shop, then pots for sale.",
+    "answer": [
+      2,
+      1
+    ]
+  },
+  {
+    "id": 14,
+    "level": "Steady",
+    "title": "Around the Bend",
+    "discussion": "Which route would you take on a cool morning?",
+    "rest": [
+      {
+        "id": 15,
+        "label": "Lake gazebo"
+      },
+      {
+        "id": 3,
+        "label": "Tree shade"
+      },
+      {
+        "id": 4,
+        "label": "Sunny bench"
+      }
+    ],
+    "visit": [
+      {
+        "id": 14,
+        "label": "Stone lane"
+      },
+      {
+        "id": 1,
+        "label": "River walk"
+      },
+      {
+        "id": 13,
+        "label": "Wooden bridge"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Cal",
+        "text": "I’d like a patch of shade under leafy branches.",
+        "require": 3
+      },
+      {
+        "kind": "visit",
+        "speaker": "Ed",
+        "text": "Let’s take the lane between two stone walls.",
+        "require": 14
+      }
+    ],
+    "hint": "Look for a tree on its own, then the narrow lane beside a cottage.",
+    "answer": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": 15,
+    "level": "Steady",
+    "title": "The Gallery Bench",
+    "discussion": "What would you hang on your wall?",
+    "rest": [
+      {
+        "id": 22,
+        "label": "Tea shop"
+      },
+      {
+        "id": 16,
+        "label": "Café terrace"
+      },
+      {
+        "id": 18,
+        "label": "Bus stop"
+      }
+    ],
+    "visit": [
+      {
+        "id": 19,
+        "label": "Pottery show"
+      },
+      {
+        "id": 8,
+        "label": "Book stall"
+      },
+      {
+        "id": 20,
+        "label": "Landscape show"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Sam",
+        "text": "Can we wait on the bench by the bus sign?",
+        "require": 18
+      },
+      {
+        "kind": "visit",
+        "speaker": "Grace",
+        "text": "I’d like to see a painting of mountains.",
+        "require": 20
+      }
+    ],
+    "hint": "Find the bus shelter, then the picture in a large frame.",
+    "answer": [
+      2,
+      2
+    ]
+  },
+  {
+    "id": 16,
+    "level": "Steady",
+    "title": "In Time for the Train",
+    "discussion": "What would you watch while waiting for a friend?",
+    "rest": [
+      {
+        "id": 4,
+        "label": "Sunny bench"
+      },
+      {
+        "id": 18,
+        "label": "Bus stop"
+      },
+      {
+        "id": 21,
+        "label": "Picnic"
+      }
+    ],
+    "visit": [
+      {
+        "id": 23,
+        "label": "Sunset wharf"
+      },
+      {
+        "id": 17,
+        "label": "Station square"
+      },
+      {
+        "id": 24,
+        "label": "Evening square"
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Jean",
+        "text": "My coat is warm enough for a bench in the sun.",
+        "require": 4
+      },
+      {
+        "kind": "visit",
+        "speaker": "Lou",
+        "text": "Let’s meet the afternoon train in the square.",
+        "require": 17
+      }
+    ],
+    "hint": "Look for a sunny seat, then a train beside a station.",
+    "answer": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 17,
+    "level": "Stretch",
+    "title": "Under the Evening Sky",
+    "discussion": "Where would you like to be as daylight fades?",
+    "rest": [
+      {
+        "id": 3,
+        "label": "Tree shade",
+        "street": "Birch St."
+      },
+      {
+        "id": 15,
+        "label": "Lake gazebo",
+        "street": "Elm St."
+      },
+      {
+        "id": 16,
+        "label": "Café terrace",
+        "street": "Park St."
+      }
+    ],
+    "visit": [
+      {
+        "id": 6,
+        "label": "Solo guitar",
+        "street": "Birch St."
+      },
+      {
+        "id": 24,
+        "label": "Evening square",
+        "street": "Park St."
+      },
+      {
+        "id": 23,
+        "label": "Sunset wharf",
+        "street": "Elm St."
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Ruth",
+        "text": "The café is too busy for me today.",
+        "exclude": 16
+      },
+      {
+        "kind": "visit",
+        "speaker": "Tom",
+        "text": "Let’s skip the guitar music this time.",
+        "exclude": 6
+      },
+      {
+        "kind": "street",
+        "text": "Keep both stops on the same street."
+      }
+    ],
+    "hint": "Set aside the café and the guitar. Which street still has both kinds of stops?",
+    "answer": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": 18,
+    "level": "Stretch",
+    "title": "On the Way to Town",
+    "discussion": "How do you like to start a trip into town?",
+    "rest": [
+      {
+        "id": 18,
+        "label": "Bus stop",
+        "street": "Hill St."
+      },
+      {
+        "id": 22,
+        "label": "Tea shop",
+        "street": "Ash St."
+      },
+      {
+        "id": 4,
+        "label": "Sunny bench",
+        "street": "Bay St."
+      }
+    ],
+    "visit": [
+      {
+        "id": 14,
+        "label": "Stone lane",
+        "street": "Bay St."
+      },
+      {
+        "id": 17,
+        "label": "Station square",
+        "street": "Hill St."
+      },
+      {
+        "id": 13,
+        "label": "Wooden bridge",
+        "street": "Ash St."
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Alma",
+        "text": "That sunny bench is a little too bright.",
+        "exclude": 4
+      },
+      {
+        "kind": "visit",
+        "speaker": "Ben",
+        "text": "We crossed the wooden bridge yesterday. Let’s try something else.",
+        "exclude": 13
+      },
+      {
+        "kind": "street",
+        "text": "Keep both stops on the same street."
+      }
+    ],
+    "hint": "Leave out the sunny bench and the bridge. Compare the remaining street names.",
+    "answer": [
+      0,
+      1
+    ]
+  },
+  {
+    "id": 19,
+    "level": "Stretch",
+    "title": "A New Recipe",
+    "discussion": "What dish would you make for a Saturday lunch?",
+    "rest": [
+      {
+        "id": 3,
+        "label": "Tree shade",
+        "street": "Ash St."
+      },
+      {
+        "id": 16,
+        "label": "Café terrace",
+        "street": "Birch St."
+      },
+      {
+        "id": 21,
+        "label": "Picnic",
+        "street": "Main St."
+      }
+    ],
+    "visit": [
+      {
+        "id": 9,
+        "label": "Bakery",
+        "street": "Main St."
+      },
+      {
+        "id": 10,
+        "label": "Fruit market",
+        "street": "Birch St."
+      },
+      {
+        "id": 8,
+        "label": "Book stall",
+        "street": "Ash St."
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Jo",
+        "text": "The grass under the tree is still wet. Let’s sit elsewhere.",
+        "exclude": 3
+      },
+      {
+        "kind": "visit",
+        "speaker": "Ray",
+        "text": "We already bought our fruit for the week. Let’s skip that stall.",
+        "exclude": 10
+      },
+      {
+        "kind": "street",
+        "text": "Keep both stops on the same street."
+      }
+    ],
+    "hint": "Cross off the tree and the fruit market in your mind. Look for a street in both rows.",
+    "answer": [
+      2,
+      0
+    ]
+  },
+  {
+    "id": 20,
+    "level": "Stretch",
+    "title": "A Garden Detour",
+    "discussion": "What would make you stop on a walk through town?",
+    "rest": [
+      {
+        "id": 15,
+        "label": "Lake gazebo",
+        "street": "Lake St."
+      },
+      {
+        "id": 4,
+        "label": "Sunny bench",
+        "street": "Main St."
+      },
+      {
+        "id": 18,
+        "label": "Bus stop",
+        "street": "Elm St."
+      }
+    ],
+    "visit": [
+      {
+        "id": 1,
+        "label": "River walk",
+        "street": "Lake St."
+      },
+      {
+        "id": 11,
+        "label": "Garden path",
+        "street": "Main St."
+      },
+      {
+        "id": 12,
+        "label": "Plant shop",
+        "street": "Elm St."
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Dan",
+        "text": "I’d like to stay away from the bus stop.",
+        "exclude": 18
+      },
+      {
+        "kind": "visit",
+        "speaker": "May",
+        "text": "The river walk is muddy. Let’s go another way.",
+        "exclude": 1
+      },
+      {
+        "kind": "street",
+        "text": "Keep both stops on the same street."
+      }
+    ],
+    "hint": "Ignore the bus stop and the river. Look for a street that still works twice.",
+    "answer": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": 21,
+    "level": "Stretch",
+    "title": "Something Hand Painted",
+    "discussion": "What patterns would you like to see on a vase?",
+    "rest": [
+      {
+        "id": 22,
+        "label": "Tea shop",
+        "street": "Main St."
+      },
+      {
+        "id": 21,
+        "label": "Picnic",
+        "street": "Elm St."
+      },
+      {
+        "id": 16,
+        "label": "Café terrace",
+        "street": "Ash St."
+      }
+    ],
+    "visit": [
+      {
+        "id": 7,
+        "label": "Teacup stall",
+        "street": "Ash St."
+      },
+      {
+        "id": 20,
+        "label": "Landscape show",
+        "street": "Elm St."
+      },
+      {
+        "id": 19,
+        "label": "Pottery show",
+        "street": "Main St."
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Iris",
+        "text": "We ate at the café yesterday. Let’s give it a miss.",
+        "exclude": 16
+      },
+      {
+        "kind": "visit",
+        "speaker": "Nell",
+        "text": "I’ve seen the landscape show. I’d like something different.",
+        "exclude": 20
+      },
+      {
+        "kind": "street",
+        "text": "Keep both stops on the same street."
+      }
+    ],
+    "hint": "Leave out the café and the landscape show. Check the street names on the other cards.",
+    "answer": [
+      0,
+      2
+    ]
+  },
+  {
+    "id": 22,
+    "level": "Stretch",
+    "title": "Past the Bandstand",
+    "discussion": "Which sound or smell would draw you down a side street?",
+    "rest": [
+      {
+        "id": 18,
+        "label": "Bus stop",
+        "street": "Hill St."
+      },
+      {
+        "id": 3,
+        "label": "Tree shade",
+        "street": "Ash St."
+      },
+      {
+        "id": 22,
+        "label": "Tea shop",
+        "street": "Birch St."
+      }
+    ],
+    "visit": [
+      {
+        "id": 5,
+        "label": "Outdoor band",
+        "street": "Ash St."
+      },
+      {
+        "id": 6,
+        "label": "Solo guitar",
+        "street": "Birch St."
+      },
+      {
+        "id": 9,
+        "label": "Bakery",
+        "street": "Hill St."
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Ed",
+        "text": "I’d rather save the tea shop for Sunday.",
+        "exclude": 22
+      },
+      {
+        "kind": "visit",
+        "speaker": "Cal",
+        "text": "I’ve already been to the bakery today. Let’s pass it by.",
+        "exclude": 9
+      },
+      {
+        "kind": "street",
+        "text": "Keep both stops on the same street."
+      }
+    ],
+    "hint": "Take the tea shop and bakery off the list. Which street is left in both rows?",
+    "answer": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": 23,
+    "level": "Stretch",
+    "title": "A Spot to Browse",
+    "discussion": "What would you spend a little extra time browsing?",
+    "rest": [
+      {
+        "id": 15,
+        "label": "Lake gazebo",
+        "street": "Ash St."
+      },
+      {
+        "id": 4,
+        "label": "Sunny bench",
+        "street": "Main St."
+      },
+      {
+        "id": 16,
+        "label": "Café terrace",
+        "street": "Park St."
+      }
+    ],
+    "visit": [
+      {
+        "id": 12,
+        "label": "Plant shop",
+        "street": "Main St."
+      },
+      {
+        "id": 10,
+        "label": "Fruit market",
+        "street": "Ash St."
+      },
+      {
+        "id": 8,
+        "label": "Book stall",
+        "street": "Park St."
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Grace",
+        "text": "The gazebo is booked for a wedding. We’ll need a different spot.",
+        "exclude": 15
+      },
+      {
+        "kind": "visit",
+        "speaker": "Sam",
+        "text": "I have all the plants I need. Let’s skip the plant shop.",
+        "exclude": 12
+      },
+      {
+        "kind": "street",
+        "text": "Keep both stops on the same street."
+      }
+    ],
+    "hint": "Leave the gazebo and plant shop out. Check which street has two choices left.",
+    "answer": [
+      2,
+      2
+    ]
+  },
+  {
+    "id": 24,
+    "level": "Stretch",
+    "title": "Our Last Stop",
+    "discussion": "Where would you like to end a day together?",
+    "rest": [
+      {
+        "id": 21,
+        "label": "Picnic",
+        "street": "Ash St."
+      },
+      {
+        "id": 3,
+        "label": "Tree shade",
+        "street": "Main St."
+      },
+      {
+        "id": 22,
+        "label": "Tea shop",
+        "street": "Elm St."
+      }
+    ],
+    "visit": [
+      {
+        "id": 24,
+        "label": "Evening square",
+        "street": "Ash St."
+      },
+      {
+        "id": 17,
+        "label": "Station square",
+        "street": "Elm St."
+      },
+      {
+        "id": 23,
+        "label": "Sunset wharf",
+        "street": "Main St."
+      }
+    ],
+    "clues": [
+      {
+        "kind": "rest",
+        "speaker": "Lou",
+        "text": "They’re pruning the shade tree today. Let’s avoid it.",
+        "exclude": 3
+      },
+      {
+        "kind": "visit",
+        "speaker": "Jean",
+        "text": "We have no reason to go to the station today. Let’s stay away.",
+        "exclude": 17
+      },
+      {
+        "kind": "street",
+        "text": "Keep both stops on the same street."
+      }
+    ],
+    "hint": "Set aside the tree and station. Find the street that still offers both a rest and a visit.",
+    "answer": [
+      0,
+      0
+    ]
+  }
+]
