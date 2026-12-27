@@ -1,0 +1,882 @@
+[
+  {
+    "id": 1,
+    "level": "Gentle",
+    "title": "A new face",
+    "illustration": "t01",
+    "greeting": "Morning! I just moved into the house with the blue steps.",
+    "goal": "Welcome your neighbor to the block.",
+    "requirements": [
+      "welcome"
+    ],
+    "choices": [
+      {
+        "text": "That shade of blue looks great.",
+        "details": [
+          "compliment"
+        ],
+        "note": "That’s a compliment about the paint."
+      },
+      {
+        "text": "Welcome to the block! I’m glad you’re here.",
+        "details": [
+          "welcome"
+        ],
+        "note": "You gave a newcomer a warm welcome."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 2,
+    "level": "Gentle",
+    "title": "Room on the swing",
+    "illustration": "t03",
+    "greeting": "Hey there! Mind if I join you on the swing?",
+    "goal": "Invite your neighbor to sit down.",
+    "requirements": [
+      "invite"
+    ],
+    "choices": [
+      {
+        "text": "Come on up. I’ll scoot over.",
+        "details": [
+          "invite"
+        ],
+        "note": "Scooting over makes room for someone else."
+      },
+      {
+        "text": "I’m on my way out, actually.",
+        "details": [
+          "leave"
+        ],
+        "note": "You’re about to go. Try offering a seat."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 3,
+    "level": "Gentle",
+    "title": "Down the walk",
+    "illustration": "t05",
+    "greeting": "Good to see you! How was your walk?",
+    "goal": "Say what you saw along the way.",
+    "requirements": [
+      "sighting"
+    ],
+    "choices": [
+      {
+        "text": "I’m heading out again after lunch.",
+        "details": [
+          "plan"
+        ],
+        "note": "That’s a plan for later."
+      },
+      {
+        "text": "Lovely. I saw a heron by the creek.",
+        "details": [
+          "sighting"
+        ],
+        "note": "The heron gives your neighbor a picture of the walk."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 4,
+    "level": "Gentle",
+    "title": "An extra slice",
+    "illustration": "t04",
+    "greeting": "Hello, stranger! Want a slice of peach pie?",
+    "goal": "Turn down the offer kindly.",
+    "requirements": [
+      "decline"
+    ],
+    "choices": [
+      {
+        "text": "No thanks, I’m still full from lunch.",
+        "details": [
+          "decline"
+        ],
+        "note": "You said no and gave a friendly reason."
+      },
+      {
+        "text": "Just a sliver, please.",
+        "details": [
+          "accept"
+        ],
+        "note": "A sliver is still a piece of pie."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 5,
+    "level": "Gentle",
+    "title": "The evening visitor",
+    "illustration": "t08",
+    "greeting": "Evening! Thanks for leaving the porch light on.",
+    "goal": "Ask about the trip over.",
+    "requirements": [
+      "journey"
+    ],
+    "choices": [
+      {
+        "text": "Was the drive all right in that rain?",
+        "details": [
+          "journey"
+        ],
+        "note": "You asked how the drive went."
+      },
+      {
+        "text": "I put in a new bulb yesterday.",
+        "details": [
+          "light"
+        ],
+        "note": "That explains the light."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 6,
+    "level": "Gentle",
+    "title": "A late bloom",
+    "illustration": "t11",
+    "greeting": "Hi there! Look what finally opened by the arch.",
+    "goal": "Compliment the flowers.",
+    "requirements": [
+      "praise"
+    ],
+    "choices": [
+      {
+        "text": "How long have you had that rosebush?",
+        "details": [
+          "age"
+        ],
+        "note": "That asks about the age of the plant."
+      },
+      {
+        "text": "Those roses are gorgeous!",
+        "details": [
+          "praise"
+        ],
+        "note": "You let your neighbor know you like the roses."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 7,
+    "level": "Gentle",
+    "title": "Off we go",
+    "illustration": "t20",
+    "greeting": "Well, I’m off. My ride’s here!",
+    "goal": "Wish your guest a good trip.",
+    "requirements": [
+      "farewell"
+    ],
+    "choices": [
+      {
+        "text": "Do you have time for another cup?",
+        "details": [
+          "stay"
+        ],
+        "note": "Another cup would extend the visit."
+      },
+      {
+        "text": "Have a good ride home!",
+        "details": [
+          "farewell"
+        ],
+        "note": "You sent your guest off with a kind wish."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 8,
+    "level": "Gentle",
+    "title": "Soup at the door",
+    "illustration": "t18",
+    "greeting": "Hello! I brought you a bowl of soup.",
+    "goal": "Offer something in return.",
+    "requirements": [
+      "give"
+    ],
+    "choices": [
+      {
+        "text": "Can I send you home with some biscuits?",
+        "details": [
+          "give"
+        ],
+        "note": "The biscuits are something you can give back."
+      },
+      {
+        "text": "It smells just like my dad’s soup.",
+        "details": [
+          "recollection"
+        ],
+        "note": "You shared a fond thought about the soup."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 9,
+    "level": "Steady",
+    "title": "At the latch",
+    "illustration": "t02",
+    "greeting": "Hi! Should I leave the gate open for you?",
+    "goal": "Ask your neighbor to shut the gate and mention the dog.",
+    "requirements": [
+      "close",
+      "dog"
+    ],
+    "choices": [
+      {
+        "text": "Yes, please. The dog’s inside.",
+        "details": [
+          "open",
+          "dog"
+        ],
+        "note": "You mentioned the dog but left the gate open."
+      },
+      {
+        "text": "Please shut it. The latch is a little stiff.",
+        "details": [
+          "close",
+          "latch"
+        ],
+        "note": "That closes the gate. What about the dog?"
+      },
+      {
+        "text": "Please pull it shut. Our dog’s out here.",
+        "details": [
+          "close",
+          "dog"
+        ],
+        "note": "The dog in the yard explains why the gate should be shut."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 10,
+    "level": "Steady",
+    "title": "After the shower",
+    "illustration": "t10",
+    "greeting": "Hey! Where would you like this wet umbrella?",
+    "goal": "Keep it outside and explain why.",
+    "requirements": [
+      "outside",
+      "reason"
+    ],
+    "choices": [
+      {
+        "text": "In the bathtub, so it can drain.",
+        "details": [
+          "inside",
+          "reason"
+        ],
+        "note": "The tub would catch the water, but it’s indoors."
+      },
+      {
+        "text": "Out on the steps, please. It’s still dripping.",
+        "details": [
+          "outside",
+          "reason"
+        ],
+        "note": "The umbrella can drip outside on the steps."
+      },
+      {
+        "text": "By the porch rail, please.",
+        "details": [
+          "outside",
+          "location"
+        ],
+        "note": "The spot works. What’s the reason?"
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 11,
+    "level": "Steady",
+    "title": "A bench in the sun",
+    "illustration": "t16",
+    "greeting": "Good morning! Is this end of the bench taken?",
+    "goal": "Say it’s free and offer some shade.",
+    "requirements": [
+      "free",
+      "shade"
+    ],
+    "choices": [
+      {
+        "text": "It’s all yours. The sun feels good today.",
+        "details": [
+          "free",
+          "sun"
+        ],
+        "note": "There’s room, though that end is sunny."
+      },
+      {
+        "text": "It’s free. I can open the umbrella for you.",
+        "details": [
+          "free",
+          "shade"
+        ],
+        "note": "You offered both a seat and a way to stay cool."
+      },
+      {
+        "text": "I’m saving it. Try the chair under the oak.",
+        "details": [
+          "reserved",
+          "shade"
+        ],
+        "note": "The oak gives shade. The seat is spoken for."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 12,
+    "level": "Steady",
+    "title": "Two pots in bloom",
+    "illustration": "t13",
+    "greeting": "Hi! Would you like some flowers for your porch?",
+    "goal": "Accept one pot and ask about watering.",
+    "requirements": [
+      "one",
+      "water"
+    ],
+    "choices": [
+      {
+        "text": "I’ll take both! How often do you water them?",
+        "details": [
+          "two",
+          "water"
+        ],
+        "note": "That’s a good question, but count the pots."
+      },
+      {
+        "text": "One would be lovely. Does it like full sun?",
+        "details": [
+          "one",
+          "sun"
+        ],
+        "note": "Sunlight matters, too. Ask about water."
+      },
+      {
+        "text": "I’d love one. How much water does it need?",
+        "details": [
+          "one",
+          "water"
+        ],
+        "note": "You chose one pot and asked how to care for it."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 13,
+    "level": "Steady",
+    "title": "Music next door",
+    "illustration": "t17",
+    "greeting": "Evening! Can you hear us playing from your porch?",
+    "goal": "Say you can hear it and ask for a dance tune.",
+    "requirements": [
+      "audible",
+      "request"
+    ],
+    "choices": [
+      {
+        "text": "Clear as a bell. Could you play a waltz?",
+        "details": [
+          "audible",
+          "request"
+        ],
+        "note": "You can hear the music and would like a waltz."
+      },
+      {
+        "text": "I can just hear it. Is that a fiddle?",
+        "details": [
+          "audible",
+          "instrument"
+        ],
+        "note": "You heard the tune and asked about the instrument."
+      },
+      {
+        "text": "I can’t hear a thing. How about a waltz?",
+        "details": [
+          "inaudible",
+          "request"
+        ],
+        "note": "You asked for a waltz but said you couldn’t hear."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 14,
+    "level": "Steady",
+    "title": "A change of plans",
+    "illustration": "t09",
+    "greeting": "Hello! Can you come over for coffee on Friday?",
+    "goal": "Decline Friday and suggest a weekend day.",
+    "requirements": [
+      "decline",
+      "weekend"
+    ],
+    "choices": [
+      {
+        "text": "Friday’s fine. Saturday works, too.",
+        "details": [
+          "accept",
+          "weekend"
+        ],
+        "note": "That keeps Friday as an option."
+      },
+      {
+        "text": "I’m tied up Friday. Could we do Monday?",
+        "details": [
+          "decline",
+          "weekday"
+        ],
+        "note": "Monday is a weekday."
+      },
+      {
+        "text": "I’m busy Friday. How about Sunday?",
+        "details": [
+          "decline",
+          "weekend"
+        ],
+        "note": "Sunday offers a weekend visit in place of Friday."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 15,
+    "level": "Steady",
+    "title": "The long way home",
+    "illustration": "t15",
+    "greeting": "Hi there! Which way to the river from here?",
+    "goal": "Point left and name a landmark.",
+    "requirements": [
+      "left",
+      "landmark"
+    ],
+    "choices": [
+      {
+        "text": "Head left. You’ll pass a windmill.",
+        "details": [
+          "left",
+          "landmark"
+        ],
+        "note": "The left turn comes first. The windmill tells them they’re on track."
+      },
+      {
+        "text": "Turn right at the big white barn.",
+        "details": [
+          "right",
+          "landmark"
+        ],
+        "note": "The barn helps, but check the direction."
+      },
+      {
+        "text": "Go left. It’s a five-minute walk.",
+        "details": [
+          "left",
+          "time"
+        ],
+        "note": "You gave a time. What can your visitor look for?"
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 16,
+    "level": "Steady",
+    "title": "Last of the apples",
+    "illustration": "t12",
+    "greeting": "Morning! Are you still making cider today?",
+    "goal": "Confirm it and invite your neighbor to help.",
+    "requirements": [
+      "yes",
+      "help"
+    ],
+    "choices": [
+      {
+        "text": "Yes, I’ll bring you a glass when it’s ready.",
+        "details": [
+          "yes",
+          "share"
+        ],
+        "note": "You offered a drink after the work is done."
+      },
+      {
+        "text": "Sure am. Want to help me wash the apples?",
+        "details": [
+          "yes",
+          "help"
+        ],
+        "note": "You confirmed the plan and offered a job to share."
+      },
+      {
+        "text": "Tomorrow instead. Can you lend a hand?",
+        "details": [
+          "later",
+          "help"
+        ],
+        "note": "You asked for help on a different day."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 17,
+    "level": "Stretch",
+    "title": "The screen door",
+    "illustration": "t19",
+    "greeting": "Hey, I’ve got my hands full. Can I come in?",
+    "goal": "Welcome your guest, hold the door and offer to take a bag.",
+    "requirements": [
+      "welcome",
+      "door",
+      "bag"
+    ],
+    "choices": [
+      {
+        "text": "Come on in. I’ll hold the door and take that bag.",
+        "details": [
+          "welcome",
+          "door",
+          "bag"
+        ],
+        "note": "You made space at the door and offered a hand with the load."
+      },
+      {
+        "text": "Come in! I’ll get the door. Set the bags here.",
+        "details": [
+          "welcome",
+          "door",
+          "set"
+        ],
+        "note": "You opened the door and pointed to a spot. Can you take a bag?"
+      },
+      {
+        "text": "Come in! Pass me a bag and push the door open.",
+        "details": [
+          "welcome",
+          "push",
+          "bag"
+        ],
+        "note": "You took a bag but left the door to your guest."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 18,
+    "level": "Stretch",
+    "title": "A little rain",
+    "illustration": "t11",
+    "greeting": "Hi! Shall we still meet at the garden arch at noon?",
+    "goal": "Keep the time, move to the porch and mention the weather.",
+    "requirements": [
+      "noon",
+      "porch",
+      "weather"
+    ],
+    "choices": [
+      {
+        "text": "Let’s meet at one on my porch. It’s pouring.",
+        "details": [
+          "one",
+          "porch",
+          "weather"
+        ],
+        "note": "The rain and the porch fit. The hour has changed."
+      },
+      {
+        "text": "Noon still works. Let’s use my porch in case it rains.",
+        "details": [
+          "noon",
+          "porch",
+          "weather"
+        ],
+        "note": "Noon stays on the calendar, with a roof overhead in case of rain."
+      },
+      {
+        "text": "Noon on my porch? I’ll have lunch ready.",
+        "details": [
+          "noon",
+          "porch",
+          "lunch"
+        ],
+        "note": "You kept the hour and changed the place. Why move today?"
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 19,
+    "level": "Stretch",
+    "title": "The borrowed plate",
+    "illustration": "t04",
+    "greeting": "Hello! Here’s your pie plate. Do you need the towel back, too?",
+    "goal": "Take the plate, let your neighbor keep the towel and say thanks.",
+    "requirements": [
+      "plate",
+      "gift",
+      "thanks"
+    ],
+    "choices": [
+      {
+        "text": "Thanks! I’ll take both. I use that towel a lot.",
+        "details": [
+          "plate",
+          "return",
+          "thanks"
+        ],
+        "note": "That brings both items home."
+      },
+      {
+        "text": "Thanks! I’ll take the plate. The towel’s yours.",
+        "details": [
+          "plate",
+          "gift",
+          "thanks"
+        ],
+        "note": "You took one item, gave the other away and thanked your neighbor."
+      },
+      {
+        "text": "Keep them both, with my thanks.",
+        "details": [
+          "no_plate",
+          "gift",
+          "thanks"
+        ],
+        "note": "The towel can stay, but you’d like the plate back."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 20,
+    "level": "Stretch",
+    "title": "One more stop",
+    "illustration": "t20",
+    "greeting": "Hi! I’m off to the store. Need milk or bread?",
+    "goal": "Ask for milk, skip the bread and offer to pay now.",
+    "requirements": [
+      "milk",
+      "no_bread",
+      "now"
+    ],
+    "choices": [
+      {
+        "text": "Milk and a loaf, please. Here’s some cash.",
+        "details": [
+          "milk",
+          "bread",
+          "now"
+        ],
+        "note": "You’ve asked for bread as well as milk."
+      },
+      {
+        "text": "Just milk. We have bread. I’ll pay you tonight.",
+        "details": [
+          "milk",
+          "no_bread",
+          "later"
+        ],
+        "note": "The list fits. When will you pay?"
+      },
+      {
+        "text": "Milk, please. We’re set for bread. Here’s a five.",
+        "details": [
+          "milk",
+          "no_bread",
+          "now"
+        ],
+        "note": "You asked for milk alone and offered cash on the spot."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 21,
+    "level": "Stretch",
+    "title": "Under the eaves",
+    "illustration": "t07",
+    "greeting": "Morning! There are chicks in the nest. Want to come see?",
+    "goal": "Say yes, keep your distance and bring something to look through.",
+    "requirements": [
+      "accept",
+      "distance",
+      "binoculars"
+    ],
+    "choices": [
+      {
+        "text": "Yes! I’ll stand right under it with my binoculars.",
+        "details": [
+          "accept",
+          "close",
+          "binoculars"
+        ],
+        "note": "You have binoculars. How far away will you stand?"
+      },
+      {
+        "text": "Sure! I’ll watch from across the yard with my notebook.",
+        "details": [
+          "accept",
+          "distance",
+          "notebook"
+        ],
+        "note": "A notebook is handy for notes. What helps you see?"
+      },
+      {
+        "text": "I’d love to. I’ll bring binoculars and stay by the far fence.",
+        "details": [
+          "accept",
+          "distance",
+          "binoculars"
+        ],
+        "note": "Binoculars give you a closer look from the far fence."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 22,
+    "level": "Stretch",
+    "title": "A borrowed can",
+    "illustration": "t06",
+    "greeting": "Hi! May I keep your watering can until tomorrow evening?",
+    "goal": "Lend it until morning, explain why and offer a substitute.",
+    "requirements": [
+      "morning",
+      "reason",
+      "substitute"
+    ],
+    "choices": [
+      {
+        "text": "Until breakfast. I need it then, but I can lend you my hose.",
+        "details": [
+          "morning",
+          "reason",
+          "substitute"
+        ],
+        "note": "Breakfast sets the limit. You’ll need the can, so you offered a hose."
+      },
+      {
+        "text": "Until breakfast. I’ll need it for my tomatoes then.",
+        "details": [
+          "morning",
+          "reason",
+          "none"
+        ],
+        "note": "The time and reason work. What else could they use?"
+      },
+      {
+        "text": "Until lunch. I need it then. You can take my bucket.",
+        "details": [
+          "noon",
+          "reason",
+          "substitute"
+        ],
+        "note": "You offered a bucket, but lunch is later than morning."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 23,
+    "level": "Stretch",
+    "title": "A ride on Saturday",
+    "illustration": "t08",
+    "greeting": "Evening! Want a ride to the concert and back?",
+    "goal": "Accept the ride there, arrange your own way home and ask when to leave.",
+    "requirements": [
+      "outward",
+      "own_return",
+      "time"
+    ],
+    "choices": [
+      {
+        "text": "I’d love a lift there. I’ll take the bus back. What time do we go?",
+        "details": [
+          "outward",
+          "own_return",
+          "time"
+        ],
+        "note": "You accepted one ride, planned your return and asked for a departure time."
+      },
+      {
+        "text": "Yes, just there. I’ll walk home. Where should we meet?",
+        "details": [
+          "outward",
+          "own_return",
+          "place"
+        ],
+        "note": "You’ve sorted out both trips. Ask about time, too."
+      },
+      {
+        "text": "Yes, both ways, thanks. When do we leave?",
+        "details": [
+          "outward",
+          "shared_return",
+          "time"
+        ],
+        "note": "That would put you in the same car both ways."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 24,
+    "level": "Stretch",
+    "title": "The last wave",
+    "illustration": "t20",
+    "greeting": "Thanks for having me. Same time next week, here on your porch?",
+    "goal": "Keep the day and place, but meet an hour earlier.",
+    "requirements": [
+      "same_day",
+      "here",
+      "earlier"
+    ],
+    "choices": [
+      {
+        "text": "Same day next week, an hour earlier at your place?",
+        "details": [
+          "same_day",
+          "there",
+          "earlier"
+        ],
+        "note": "The day and hour fit. Whose porch is it?"
+      },
+      {
+        "text": "Same day, same porch. Could we start an hour later?",
+        "details": [
+          "same_day",
+          "here",
+          "later"
+        ],
+        "note": "The day and porch are right. Move the hour the other way."
+      },
+      {
+        "text": "Right here, same day next week. How about an hour earlier?",
+        "details": [
+          "same_day",
+          "here",
+          "earlier"
+        ],
+        "note": "You kept the weekly porch visit and moved it up one hour."
+      }
+    ],
+    "answer": "C"
+  }
+]
