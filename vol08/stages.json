@@ -1,0 +1,1164 @@
+{
+  "volume": "ACT · Volume 08",
+  "title": "Bonus Pattern Game",
+  "tiles": {
+    "S": "Stripes",
+    "C": "Checks",
+    "D": "Diamond",
+    "F": "Flower"
+  },
+  "stages": [
+    {
+      "id": 1,
+      "level": "Gentle",
+      "title": "Picnic cloth",
+      "grid": [
+        [
+          "S",
+          "C",
+          "S",
+          "C"
+        ],
+        [
+          "S",
+          "C",
+          "S",
+          "?"
+        ]
+      ],
+      "rule": "Make the bottom row match the top row.",
+      "hint": "Look just above the question mark.",
+      "choices": [
+        "S",
+        "C"
+      ],
+      "answer": "C",
+      "explanation": "The last tile in each row has checks.",
+      "source_columns": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "level": "Gentle",
+      "title": "Daisies by the gate",
+      "grid": [
+        [
+          "F",
+          "D",
+          "F",
+          "D"
+        ],
+        [
+          "F",
+          "D",
+          "?",
+          "D"
+        ]
+      ],
+      "rule": "Repeat the top row along the bottom.",
+      "hint": "Count three squares from the left in both rows.",
+      "choices": [
+        "F",
+        "D"
+      ],
+      "answer": "F",
+      "explanation": "A flower sits between the two diamonds in each row.",
+      "source_columns": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "level": "Gentle",
+      "title": "The striped border",
+      "grid": [
+        [
+          "F",
+          "S",
+          "F",
+          "S"
+        ],
+        [
+          "F",
+          "?",
+          "F",
+          "S"
+        ]
+      ],
+      "rule": "Flowers and stripes take turns in both rows.",
+      "hint": "Start at the left and say the first two tiles aloud.",
+      "choices": [
+        "S",
+        "F"
+      ],
+      "answer": "S",
+      "explanation": "Stripes come after each flower.",
+      "source_columns": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "level": "Gentle",
+      "title": "A diamond hem",
+      "grid": [
+        [
+          "D",
+          "C",
+          "D",
+          "C"
+        ],
+        [
+          "?",
+          "C",
+          "D",
+          "C"
+        ]
+      ],
+      "rule": "Give both rows the same start.",
+      "hint": "Read down the first column.",
+      "choices": [
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "explanation": "Both rows begin with a diamond.",
+      "source_columns": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "level": "Gentle",
+      "title": "Twin window boxes",
+      "grid": [
+        [
+          "C",
+          "C",
+          "F",
+          "F"
+        ],
+        [
+          "C",
+          "C",
+          "F",
+          "?"
+        ]
+      ],
+      "rule": "Copy the two pairs in the top row.",
+      "hint": "Compare the two flowers at the top right.",
+      "choices": [
+        "F",
+        "C"
+      ],
+      "answer": "F",
+      "explanation": "Two flowers finish each row.",
+      "source_columns": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "level": "Gentle",
+      "title": "A pair of posts",
+      "grid": [
+        [
+          "S",
+          "S",
+          "D",
+          "D"
+        ],
+        [
+          "S",
+          "?",
+          "D",
+          "D"
+        ]
+      ],
+      "rule": "Keep each pair together, just as it is above.",
+      "hint": "Compare the two tiles at the left end.",
+      "choices": [
+        "D",
+        "S"
+      ],
+      "answer": "S",
+      "explanation": "The stripes come in pairs, followed by two diamonds.",
+      "source_columns": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "level": "Gentle",
+      "title": "Garden corners",
+      "grid": [
+        [
+          "C",
+          "D",
+          "D",
+          "C"
+        ],
+        [
+          "?",
+          "D",
+          "D",
+          "C"
+        ]
+      ],
+      "rule": "Match the four corners of this little cloth.",
+      "hint": "Look at the far right of the bottom row.",
+      "choices": [
+        "D",
+        "C"
+      ],
+      "answer": "C",
+      "explanation": "Each corner has checks, with diamonds in between.",
+      "source_columns": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "level": "Gentle",
+      "title": "Under the arbor",
+      "grid": [
+        [
+          "S",
+          "D",
+          "D",
+          "S"
+        ],
+        [
+          "S",
+          "D",
+          "?",
+          "S"
+        ]
+      ],
+      "rule": "Make the bottom row a copy of the top one.",
+      "hint": "Look between the two striped tiles.",
+      "choices": [
+        "D",
+        "S"
+      ],
+      "answer": "D",
+      "explanation": "The diamonds sit side by side in the middle.",
+      "source_columns": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "level": "Steady",
+      "title": "The tulip walk",
+      "grid": [
+        [
+          "F",
+          "S",
+          "C",
+          "C"
+        ],
+        [
+          "C",
+          "C",
+          "S",
+          "F"
+        ],
+        [
+          "F",
+          "?",
+          "C",
+          "C"
+        ]
+      ],
+      "rule": "Read each row backward to make the next one.",
+      "hint": "Look at the second tile from the right in row two.",
+      "choices": [
+        "F",
+        "S",
+        "C"
+      ],
+      "answer": "S",
+      "explanation": "The stripes move from third place back to second.",
+      "source_columns": [
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "level": "Steady",
+      "title": "A folded napkin",
+      "grid": [
+        [
+          "D",
+          "C",
+          "F",
+          "C"
+        ],
+        [
+          "C",
+          "F",
+          "C",
+          "?"
+        ],
+        [
+          "D",
+          "C",
+          "F",
+          "C"
+        ]
+      ],
+      "rule": "Flip each row from left to right as you go down.",
+      "hint": "The first tile in row one moves to the far right.",
+      "choices": [
+        "D",
+        "C",
+        "F"
+      ],
+      "answer": "D",
+      "explanation": "The diamond at the left end of row one finishes row two.",
+      "source_columns": [
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "id": 11,
+      "level": "Steady",
+      "title": "The herb path",
+      "grid": [
+        [
+          "D",
+          "S",
+          "S",
+          "C"
+        ],
+        [
+          "S",
+          "C",
+          "D",
+          "S"
+        ],
+        [
+          "?",
+          "S",
+          "S",
+          "C"
+        ]
+      ],
+      "rule": "Move the right pair to the left in every new row.",
+      "hint": "The third tile in row two starts the last row.",
+      "choices": [
+        "S",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "explanation": "The diamond leads the first pair again after two swaps.",
+      "source_columns": [
+        [
+          3,
+          4,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": 12,
+      "level": "Steady",
+      "title": "Fence by the shed",
+      "grid": [
+        [
+          "C",
+          "C",
+          "F",
+          "S"
+        ],
+        [
+          "C",
+          "C",
+          "S",
+          "F"
+        ],
+        [
+          "C",
+          "C",
+          "?",
+          "S"
+        ]
+      ],
+      "rule": "In each new row, swap the two tiles in each pair.",
+      "hint": "Watch just the right pair in rows two and three.",
+      "choices": [
+        "F",
+        "S",
+        "C"
+      ],
+      "answer": "F",
+      "explanation": "The flower trades places with the stripes and returns to third place.",
+      "source_columns": [
+        [
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          1,
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 13,
+      "level": "Steady",
+      "title": "Three flower beds",
+      "grid": [
+        [
+          "F",
+          "C",
+          "C",
+          "S"
+        ],
+        [
+          "C",
+          "C",
+          "S",
+          "F"
+        ],
+        [
+          "C",
+          "S",
+          "F",
+          "?"
+        ]
+      ],
+      "rule": "Shift each row one space left. The first tile goes to the end.",
+      "hint": "The far left of row two wraps around to the far right.",
+      "choices": [
+        "F",
+        "S",
+        "C"
+      ],
+      "answer": "C",
+      "explanation": "The checkered tile moves from the start of row two to the end of row three.",
+      "source_columns": [
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "id": 14,
+      "level": "Steady",
+      "title": "A checkered apron",
+      "grid": [
+        [
+          "F",
+          "C",
+          "C",
+          "D"
+        ],
+        [
+          "D",
+          "F",
+          "C",
+          "C"
+        ],
+        [
+          "C",
+          "D",
+          "?",
+          "C"
+        ]
+      ],
+      "rule": "Shift each row one space right. The last tile goes to the start.",
+      "hint": "Trace a diagonal down and right from the first flower.",
+      "choices": [
+        "C",
+        "F",
+        "D"
+      ],
+      "answer": "F",
+      "explanation": "The flower moves from first to second to third.",
+      "source_columns": [
+        [
+          4,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 15,
+      "level": "Steady",
+      "title": "The long planter",
+      "grid": [
+        [
+          "S",
+          "C",
+          "S",
+          "D"
+        ],
+        [
+          "C",
+          "?",
+          "D",
+          "S"
+        ],
+        [
+          "S",
+          "D",
+          "S",
+          "C"
+        ]
+      ],
+      "rule": "Move one space left per row. Wrap the first tile around to the right.",
+      "hint": "Find the third tile in the top row.",
+      "choices": [
+        "C",
+        "S",
+        "D"
+      ],
+      "answer": "S",
+      "explanation": "The stripes in third place move left into second place.",
+      "source_columns": [
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "id": 16,
+      "level": "Steady",
+      "title": "The watering can",
+      "grid": [
+        [
+          "F",
+          "S",
+          "F",
+          "C"
+        ],
+        [
+          "?",
+          "F",
+          "S",
+          "F"
+        ],
+        [
+          "F",
+          "C",
+          "F",
+          "S"
+        ]
+      ],
+      "rule": "Move one space right per row. Bring the last tile around to the left.",
+      "hint": "Which tile ends the top row?",
+      "choices": [
+        "F",
+        "S",
+        "C"
+      ],
+      "answer": "C",
+      "explanation": "The checks at the end of the first row start the second.",
+      "source_columns": [
+        [
+          4,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 17,
+      "level": "Stretch",
+      "title": "Trellis in the sun",
+      "grid": [
+        [
+          "D",
+          "C",
+          "F",
+          "S"
+        ],
+        [
+          "D",
+          "F",
+          "C",
+          "S"
+        ],
+        [
+          "S",
+          "F",
+          "C",
+          "D"
+        ],
+        [
+          "S",
+          "C",
+          "?",
+          "D"
+        ]
+      ],
+      "rule": "Swap the middle two, then the ends, then the middle two again.",
+      "hint": "For the last swap, move the second tile in row three one step right.",
+      "choices": [
+        "F",
+        "C",
+        "D",
+        "S"
+      ],
+      "answer": "F",
+      "explanation": "The flower in second place slides into third place.",
+      "source_columns": [
+        [
+          1,
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "level": "Stretch",
+      "title": "The turning rail",
+      "grid": [
+        [
+          "S",
+          "F",
+          "D",
+          "C"
+        ],
+        [
+          "C",
+          "F",
+          "D",
+          "S"
+        ],
+        [
+          "C",
+          "D",
+          "F",
+          "S"
+        ],
+        [
+          "?",
+          "D",
+          "F",
+          "C"
+        ]
+      ],
+      "rule": "Trade the ends, then the middle pair, then the ends again.",
+      "hint": "Look at the right end of row three.",
+      "choices": [
+        "D",
+        "F",
+        "S",
+        "C"
+      ],
+      "answer": "S",
+      "explanation": "The final swap brings the stripes back to the left end.",
+      "source_columns": [
+        [
+          4,
+          2,
+          3,
+          1
+        ],
+        [
+          1,
+          3,
+          2,
+          4
+        ],
+        [
+          4,
+          2,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "id": 19,
+      "level": "Stretch",
+      "title": "Garden steps",
+      "grid": [
+        [
+          "F",
+          "S",
+          "D",
+          "C"
+        ],
+        [
+          "S",
+          "D",
+          "C",
+          "F"
+        ],
+        [
+          "C",
+          "?",
+          "S",
+          "D"
+        ],
+        [
+          "F",
+          "S",
+          "D",
+          "C"
+        ]
+      ],
+      "rule": "Shift left one space, then two, then one. Wrap around each time.",
+      "hint": "In row two, move the last tile two spaces to the left.",
+      "choices": [
+        "C",
+        "S",
+        "D",
+        "F"
+      ],
+      "answer": "F",
+      "explanation": "The flower moves from the right edge into second place.",
+      "source_columns": [
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "level": "Stretch",
+      "title": "The quilt binding",
+      "grid": [
+        [
+          "D",
+          "C",
+          "F",
+          "S"
+        ],
+        [
+          "S",
+          "D",
+          "C",
+          "F"
+        ],
+        [
+          "C",
+          "F",
+          "S",
+          "?"
+        ],
+        [
+          "D",
+          "C",
+          "F",
+          "S"
+        ]
+      ],
+      "rule": "Shift right one space, then two, then one. Wrap at the edges.",
+      "hint": "Start at the second tile in row two and count two places to the right.",
+      "choices": [
+        "S",
+        "D",
+        "C",
+        "F"
+      ],
+      "answer": "D",
+      "explanation": "The diamond moves from second to fourth place.",
+      "source_columns": [
+        [
+          4,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          1,
+          2
+        ],
+        [
+          4,
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 21,
+      "level": "Stretch",
+      "title": "A ribbon of checks",
+      "grid": [
+        [
+          "S",
+          "D",
+          "C",
+          "F"
+        ],
+        [
+          "D",
+          "C",
+          "F",
+          "S"
+        ],
+        [
+          "S",
+          "F",
+          "C",
+          "D"
+        ],
+        [
+          "F",
+          "?",
+          "D",
+          "S"
+        ]
+      ],
+      "rule": "Shift left once, reverse the whole row, then shift left once more. Wrap at the edge.",
+      "hint": "Work from the third tile in row three.",
+      "choices": [
+        "F",
+        "S",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "explanation": "The checks move left from third place to second.",
+      "source_columns": [
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "id": 22,
+      "level": "Stretch",
+      "title": "The sundial",
+      "grid": [
+        [
+          "C",
+          "F",
+          "S",
+          "D"
+        ],
+        [
+          "D",
+          "C",
+          "F",
+          "S"
+        ],
+        [
+          "S",
+          "F",
+          "?",
+          "D"
+        ],
+        [
+          "D",
+          "S",
+          "F",
+          "C"
+        ]
+      ],
+      "rule": "Shift right once, reverse the whole row, then shift right again. Wrap at the edge.",
+      "hint": "Read row two from right to left, counting to three.",
+      "choices": [
+        "C",
+        "F",
+        "D",
+        "S"
+      ],
+      "answer": "C",
+      "explanation": "Reversing the second row puts the checks in third place.",
+      "source_columns": [
+        [
+          4,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 23,
+      "level": "Stretch",
+      "title": "A twist of ribbon",
+      "grid": [
+        [
+          "D",
+          "F",
+          "S",
+          "C"
+        ],
+        [
+          "F",
+          "?",
+          "C",
+          "S"
+        ],
+        [
+          "D",
+          "C",
+          "S",
+          "F"
+        ],
+        [
+          "C",
+          "D",
+          "F",
+          "S"
+        ]
+      ],
+      "rule": "Swap neighbors in both pairs, shift left once with wraparound, then swap neighbors again.",
+      "hint": "The first two tiles trade places on the way to row two.",
+      "choices": [
+        "C",
+        "F",
+        "S",
+        "D"
+      ],
+      "answer": "D",
+      "explanation": "The diamond moves to second place, ready to start the third row.",
+      "source_columns": [
+        [
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          3,
+          4,
+          1
+        ],
+        [
+          2,
+          1,
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "id": 24,
+      "level": "Stretch",
+      "title": "The finished sampler",
+      "grid": [
+        [
+          "D",
+          "S",
+          "C",
+          "F"
+        ],
+        [
+          "F",
+          "C",
+          "S",
+          "D"
+        ],
+        [
+          "D",
+          "F",
+          "C",
+          "S"
+        ],
+        [
+          "C",
+          "?",
+          "D",
+          "F"
+        ]
+      ],
+      "rule": "Reverse the row, shift right once with wraparound, then exchange the left and right pairs.",
+      "hint": "Move the right pair in row three to the left, keeping the tiles in order.",
+      "choices": [
+        "F",
+        "S",
+        "D",
+        "C"
+      ],
+      "answer": "S",
+      "explanation": "The stripes move from the end of row three to second place in the last row.",
+      "source_columns": [
+        [
+          4,
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          1,
+          2
+        ]
+      ]
+    }
+  ]
+}
