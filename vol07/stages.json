@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "level": "Gentle",
+    "title": "Inside the gate",
+    "grid": [
+      "XTTW",
+      "WTXB",
+      "WW..",
+      "G..T"
+    ],
+    "arrival": "The iron gate swings shut with a soft click. A patch of morning sun warms the bench."
+  },
+  {
+    "id": 2,
+    "level": "Gentle",
+    "title": "The side entrance",
+    "grid": [
+      "TW.G",
+      "...W",
+      "BX.T",
+      "TXTW"
+    ],
+    "arrival": "From here you can see the climbing roses on the far side of the arch."
+  },
+  {
+    "id": 3,
+    "level": "Gentle",
+    "title": "Fountain spray",
+    "grid": [
+      "T...",
+      "W.XG",
+      "B..W",
+      "WXTT"
+    ],
+    "arrival": "A breeze carries a little mist all the way to your seat."
+  },
+  {
+    "id": 4,
+    "level": "Gentle",
+    "title": "At the basin",
+    "grid": [
+      "BTWX",
+      "..T.",
+      "T...",
+      "XWWG"
+    ],
+    "arrival": "A sparrow hops along the rim, dips its beak, and tilts its head back."
+  },
+  {
+    "id": 5,
+    "level": "Gentle",
+    "title": "The stone arch",
+    "grid": [
+      "...G",
+      ".WWT",
+      "...X",
+      "BTWT"
+    ],
+    "arrival": "The bridge and its reflection make a full circle in the water."
+  },
+  {
+    "id": 6,
+    "level": "Gentle",
+    "title": "Across the brook",
+    "grid": [
+      ".W.B",
+      "...T",
+      ".TXT",
+      ".GWW"
+    ],
+    "arrival": "A curled leaf slips under the bridge and comes out spinning."
+  },
+  {
+    "id": 7,
+    "level": "Gentle",
+    "title": "Along the hedge",
+    "grid": [
+      ".X.T",
+      "....",
+      ".WW.",
+      "GTWB"
+    ],
+    "arrival": "A rabbit ducks through a gap between the roots. Its white tail is the last thing you see."
+  },
+  {
+    "id": 8,
+    "level": "Gentle",
+    "title": "The garden turn",
+    "grid": [
+      "T.TB",
+      "G.X.",
+      "W.W.",
+      "...."
+    ],
+    "arrival": "There’s a pocket of sunlight here, just wide enough for a bench."
+  },
+  {
+    "id": 9,
+    "level": "Steady",
+    "title": "On the pond loop",
+    "grid": [
+      "TGTWW",
+      "..XWB",
+      "T.TT.",
+      "W....",
+      "..TWX"
+    ],
+    "arrival": "Two ducks leave widening trails behind them. The ripples meet halfway across the pond."
+  },
+  {
+    "id": 10,
+    "level": "Steady",
+    "title": "The quiet cove",
+    "grid": [
+      "WX..T",
+      "TXT.B",
+      "WTT.T",
+      "GW...",
+      "...WW"
+    ],
+    "arrival": "A duck tucks its bill under one wing. For a moment, the pond is still."
+  },
+  {
+    "id": 11,
+    "level": "Steady",
+    "title": "At the tall pine",
+    "grid": [
+      "TG..W",
+      "XXW.W",
+      "T....",
+      "..TT.",
+      "T.BWW"
+    ],
+    "arrival": "A pinecone rolls to a stop just short of your shoes."
+  },
+  {
+    "id": 12,
+    "level": "Steady",
+    "title": "Pine needle bend",
+    "grid": [
+      "TWTTT",
+      "GXTW.",
+      "..WX.",
+      ".W...",
+      "...WB"
+    ],
+    "arrival": "The breeze picks up, and the pine begins to sound a little like the ocean."
+  },
+  {
+    "id": 13,
+    "level": "Steady",
+    "title": "Along the reeds",
+    "grid": [
+      "XWTB.",
+      "TWTT.",
+      "..W..",
+      "T...W",
+      "G.X.."
+    ],
+    "arrival": "A red-winged blackbird rides a bending reed, then lifts off over the water."
+  },
+  {
+    "id": 14,
+    "level": "Steady",
+    "title": "The boardwalk",
+    "grid": [
+      "B....",
+      "XWTT.",
+      ".....",
+      "WX.W.",
+      "TWGT."
+    ],
+    "arrival": "The boards are warm underfoot. Down below, a little fish darts into the shade."
+  },
+  {
+    "id": 15,
+    "level": "Steady",
+    "title": "Beside the asters",
+    "grid": [
+      "WB...",
+      "WT.T.",
+      "..X..",
+      "X...W",
+      "WGT.T"
+    ],
+    "arrival": "A bumblebee backs out of one purple blossom and settles into the next."
+  },
+  {
+    "id": 16,
+    "level": "Steady",
+    "title": "The second bench",
+    "grid": [
+      "WW.WG",
+      "BT...",
+      "..X.T",
+      ".XT.T",
+      "....."
+    ],
+    "arrival": "From the other end of the flower bed, you can see the yellow centers of the daisies."
+  },
+  {
+    "id": 17,
+    "level": "Stretch",
+    "title": "The first stone",
+    "grid": [
+      "B..W..",
+      "TT...X",
+      "TT.W..",
+      "WTXWX.",
+      "TT....",
+      "TT.WGT"
+    ],
+    "arrival": "A single flat stone parts the stream into two silver ribbons."
+  },
+  {
+    "id": 18,
+    "level": "Stretch",
+    "title": "The far bank",
+    "grid": [
+      "W...BW",
+      "..TTWT",
+      "T.TXWT",
+      "......",
+      ".T.TXG",
+      "W..TTX"
+    ],
+    "arrival": "Water spills over the last stepping stone. You can hear it from the bench."
+  },
+  {
+    "id": 19,
+    "level": "Stretch",
+    "title": "The gazebo roof",
+    "grid": [
+      "TWXW.T",
+      ".....W",
+      ".TTX.B",
+      "...T.T",
+      ".WXT.T",
+      "..GT.W"
+    ],
+    "arrival": "Under the eaves, a pair of swallows are busy with a beakful of straw."
+  },
+  {
+    "id": 20,
+    "level": "Stretch",
+    "title": "By the railing",
+    "grid": [
+      "W.....",
+      ".WX.W.",
+      "....T.",
+      "T.T.TB",
+      "X.W.TT",
+      "WGT.XT"
+    ],
+    "arrival": "The rail casts long stripes across the gazebo floor. One runs right up to your seat."
+  },
+  {
+    "id": 21,
+    "level": "Stretch",
+    "title": "Between maples",
+    "grid": [
+      "..XX..",
+      "T....T",
+      "GW.T..",
+      ".T.TW.",
+      "....WB",
+      "WTW.XT"
+    ],
+    "arrival": "A maple seed comes twirling down and lands on the arm of the bench."
+  },
+  {
+    "id": 22,
+    "level": "Stretch",
+    "title": "The last red leaf",
+    "grid": [
+      "XT..TT",
+      ".W.W.T",
+      ".....X",
+      ".XW.TB",
+      ".TW...",
+      "..GW.T"
+    ],
+    "arrival": "One red leaf hangs on at the very end of a branch, bright against the sky."
+  },
+  {
+    "id": 23,
+    "level": "Stretch",
+    "title": "The upper path",
+    "grid": [
+      "......",
+      "TXW.W.",
+      "....T.",
+      "T.T.WG",
+      "...WWT",
+      ".X.BTT"
+    ],
+    "arrival": "Through a break in the trees, you can see the white curve of the footbridge below."
+  },
+  {
+    "id": 24,
+    "level": "Stretch",
+    "title": "From the lookout",
+    "grid": [
+      "T.....",
+      "GWT.T.",
+      "..W.T.",
+      ".T..WB",
+      "...WXW",
+      ".T...X"
+    ],
+    "arrival": "There’s the fountain, the little bridge, and the gate where you came in. What would you visit again?"
+  }
+]
