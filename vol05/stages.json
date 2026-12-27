@@ -1,0 +1,1090 @@
+[
+  {
+    "id": 1,
+    "level": "Gentle",
+    "title": "A favorite shirt",
+    "prompt": "One button is hanging by a thread. What goes on the shirt before the first stitch?",
+    "first": {
+      "label": "Loose button",
+      "image": "t01"
+    },
+    "last": {
+      "label": "Button sewn on",
+      "image": "t03"
+    },
+    "requirements": {
+      "part": "button"
+    },
+    "choices": [
+      {
+        "label": "Lay a patch on the knee",
+        "image": "t08",
+        "features": {
+          "part": "patch"
+        },
+        "reason": "A patch covers a hole. Look for the four little holes in the button."
+      },
+      {
+        "label": "Set the button in place",
+        "image": "t02",
+        "features": {
+          "part": "button"
+        },
+        "reason": "The button sits on the cloth before the thread crosses its holes."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 2,
+    "level": "Gentle",
+    "title": "Back at the cuff",
+    "prompt": "The cuff needs to overlap. Which view shows it folded and ready for stitches?",
+    "first": {
+      "label": "Open cuff",
+      "image": "t04"
+    },
+    "last": {
+      "label": "Stitched cuff",
+      "image": "t06"
+    },
+    "requirements": {
+      "part": "cuff"
+    },
+    "choices": [
+      {
+        "label": "Fold the cuff into place",
+        "image": "t05",
+        "features": {
+          "part": "cuff"
+        },
+        "reason": "The ends overlap, ready for a row of stitches along the cuff."
+      },
+      {
+        "label": "Thread the needle",
+        "image": "s02_1",
+        "features": {
+          "part": "needle"
+        },
+        "reason": "The needle is ready, but the cuff is still open. Look for the overlapping ends."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 3,
+    "level": "Gentle",
+    "title": "A hole in the jeans",
+    "prompt": "A patch with a heart will cover the worn spot. What needs to go over the hole?",
+    "first": {
+      "label": "Worn knee",
+      "image": "t07"
+    },
+    "last": {
+      "label": "Patch sewn on",
+      "image": "t09"
+    },
+    "requirements": {
+      "material": "cloth"
+    },
+    "choices": [
+      {
+        "label": "Fit cloth over the knee",
+        "image": "t08",
+        "features": {
+          "material": "cloth"
+        },
+        "reason": "The cloth reaches past the tear, leaving room for stitches at the edges."
+      },
+      {
+        "label": "Lay out a button",
+        "image": "t02",
+        "features": {
+          "material": "button"
+        },
+        "reason": "A button leaves most of the opening bare. Look for something wider."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 4,
+    "level": "Gentle",
+    "title": "The pocket corner",
+    "prompt": "Notice the outline of the patch on the finished pocket. Which piece fits that outline?",
+    "first": {
+      "label": "Torn pocket",
+      "image": "t10"
+    },
+    "last": {
+      "label": "Pocket mended",
+      "image": "t12"
+    },
+    "requirements": {
+      "shape": "square"
+    },
+    "choices": [
+      {
+        "label": "A round patch",
+        "image": "s04_1",
+        "features": {
+          "shape": "round"
+        },
+        "reason": "This piece has a curved edge. Check the corners of the sewn patch."
+      },
+      {
+        "label": "A square patch",
+        "image": "s04_0",
+        "features": {
+          "shape": "square"
+        },
+        "reason": "Four straight sides and four corners match the patch on the pocket."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 5,
+    "level": "Gentle",
+    "title": "Through the eye",
+    "prompt": "The thread goes through the eye before you knot the tail. Which view shows it in place?",
+    "first": {
+      "label": "Bare needle",
+      "image": "s05_a"
+    },
+    "last": {
+      "label": "Knotted tail",
+      "image": "s05_b"
+    },
+    "requirements": {
+      "eye": "threaded"
+    },
+    "choices": [
+      {
+        "label": "Thread beside the eye",
+        "image": "s05_0",
+        "features": {
+          "eye": "empty"
+        },
+        "reason": "The end is close, but it still sits to the left of the eye."
+      },
+      {
+        "label": "Thread through the eye",
+        "image": "s05_1",
+        "features": {
+          "eye": "threaded"
+        },
+        "reason": "The thread passes through the opening. Now there’s a tail to knot."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 6,
+    "level": "Gentle",
+    "title": "The ribbon on a hat",
+    "prompt": "Trace the chalk marks in your mind. Which cut would leave a V in the end of this ribbon?",
+    "first": {
+      "label": "Straight end",
+      "image": "s06_a"
+    },
+    "last": {
+      "label": "Notched end",
+      "image": "s06_b"
+    },
+    "requirements": {
+      "mark": "notch"
+    },
+    "choices": [
+      {
+        "label": "Two marks meeting in a V",
+        "image": "s06_0",
+        "features": {
+          "mark": "notch"
+        },
+        "reason": "The lines angle in from both corners to form the little notch."
+      },
+      {
+        "label": "One straight mark",
+        "image": "s06_1",
+        "features": {
+          "mark": "straight"
+        },
+        "reason": "One line across the ribbon would leave a straight edge."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 7,
+    "level": "Gentle",
+    "title": "A strip of trim",
+    "prompt": "The top of this apron gets a single band of trim. Where does it sit before sewing?",
+    "first": {
+      "label": "Plain apron",
+      "image": "s07_a"
+    },
+    "last": {
+      "label": "Top trimmed",
+      "image": "s07_b"
+    },
+    "requirements": {
+      "edge": "top"
+    },
+    "choices": [
+      {
+        "label": "Along the top",
+        "image": "s07_0",
+        "features": {
+          "edge": "top"
+        },
+        "reason": "The strip sits just below the top edge, right where the stitches go."
+      },
+      {
+        "label": "Along the bottom",
+        "image": "s07_1",
+        "features": {
+          "edge": "bottom"
+        },
+        "reason": "That strip would dress up the hem. Look near the top instead."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 8,
+    "level": "Gentle",
+    "title": "The coat lining",
+    "prompt": "This split runs up and down. Which line of temporary stitches follows it?",
+    "first": {
+      "label": "Split lining",
+      "image": "s08_a"
+    },
+    "last": {
+      "label": "Seam closed",
+      "image": "s08_b"
+    },
+    "requirements": {
+      "direction": "vertical"
+    },
+    "choices": [
+      {
+        "label": "Across the lining",
+        "image": "s08_0",
+        "features": {
+          "direction": "horizontal"
+        },
+        "reason": "These marks cross the split once. Follow the split from top to bottom."
+      },
+      {
+        "label": "Down the lining",
+        "image": "s08_1",
+        "features": {
+          "direction": "vertical"
+        },
+        "reason": "The marks follow the full length of the split."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 9,
+    "level": "Steady",
+    "title": "A spot on a sleeve",
+    "prompt": "The tear sits on the right. Find the patch that covers it and matches the finished shape.",
+    "first": {
+      "label": "Tear on right",
+      "image": "s09_a"
+    },
+    "last": {
+      "label": "Round patch",
+      "image": "s09_b"
+    },
+    "requirements": {
+      "side": "right",
+      "shape": "round"
+    },
+    "choices": [
+      {
+        "label": "Round, on the left",
+        "image": "s09_0",
+        "features": {
+          "side": "left",
+          "shape": "round"
+        },
+        "reason": "The shape fits, but the tear sits on the other side."
+      },
+      {
+        "label": "Square, on the right",
+        "image": "s09_1",
+        "features": {
+          "side": "right",
+          "shape": "square"
+        },
+        "reason": "This covers the spot. Now check the curved edge in the last picture."
+      },
+      {
+        "label": "Round, on the right",
+        "image": "s09_2",
+        "features": {
+          "side": "right",
+          "shape": "round"
+        },
+        "reason": "The circle covers the tear on the right, just inside the sleeve seam."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 10,
+    "level": "Steady",
+    "title": "A pair for a vest",
+    "prompt": "Each button takes one straight bar of thread. Count the buttons and the holes in each.",
+    "first": {
+      "label": "Bare vest",
+      "image": "s10_a"
+    },
+    "last": {
+      "label": "Two sewn on",
+      "image": "s10_b"
+    },
+    "requirements": {
+      "count": "2",
+      "holes": "2"
+    },
+    "choices": [
+      {
+        "label": "Two with two holes each",
+        "image": "s10_0",
+        "features": {
+          "count": "2",
+          "holes": "2"
+        },
+        "reason": "Both buttons have just the two holes needed for a single bar of thread."
+      },
+      {
+        "label": "Two with four holes each",
+        "image": "s10_1",
+        "features": {
+          "count": "2",
+          "holes": "4"
+        },
+        "reason": "The pair is here, but the extra holes would still show in the last picture."
+      },
+      {
+        "label": "One with two holes",
+        "image": "s10_2",
+        "features": {
+          "count": "1",
+          "holes": "2"
+        },
+        "reason": "The holes match. Look for a pair to fill both places."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 11,
+    "level": "Steady",
+    "title": "Back in the tin",
+    "prompt": "The button goes in last. Which arrangement leaves its compartment free and keeps all three needles together?",
+    "first": {
+      "label": "Empty tin",
+      "image": "s11_a"
+    },
+    "last": {
+      "label": "Button at left",
+      "image": "s11_b"
+    },
+    "requirements": {
+      "side": "right",
+      "needles": "3"
+    },
+    "choices": [
+      {
+        "label": "Three on the left",
+        "image": "s11_0",
+        "features": {
+          "side": "left",
+          "needles": "3"
+        },
+        "reason": "Those needles take up the space for the button."
+      },
+      {
+        "label": "Three on the right",
+        "image": "s11_1",
+        "features": {
+          "side": "right",
+          "needles": "3"
+        },
+        "reason": "All three needles fit on the right. The button has the left side to itself."
+      },
+      {
+        "label": "Two on the right",
+        "image": "s11_2",
+        "features": {
+          "side": "right",
+          "needles": "2"
+        },
+        "reason": "The left side is free. Count the needles once more."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 12,
+    "level": "Steady",
+    "title": "Bands on a towel",
+    "prompt": "Follow the trim from side to side. How many strips lie across the towel before stitching?",
+    "first": {
+      "label": "Plain towel",
+      "image": "s12_a"
+    },
+    "last": {
+      "label": "Two bands",
+      "image": "s12_b"
+    },
+    "requirements": {
+      "strips": "2",
+      "direction": "across"
+    },
+    "choices": [
+      {
+        "label": "One across",
+        "image": "s12_0",
+        "features": {
+          "strips": "1",
+          "direction": "across"
+        },
+        "reason": "That takes care of the lower band. There’s another just above it."
+      },
+      {
+        "label": "Two lengthwise",
+        "image": "s12_1",
+        "features": {
+          "strips": "2",
+          "direction": "down"
+        },
+        "reason": "Two strips fit, but here they run up and down."
+      },
+      {
+        "label": "Two across",
+        "image": "s12_2",
+        "features": {
+          "strips": "2",
+          "direction": "across"
+        },
+        "reason": "Both strips span the towel from left to right."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 13,
+    "level": "Steady",
+    "title": "Turning a corner",
+    "prompt": "Start with the lower hem folded. Turn one more edge before sewing the X at the lower left.",
+    "first": {
+      "label": "Bottom folded",
+      "image": "s13_a"
+    },
+    "last": {
+      "label": "Corner sewn",
+      "image": "s13_b"
+    },
+    "requirements": {
+      "keep": "bottom",
+      "add": "left"
+    },
+    "choices": [
+      {
+        "label": "Keep bottom, add right",
+        "image": "s13_0",
+        "features": {
+          "keep": "bottom",
+          "add": "right"
+        },
+        "reason": "The extra fold belongs on the other side of the cloth."
+      },
+      {
+        "label": "Keep bottom, add left",
+        "image": "s13_1",
+        "features": {
+          "keep": "bottom",
+          "add": "left"
+        },
+        "reason": "The lower fold stays in place and the left fold meets it at the corner."
+      },
+      {
+        "label": "Keep top, add left",
+        "image": "s13_2",
+        "features": {
+          "keep": "top",
+          "add": "left"
+        },
+        "reason": "The left edge is in place, but the first fold belongs at the bottom."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 14,
+    "level": "Steady",
+    "title": "Half a seam",
+    "prompt": "Make three straight stitches from the left before you finish the row. Which view shows that pause?",
+    "first": {
+      "label": "Just a guide",
+      "image": "s14_a"
+    },
+    "last": {
+      "label": "Row of five",
+      "image": "s14_b"
+    },
+    "requirements": {
+      "style": "straight",
+      "start": "left"
+    },
+    "choices": [
+      {
+        "label": "Three straight from left",
+        "image": "s14_0",
+        "features": {
+          "style": "straight",
+          "start": "left"
+        },
+        "reason": "The first three marks sit end to end, with room for two more on the right."
+      },
+      {
+        "label": "Three straight from right",
+        "image": "s14_1",
+        "features": {
+          "style": "straight",
+          "start": "right"
+        },
+        "reason": "The stitch shape matches. The row needs to start at the other end."
+      },
+      {
+        "label": "Three peaks from left",
+        "image": "s14_2",
+        "features": {
+          "style": "peaks",
+          "start": "left"
+        },
+        "reason": "These make little peaks. The finished marks lie flat."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 15,
+    "level": "Steady",
+    "title": "A keepsake square",
+    "prompt": "One small heart goes inside the patch. Which piece keeps the corners and carries the right design?",
+    "first": {
+      "label": "Worn center",
+      "image": "s15_a"
+    },
+    "last": {
+      "label": "Heart in square",
+      "image": "s15_b"
+    },
+    "requirements": {
+      "shape": "square",
+      "design": "heart"
+    },
+    "choices": [
+      {
+        "label": "A heart in a circle",
+        "image": "s15_0",
+        "features": {
+          "shape": "round",
+          "design": "heart"
+        },
+        "reason": "The heart fits, but the finished border has four corners."
+      },
+      {
+        "label": "Dots in a square",
+        "image": "s15_1",
+        "features": {
+          "shape": "square",
+          "design": "spots"
+        },
+        "reason": "The border fits. Look for the single heart inside it."
+      },
+      {
+        "label": "A heart in a square",
+        "image": "s15_2",
+        "features": {
+          "shape": "square",
+          "design": "heart"
+        },
+        "reason": "The heart sits inside four straight edges, ready for stitches."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 16,
+    "level": "Steady",
+    "title": "Tabs for a market bag",
+    "prompt": "Two tabs will fold over the opening of the bag. Which arrangement puts both within reach of the handle?",
+    "first": {
+      "label": "Plain bag",
+      "image": "s16_a"
+    },
+    "last": {
+      "label": "Tabs stitched",
+      "image": "s16_b"
+    },
+    "requirements": {
+      "tabs": "2",
+      "edge": "top"
+    },
+    "choices": [
+      {
+        "label": "Two at the top",
+        "image": "s16_0",
+        "features": {
+          "tabs": "2",
+          "edge": "top"
+        },
+        "reason": "One tab sits on each side of the handle, right at the opening."
+      },
+      {
+        "label": "One at the top",
+        "image": "s16_1",
+        "features": {
+          "tabs": "1",
+          "edge": "top"
+        },
+        "reason": "There’s one tab beside the handle. Look for its partner."
+      },
+      {
+        "label": "Two at the base",
+        "image": "s16_2",
+        "features": {
+          "tabs": "2",
+          "edge": "bottom"
+        },
+        "reason": "Both tabs are here, but they sit well below the opening."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 17,
+    "level": "Stretch",
+    "title": "Between two buttons",
+    "prompt": "Leave the outside buttons where they are. Fill the center before you stitch all three in place.",
+    "first": {
+      "label": "Two round ends",
+      "image": "s17_a"
+    },
+    "last": {
+      "label": "Square center",
+      "image": "s17_b"
+    },
+    "requirements": {
+      "left": "round",
+      "middle": "square",
+      "right": "round"
+    },
+    "choices": [
+      {
+        "label": "Round, round, square",
+        "image": "s17_0",
+        "features": {
+          "left": "round",
+          "middle": "round",
+          "right": "square"
+        },
+        "reason": "That moves a round button out of its place on the right."
+      },
+      {
+        "label": "Round, square, round",
+        "image": "s17_1",
+        "features": {
+          "left": "round",
+          "middle": "square",
+          "right": "round"
+        },
+        "reason": "The round pair stays at the ends. The new square fits between them."
+      },
+      {
+        "label": "Square, round, round",
+        "image": "s17_2",
+        "features": {
+          "left": "square",
+          "middle": "round",
+          "right": "round"
+        },
+        "reason": "The square belongs between the round buttons, away from the left edge."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 18,
+    "level": "Stretch",
+    "title": "The striped cushion",
+    "prompt": "A striped patch covers the left-hand tear. Match the side, the outline and the print before stitching.",
+    "first": {
+      "label": "Tear on left",
+      "image": "s18_a"
+    },
+    "last": {
+      "label": "Stripes in circle",
+      "image": "s18_b"
+    },
+    "requirements": {
+      "side": "left",
+      "shape": "round",
+      "print": "stripes"
+    },
+    "choices": [
+      {
+        "label": "Left, round, dotted",
+        "image": "s18_0",
+        "features": {
+          "side": "left",
+          "shape": "round",
+          "print": "dots"
+        },
+        "reason": "The circle is in place. Compare its dots with the stripes in the last picture."
+      },
+      {
+        "label": "Right, square, striped",
+        "image": "s18_1",
+        "features": {
+          "side": "right",
+          "shape": "square",
+          "print": "stripes"
+        },
+        "reason": "The stripes match, but the tear needs a round patch on the left."
+      },
+      {
+        "label": "Left, round, striped",
+        "image": "s18_2",
+        "features": {
+          "side": "left",
+          "shape": "round",
+          "print": "stripes"
+        },
+        "reason": "The striped circle sits over the worn place on the left."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 19,
+    "level": "Stretch",
+    "title": "A second belt loop",
+    "prompt": "Keep the first loop stitched down. Set its partner in place, then sew the ends of that new loop.",
+    "first": {
+      "label": "Left loop sewn",
+      "image": "s19_a"
+    },
+    "last": {
+      "label": "Both sewn",
+      "image": "s19_b"
+    },
+    "requirements": {
+      "count": "2",
+      "left": "sewn",
+      "right": "loose"
+    },
+    "choices": [
+      {
+        "label": "Left sewn, right loose",
+        "image": "s19_0",
+        "features": {
+          "count": "2",
+          "left": "sewn",
+          "right": "loose"
+        },
+        "reason": "The old stitches stay on the left. The new loop is waiting on the right."
+      },
+      {
+        "label": "Left loose, right sewn",
+        "image": "s19_1",
+        "features": {
+          "count": "2",
+          "left": "loose",
+          "right": "sewn"
+        },
+        "reason": "That switches the old stitches to the right. Check the starting loop."
+      },
+      {
+        "label": "Both loose",
+        "image": "s19_2",
+        "features": {
+          "count": "2",
+          "left": "loose",
+          "right": "loose"
+        },
+        "reason": "Both loops are present. The first one should still have stitches at each end."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 20,
+    "level": "Stretch",
+    "title": "Two rows on a collar",
+    "prompt": "Leave the top row alone. Add three peaks to the lower row before finishing it.",
+    "first": {
+      "label": "Five flat on top",
+      "image": "s20_a"
+    },
+    "last": {
+      "label": "Five peaks below",
+      "image": "s20_b"
+    },
+    "requirements": {
+      "top": "flat",
+      "bottom": "peaks",
+      "count": "3"
+    },
+    "choices": [
+      {
+        "label": "Flat over two peaks",
+        "image": "s20_0",
+        "features": {
+          "top": "flat",
+          "bottom": "peaks",
+          "count": "2"
+        },
+        "reason": "The rows have the right shapes. Add one more peak before the pause."
+      },
+      {
+        "label": "Flat over three peaks",
+        "image": "s20_1",
+        "features": {
+          "top": "flat",
+          "bottom": "peaks",
+          "count": "3"
+        },
+        "reason": "Five flat stitches stay on top, with three little peaks underneath."
+      },
+      {
+        "label": "Peaks over three flat",
+        "image": "s20_2",
+        "features": {
+          "top": "peaks",
+          "bottom": "flat",
+          "count": "3"
+        },
+        "reason": "The top row started flat. Keep the peaks in the lower row."
+      }
+    ],
+    "answer": "B"
+  },
+  {
+    "id": 21,
+    "level": "Stretch",
+    "title": "Labels on a sewing roll",
+    "prompt": "Keep the heart label above the new one. Match the little design on the second label before sewing either end.",
+    "first": {
+      "label": "Heart at top",
+      "image": "s21_a"
+    },
+    "last": {
+      "label": "Button below",
+      "image": "s21_b"
+    },
+    "requirements": {
+      "top": "heart",
+      "bottom": "button",
+      "edges": "loose"
+    },
+    "choices": [
+      {
+        "label": "Heart over button, loose",
+        "image": "s21_0",
+        "features": {
+          "top": "heart",
+          "bottom": "button",
+          "edges": "loose"
+        },
+        "reason": "The heart stays on top, the button sits below it, and the ends are ready to stitch."
+      },
+      {
+        "label": "Button over heart, loose",
+        "image": "s21_1",
+        "features": {
+          "top": "button",
+          "bottom": "heart",
+          "edges": "loose"
+        },
+        "reason": "The labels are in reverse order. The heart was there first, at the top."
+      },
+      {
+        "label": "Heart over heart, sewn",
+        "image": "s21_2",
+        "features": {
+          "top": "heart",
+          "bottom": "heart",
+          "edges": "sewn"
+        },
+        "reason": "Those ends are already stitched. The lower label also needs a button design."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 22,
+    "level": "Stretch",
+    "title": "Across a napkin",
+    "prompt": "Each worn corner gets its own shape. Follow the diagonal from the top right to the bottom left.",
+    "first": {
+      "label": "Two small tears",
+      "image": "s22_a"
+    },
+    "last": {
+      "label": "Circle above",
+      "image": "s22_b"
+    },
+    "requirements": {
+      "start": "right",
+      "upper": "round",
+      "lower": "square"
+    },
+    "choices": [
+      {
+        "label": "Top left circle, square below",
+        "image": "s22_0",
+        "features": {
+          "start": "left",
+          "upper": "round",
+          "lower": "square"
+        },
+        "reason": "The shapes are in order, but those are the two sound corners."
+      },
+      {
+        "label": "Top right square, circle below",
+        "image": "s22_1",
+        "features": {
+          "start": "right",
+          "upper": "square",
+          "lower": "round"
+        },
+        "reason": "The worn corners are covered. Swap the shapes to match the last view."
+      },
+      {
+        "label": "Top right circle, square below",
+        "image": "s22_2",
+        "features": {
+          "start": "right",
+          "upper": "round",
+          "lower": "square"
+        },
+        "reason": "The circle sits at the upper right. The square covers the other tear at the lower left."
+      }
+    ],
+    "answer": "C"
+  },
+  {
+    "id": 23,
+    "level": "Stretch",
+    "title": "A coat with two rows",
+    "prompt": "The round buttons sit at top left and bottom right. Fill the gaps with four-hole buttons before stitching the set.",
+    "first": {
+      "label": "Round pair",
+      "image": "s23_a"
+    },
+    "last": {
+      "label": "Four sewn on",
+      "image": "s23_b"
+    },
+    "requirements": {
+      "topRight": "square",
+      "bottomLeft": "square",
+      "bottomRight": "round"
+    },
+    "choices": [
+      {
+        "label": "Square pair on the other diagonal",
+        "image": "s23_0",
+        "features": {
+          "topRight": "square",
+          "bottomLeft": "square",
+          "bottomRight": "round"
+        },
+        "reason": "The round pair stays put. Both open spots now hold square buttons with four holes."
+      },
+      {
+        "label": "Two squares across the bottom",
+        "image": "s23_1",
+        "features": {
+          "topRight": "round",
+          "bottomLeft": "square",
+          "bottomRight": "square"
+        },
+        "reason": "The lower right button began as a round one. It needs to stay there."
+      },
+      {
+        "label": "Three squares and one round",
+        "image": "s23_2",
+        "features": {
+          "topRight": "square",
+          "bottomLeft": "square",
+          "bottomRight": "square"
+        },
+        "reason": "Only two spots were open. Keep both round buttons in sight."
+      }
+    ],
+    "answer": "A"
+  },
+  {
+    "id": 24,
+    "level": "Stretch",
+    "title": "The last quilt block",
+    "prompt": "The dotted square at the top left is sewn down. Lay out the bottom row so the dots run diagonally before you sew.",
+    "first": {
+      "label": "Top row sewn",
+      "image": "s24_a"
+    },
+    "last": {
+      "label": "All four sewn",
+      "image": "s24_b"
+    },
+    "requirements": {
+      "bottomLeft": "stripes",
+      "bottomRight": "dots",
+      "sewn": "top"
+    },
+    "choices": [
+      {
+        "label": "Dots left, stripes right, top sewn",
+        "image": "s24_0",
+        "features": {
+          "bottomLeft": "dots",
+          "bottomRight": "stripes",
+          "sewn": "top"
+        },
+        "reason": "The dotted pieces would sit one above the other. Move the lower dots to the right."
+      },
+      {
+        "label": "Stripes left, dots right, top sewn",
+        "image": "s24_1",
+        "features": {
+          "bottomLeft": "stripes",
+          "bottomRight": "dots",
+          "sewn": "top"
+        },
+        "reason": "The two dotted pieces now sit diagonally. Only the lower pair still needs stitching."
+      },
+      {
+        "label": "Stripes left, dots right, bottom sewn",
+        "image": "s24_2",
+        "features": {
+          "bottomLeft": "stripes",
+          "bottomRight": "dots",
+          "sewn": "bottom"
+        },
+        "reason": "The prints line up. Look closely at which row already had stitches."
+      }
+    ],
+    "answer": "B"
+  }
+]
