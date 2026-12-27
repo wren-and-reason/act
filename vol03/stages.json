@@ -1,0 +1,1010 @@
+[
+  {
+    "id": 1,
+    "title": "By the open door",
+    "level": "Gentle",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 24,
+        "alt": "A broad scoop has a straight lip and an off-center grip.",
+        "hint": "Look for a wide flat edge with a short grip near one corner."
+      },
+      {
+        "id": 11,
+        "alt": "A short handle widens into a block with a bristly edge.",
+        "hint": "One broad edge is lined with little points."
+      },
+      {
+        "id": 1,
+        "alt": "A crosspiece ends in a curved claw.",
+        "hint": "Look for a flat face at one end and a curve at the other."
+      }
+    ],
+    "tools": [
+      {
+        "id": 24,
+        "label": "Dustpan"
+      },
+      {
+        "id": 1,
+        "label": "Hammer"
+      },
+      {
+        "id": 11,
+        "label": "Paintbrush"
+      }
+    ],
+    "answer": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "title": "The long shelf",
+    "level": "Gentle",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 9,
+        "alt": "A sloping blade has small teeth below a high grip.",
+        "hint": "The row of teeth leads up to a wide grip at one end."
+      },
+      {
+        "id": 7,
+        "alt": "Two curved grips meet at short, blunt jaws.",
+        "hint": "The two short jaws have broad shoulders."
+      },
+      {
+        "id": 12,
+        "alt": "A wide cylinder connects to the grip by a bent arm.",
+        "hint": "Trace the thin arm that bends twice beside the roll."
+      }
+    ],
+    "tools": [
+      {
+        "id": 12,
+        "label": "Paint roller"
+      },
+      {
+        "id": 7,
+        "label": "Pliers"
+      },
+      {
+        "id": 9,
+        "label": "Hand saw"
+      }
+    ],
+    "answer": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Under the window",
+    "level": "Gentle",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 10,
+        "alt": "A long low arch sits above a straight row of teeth.",
+        "hint": "The top forms a low arch with a short grip on the side."
+      },
+      {
+        "id": 23,
+        "alt": "A short grip leads to a fan with a scalloped edge.",
+        "hint": "The wide end spreads like a fan with little rounded tips."
+      },
+      {
+        "id": 21,
+        "alt": "A broad grip tapers into a long, fine spike.",
+        "hint": "The spike gets thinner almost as soon as it leaves the grip."
+      }
+    ],
+    "tools": [
+      {
+        "id": 21,
+        "label": "Awl"
+      },
+      {
+        "id": 23,
+        "label": "Hand broom"
+      },
+      {
+        "id": 10,
+        "label": "Bow saw"
+      }
+    ],
+    "answer": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Beside the seedlings",
+    "level": "Gentle",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 15,
+        "alt": "A short handle leads to a curved scoop with a rounded point.",
+        "hint": "Look for two bowed sides that come to a rounded point."
+      },
+      {
+        "id": 3,
+        "alt": "A narrow shaft widens at its flat tip.",
+        "hint": "Follow the shaft to the small flat blade that flares out."
+      },
+      {
+        "id": 17,
+        "alt": "Short, hooked blades sit above two splayed grips.",
+        "hint": "Look at how the two blades curl in the same direction."
+      }
+    ],
+    "tools": [
+      {
+        "id": 15,
+        "label": "Garden trowel"
+      },
+      {
+        "id": 17,
+        "label": "Pruning shears"
+      },
+      {
+        "id": 3,
+        "label": "Flat screwdriver"
+      }
+    ],
+    "answer": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Hooks by the gate",
+    "level": "Gentle",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 22,
+        "alt": "A round gear has a crank to the side and a short bit below.",
+        "hint": "A small handle sticks out from the round middle."
+      },
+      {
+        "id": 16,
+        "alt": "A long, thin handle ends in a thick row of spaced teeth.",
+        "hint": "The row of teeth is nearly as wide as the handle is long."
+      },
+      {
+        "id": 13,
+        "alt": "A narrow grip leads into a long rectangular working end.",
+        "hint": "The long flat end is roughly the width of the handle."
+      }
+    ],
+    "tools": [
+      {
+        "id": 22,
+        "label": "Hand drill"
+      },
+      {
+        "id": 16,
+        "label": "Rake"
+      },
+      {
+        "id": 13,
+        "label": "Rasp"
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 6,
+    "title": "The workbench",
+    "level": "Gentle",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 5,
+        "alt": "Both ends curve around open gaps.",
+        "hint": "There is an opening at each end of the same bar."
+      },
+      {
+        "id": 14,
+        "alt": "A rounded grip meets a narrow neck and a short flat blade.",
+        "hint": "Follow the narrow neck to a square cutting edge."
+      },
+      {
+        "id": 18,
+        "alt": "Two long, straight blades cross above two grips.",
+        "hint": "Look for an X with a narrow point at each blade tip."
+      }
+    ],
+    "tools": [
+      {
+        "id": 5,
+        "label": "Open-end wrench"
+      },
+      {
+        "id": 14,
+        "label": "Chisel"
+      },
+      {
+        "id": 18,
+        "label": "Hedge shears"
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 7,
+    "title": "A box of spares",
+    "level": "Gentle",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 19,
+        "alt": "A bent neck joins the handle to a pointed triangle.",
+        "hint": "The triangle has a straight edge and a small bend at the handle."
+      },
+      {
+        "id": 8,
+        "alt": "Two curved grips meet at tall, narrow jaws.",
+        "hint": "Look for two long jaws that taper toward each other."
+      },
+      {
+        "id": 2,
+        "alt": "A broad round-ended barrel sits across a straight handle.",
+        "hint": "Both ends of the head are about the same size."
+      }
+    ],
+    "tools": [
+      {
+        "id": 8,
+        "label": "Long-nose pliers"
+      },
+      {
+        "id": 19,
+        "label": "Masonry trowel"
+      },
+      {
+        "id": 2,
+        "label": "Mallet"
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "id": 8,
+    "title": "The bottom drawer",
+    "level": "Gentle",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 4,
+        "alt": "A slim shaft ends in a short pointed tip.",
+        "hint": "The shaft keeps its width almost to the pointed end."
+      },
+      {
+        "id": 20,
+        "alt": "A short grip flares out into a wide straight edge.",
+        "hint": "Follow the two sloping sides to the flat end."
+      },
+      {
+        "id": 6,
+        "alt": "One broad jaw rises above a long handle.",
+        "hint": "Look for just one open jaw on a broad handle."
+      }
+    ],
+    "tools": [
+      {
+        "id": 4,
+        "label": "Phillips screwdriver"
+      },
+      {
+        "id": 6,
+        "label": "Adjustable wrench"
+      },
+      {
+        "id": 20,
+        "label": "Putty knife"
+      }
+    ],
+    "answer": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": 9,
+    "title": "A handle and a bend",
+    "level": "Steady",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 12,
+        "alt": "A wide cylinder connects to the grip by a bent arm.",
+        "hint": "Trace the thin arm that bends twice beside the roll."
+      },
+      {
+        "id": 1,
+        "alt": "A crosspiece ends in a curved claw.",
+        "hint": "Look for a flat face at one end and a curve at the other."
+      },
+      {
+        "id": 22,
+        "alt": "A round gear has a crank to the side and a short bit below.",
+        "hint": "A small handle sticks out from the round middle."
+      }
+    ],
+    "tools": [
+      {
+        "id": 22,
+        "label": "Hand drill"
+      },
+      {
+        "id": 1,
+        "label": "Hammer"
+      },
+      {
+        "id": 12,
+        "label": "Paint roller"
+      }
+    ],
+    "answer": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Three wide ends",
+    "level": "Steady",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 16,
+        "alt": "A long, thin handle ends in a thick row of spaced teeth.",
+        "hint": "The row of teeth is nearly as wide as the handle is long."
+      },
+      {
+        "id": 23,
+        "alt": "A short grip leads to a fan with a scalloped edge.",
+        "hint": "The wide end spreads like a fan with little rounded tips."
+      },
+      {
+        "id": 11,
+        "alt": "A short handle widens into a block with a bristly edge.",
+        "hint": "One broad edge is lined with little points."
+      }
+    ],
+    "tools": [
+      {
+        "id": 23,
+        "label": "Hand broom"
+      },
+      {
+        "id": 16,
+        "label": "Rake"
+      },
+      {
+        "id": 11,
+        "label": "Paintbrush"
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Grips in pairs",
+    "level": "Steady",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 17,
+        "alt": "Short, hooked blades sit above two splayed grips.",
+        "hint": "Look at how the two blades curl in the same direction."
+      },
+      {
+        "id": 18,
+        "alt": "Two long, straight blades cross above two grips.",
+        "hint": "Look for an X with a narrow point at each blade tip."
+      },
+      {
+        "id": 7,
+        "alt": "Two curved grips meet at short, blunt jaws.",
+        "hint": "The two short jaws have broad shoulders."
+      }
+    ],
+    "tools": [
+      {
+        "id": 7,
+        "label": "Pliers"
+      },
+      {
+        "id": 18,
+        "label": "Hedge shears"
+      },
+      {
+        "id": 17,
+        "label": "Pruning shears"
+      }
+    ],
+    "answer": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Down to the tip",
+    "level": "Steady",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 21,
+        "alt": "A broad grip tapers into a long, fine spike.",
+        "hint": "The spike gets thinner almost as soon as it leaves the grip."
+      },
+      {
+        "id": 13,
+        "alt": "A narrow grip leads into a long rectangular working end.",
+        "hint": "The long flat end is roughly the width of the handle."
+      },
+      {
+        "id": 4,
+        "alt": "A slim shaft ends in a short pointed tip.",
+        "hint": "The shaft keeps its width almost to the pointed end."
+      }
+    ],
+    "tools": [
+      {
+        "id": 13,
+        "label": "Rasp"
+      },
+      {
+        "id": 4,
+        "label": "Phillips screwdriver"
+      },
+      {
+        "id": 21,
+        "label": "Awl"
+      }
+    ],
+    "answer": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Scoops and edges",
+    "level": "Steady",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 15,
+        "alt": "A short handle leads to a curved scoop with a rounded point.",
+        "hint": "Look for two bowed sides that come to a rounded point."
+      },
+      {
+        "id": 19,
+        "alt": "A bent neck joins the handle to a pointed triangle.",
+        "hint": "The triangle has a straight edge and a small bend at the handle."
+      },
+      {
+        "id": 24,
+        "alt": "A broad scoop has a straight lip and an off-center grip.",
+        "hint": "Look for a wide flat edge with a short grip near one corner."
+      }
+    ],
+    "tools": [
+      {
+        "id": 24,
+        "label": "Dustpan"
+      },
+      {
+        "id": 15,
+        "label": "Garden trowel"
+      },
+      {
+        "id": 19,
+        "label": "Masonry trowel"
+      }
+    ],
+    "answer": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "id": 14,
+    "title": "A gap in the outline",
+    "level": "Steady",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 6,
+        "alt": "One broad jaw rises above a long handle.",
+        "hint": "Look for just one open jaw on a broad handle."
+      },
+      {
+        "id": 20,
+        "alt": "A short grip flares out into a wide straight edge.",
+        "hint": "Follow the two sloping sides to the flat end."
+      },
+      {
+        "id": 5,
+        "alt": "Both ends curve around open gaps.",
+        "hint": "There is an opening at each end of the same bar."
+      }
+    ],
+    "tools": [
+      {
+        "id": 6,
+        "label": "Adjustable wrench"
+      },
+      {
+        "id": 20,
+        "label": "Putty knife"
+      },
+      {
+        "id": 5,
+        "label": "Open-end wrench"
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Across the grain",
+    "level": "Steady",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 10,
+        "alt": "A long low arch sits above a straight row of teeth.",
+        "hint": "The top forms a low arch with a short grip on the side."
+      },
+      {
+        "id": 9,
+        "alt": "A sloping blade has small teeth below a high grip.",
+        "hint": "The row of teeth leads up to a wide grip at one end."
+      },
+      {
+        "id": 2,
+        "alt": "A broad round-ended barrel sits across a straight handle.",
+        "hint": "Both ends of the head are about the same size."
+      }
+    ],
+    "tools": [
+      {
+        "id": 10,
+        "label": "Bow saw"
+      },
+      {
+        "id": 9,
+        "label": "Hand saw"
+      },
+      {
+        "id": 2,
+        "label": "Mallet"
+      }
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": 16,
+    "title": "A place for small tools",
+    "level": "Steady",
+    "rotation": 0,
+    "shadows": [
+      {
+        "id": 8,
+        "alt": "Two curved grips meet at tall, narrow jaws.",
+        "hint": "Look for two long jaws that taper toward each other."
+      },
+      {
+        "id": 3,
+        "alt": "A narrow shaft widens at its flat tip.",
+        "hint": "Follow the shaft to the small flat blade that flares out."
+      },
+      {
+        "id": 14,
+        "alt": "A rounded grip meets a narrow neck and a short flat blade.",
+        "hint": "Follow the narrow neck to a square cutting edge."
+      }
+    ],
+    "tools": [
+      {
+        "id": 3,
+        "label": "Flat screwdriver"
+      },
+      {
+        "id": 14,
+        "label": "Chisel"
+      },
+      {
+        "id": 8,
+        "label": "Long-nose pliers"
+      }
+    ],
+    "answer": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Hanging at an angle",
+    "level": "Stretch",
+    "rotation": 90,
+    "shadows": [
+      {
+        "id": 10,
+        "alt": "A long low arch sits above a straight row of teeth.",
+        "hint": "The top forms a low arch with a short grip on the side."
+      },
+      {
+        "id": 1,
+        "alt": "A crosspiece ends in a curved claw.",
+        "hint": "Look for a flat face at one end and a curve at the other."
+      },
+      {
+        "id": 2,
+        "alt": "A broad round-ended barrel sits across a straight handle.",
+        "hint": "Both ends of the head are about the same size."
+      }
+    ],
+    "tools": [
+      {
+        "id": 10,
+        "label": "Bow saw"
+      },
+      {
+        "id": 2,
+        "label": "Mallet"
+      },
+      {
+        "id": 1,
+        "label": "Hammer"
+      }
+    ],
+    "answer": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Straight or curved",
+    "level": "Stretch",
+    "rotation": 90,
+    "shadows": [
+      {
+        "id": 19,
+        "alt": "A bent neck joins the handle to a pointed triangle.",
+        "hint": "The triangle has a straight edge and a small bend at the handle."
+      },
+      {
+        "id": 15,
+        "alt": "A short handle leads to a curved scoop with a rounded point.",
+        "hint": "Look for two bowed sides that come to a rounded point."
+      },
+      {
+        "id": 20,
+        "alt": "A short grip flares out into a wide straight edge.",
+        "hint": "Follow the two sloping sides to the flat end."
+      }
+    ],
+    "tools": [
+      {
+        "id": 15,
+        "label": "Garden trowel"
+      },
+      {
+        "id": 20,
+        "label": "Putty knife"
+      },
+      {
+        "id": 19,
+        "label": "Masonry trowel"
+      }
+    ],
+    "answer": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Jaws and blades",
+    "level": "Stretch",
+    "rotation": 90,
+    "shadows": [
+      {
+        "id": 8,
+        "alt": "Two curved grips meet at tall, narrow jaws.",
+        "hint": "Look for two long jaws that taper toward each other."
+      },
+      {
+        "id": 7,
+        "alt": "Two curved grips meet at short, blunt jaws.",
+        "hint": "The two short jaws have broad shoulders."
+      },
+      {
+        "id": 17,
+        "alt": "Short, hooked blades sit above two splayed grips.",
+        "hint": "Look at how the two blades curl in the same direction."
+      }
+    ],
+    "tools": [
+      {
+        "id": 17,
+        "label": "Pruning shears"
+      },
+      {
+        "id": 8,
+        "label": "Long-nose pliers"
+      },
+      {
+        "id": 7,
+        "label": "Pliers"
+      }
+    ],
+    "answer": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Along the fence",
+    "level": "Stretch",
+    "rotation": 90,
+    "shadows": [
+      {
+        "id": 24,
+        "alt": "A broad scoop has a straight lip and an off-center grip.",
+        "hint": "Look for a wide flat edge with a short grip near one corner."
+      },
+      {
+        "id": 18,
+        "alt": "Two long, straight blades cross above two grips.",
+        "hint": "Look for an X with a narrow point at each blade tip."
+      },
+      {
+        "id": 11,
+        "alt": "A short handle widens into a block with a bristly edge.",
+        "hint": "One broad edge is lined with little points."
+      }
+    ],
+    "tools": [
+      {
+        "id": 18,
+        "label": "Hedge shears"
+      },
+      {
+        "id": 24,
+        "label": "Dustpan"
+      },
+      {
+        "id": 11,
+        "label": "Paintbrush"
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "id": 21,
+    "title": "A turn of the wrist",
+    "level": "Stretch",
+    "rotation": 90,
+    "shadows": [
+      {
+        "id": 22,
+        "alt": "A round gear has a crank to the side and a short bit below.",
+        "hint": "A small handle sticks out from the round middle."
+      },
+      {
+        "id": 6,
+        "alt": "One broad jaw rises above a long handle.",
+        "hint": "Look for just one open jaw on a broad handle."
+      },
+      {
+        "id": 5,
+        "alt": "Both ends curve around open gaps.",
+        "hint": "There is an opening at each end of the same bar."
+      }
+    ],
+    "tools": [
+      {
+        "id": 6,
+        "label": "Adjustable wrench"
+      },
+      {
+        "id": 22,
+        "label": "Hand drill"
+      },
+      {
+        "id": 5,
+        "label": "Open-end wrench"
+      }
+    ],
+    "answer": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "id": 22,
+    "title": "A corner to sweep",
+    "level": "Stretch",
+    "rotation": 90,
+    "shadows": [
+      {
+        "id": 12,
+        "alt": "A wide cylinder connects to the grip by a bent arm.",
+        "hint": "Trace the thin arm that bends twice beside the roll."
+      },
+      {
+        "id": 23,
+        "alt": "A short grip leads to a fan with a scalloped edge.",
+        "hint": "The wide end spreads like a fan with little rounded tips."
+      },
+      {
+        "id": 16,
+        "alt": "A long, thin handle ends in a thick row of spaced teeth.",
+        "hint": "The row of teeth is nearly as wide as the handle is long."
+      }
+    ],
+    "tools": [
+      {
+        "id": 16,
+        "label": "Rake"
+      },
+      {
+        "id": 12,
+        "label": "Paint roller"
+      },
+      {
+        "id": 23,
+        "label": "Hand broom"
+      }
+    ],
+    "answer": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "id": 23,
+    "title": "On the cutting bench",
+    "level": "Stretch",
+    "rotation": 90,
+    "shadows": [
+      {
+        "id": 9,
+        "alt": "A sloping blade has small teeth below a high grip.",
+        "hint": "The row of teeth leads up to a wide grip at one end."
+      },
+      {
+        "id": 13,
+        "alt": "A narrow grip leads into a long rectangular working end.",
+        "hint": "The long flat end is roughly the width of the handle."
+      },
+      {
+        "id": 14,
+        "alt": "A rounded grip meets a narrow neck and a short flat blade.",
+        "hint": "Follow the narrow neck to a square cutting edge."
+      }
+    ],
+    "tools": [
+      {
+        "id": 14,
+        "label": "Chisel"
+      },
+      {
+        "id": 9,
+        "label": "Hand saw"
+      },
+      {
+        "id": 13,
+        "label": "Rasp"
+      }
+    ],
+    "answer": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "id": 24,
+    "title": "The last three tips",
+    "level": "Stretch",
+    "rotation": 90,
+    "shadows": [
+      {
+        "id": 4,
+        "alt": "A slim shaft ends in a short pointed tip.",
+        "hint": "The shaft keeps its width almost to the pointed end."
+      },
+      {
+        "id": 21,
+        "alt": "A broad grip tapers into a long, fine spike.",
+        "hint": "The spike gets thinner almost as soon as it leaves the grip."
+      },
+      {
+        "id": 3,
+        "alt": "A narrow shaft widens at its flat tip.",
+        "hint": "Follow the shaft to the small flat blade that flares out."
+      }
+    ],
+    "tools": [
+      {
+        "id": 21,
+        "label": "Awl"
+      },
+      {
+        "id": 3,
+        "label": "Flat screwdriver"
+      },
+      {
+        "id": 4,
+        "label": "Phillips screwdriver"
+      }
+    ],
+    "answer": [
+      2,
+      0,
+      1
+    ]
+  }
+]
