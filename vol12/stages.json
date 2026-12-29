@@ -1,0 +1,610 @@
+[
+  {
+    "id": 1,
+    "scene": "A window opens on Main Street",
+    "script": "Good morning Maple Falls!",
+    "correct": "Good morning, Maple Falls!",
+    "question": "Which word needs a comma after it to set off the town you’re greeting?",
+    "options": [
+      "Good",
+      "morning"
+    ],
+    "answer": 1,
+    "hint": "Listen for the greeting and the name of the town.",
+    "reason": "“Good morning” is the greeting. The comma sets the town’s name apart, just as it would a friend’s name.",
+    "practice": "Say it to one neighbor at the window. Then send it all the way down Main Street.",
+    "theme": "First Light at the Mic",
+    "stage": 1,
+    "level": "Gentle",
+    "page": 11,
+    "activity": "A001",
+    "after": [
+      4,
+      12
+    ]
+  },
+  {
+    "id": 5,
+    "scene": "A lamp goes on in the dispatch office",
+    "script": "Lou are the buses running yet?",
+    "correct": "Lou, are the buses running yet?",
+    "question": "After which word do you put a comma when you call Lou by name?",
+    "options": [
+      "Lou",
+      "buses"
+    ],
+    "answer": 0,
+    "hint": "Find the person you’re asking.",
+    "reason": "You’re asking Lou a question. His name comes first, so the comma goes between his name and the question.",
+    "practice": "Call to Lou across the room. Leave just enough space for him to look up.",
+    "theme": "First Light at the Mic",
+    "stage": 2,
+    "level": "Gentle",
+    "page": 15,
+    "activity": "A005",
+    "after": [
+      3,
+      17
+    ]
+  },
+  {
+    "id": 9,
+    "scene": "A request comes in from the barbershop",
+    "script": "Yes we can play that again.",
+    "correct": "Yes, we can play that again.",
+    "question": "Which word takes a comma before the rest of your reply?",
+    "options": [
+      "can",
+      "Yes"
+    ],
+    "answer": 1,
+    "hint": "Say the one-word reply by itself.",
+    "reason": "“Yes” answers the request on its own. The comma separates that short reply from the promise to play the tune again.",
+    "practice": "Let the yes sound like a favor you’ve been looking forward to doing.",
+    "theme": "The Volume Knob",
+    "stage": 3,
+    "level": "Gentle",
+    "page": 19,
+    "activity": "A009",
+    "after": [
+      10,
+      3
+    ]
+  },
+  {
+    "id": 13,
+    "scene": "The host checks the sound in the hall",
+    "script": "Can you hear us folks?",
+    "correct": "Can you hear us, folks?",
+    "question": "Where does a comma go before the people you’re speaking to?",
+    "options": [
+      "us",
+      "hear"
+    ],
+    "answer": 0,
+    "hint": "Try the question without the last word.",
+    "reason": "“Can you hear us?” makes sense on its own. The word “folks” names the listeners, so a comma goes just before it.",
+    "practice": "Ask the question as if the people in the back row were old friends.",
+    "theme": "The Volume Knob",
+    "stage": 4,
+    "level": "Gentle",
+    "page": 23,
+    "activity": "A013",
+    "after": [
+      15,
+      12
+    ]
+  },
+  {
+    "id": 17,
+    "scene": "A listener has picked a side",
+    "script": "No the slow tune is on the other side.",
+    "correct": "No, the slow tune is on the other side.",
+    "question": "Which word needs a comma to separate the short answer from the correction?",
+    "options": [
+      "No",
+      "tune"
+    ],
+    "answer": 0,
+    "hint": "Find the word that could answer a yes-or-no question.",
+    "reason": "The first word is a complete reply. What follows tells the caller where to find the slow tune.",
+    "practice": "Keep “No” gentle. Give “other” a small lift as you turn the record over.",
+    "theme": "A Record Spins",
+    "stage": 5,
+    "level": "Gentle",
+    "page": 27,
+    "activity": "A017",
+    "after": [
+      2,
+      16
+    ]
+  },
+  {
+    "id": 21,
+    "scene": "The drummer has a visitor",
+    "script": "Take a bow Eddie!",
+    "correct": "Take a bow, Eddie!",
+    "question": "After which word does a comma separate the invitation from Eddie’s name?",
+    "options": [
+      "a",
+      "bow"
+    ],
+    "answer": 1,
+    "hint": "Say what you’d like the drummer to do.",
+    "reason": "“Take a bow” is the whole invitation. A comma sets off Eddie, the person you’re inviting.",
+    "practice": "Picture Eddie stepping out from behind the drums. Give him time to stand up.",
+    "theme": "A Record Spins",
+    "stage": 6,
+    "level": "Gentle",
+    "page": 31,
+    "activity": "A021",
+    "after": [
+      6,
+      10
+    ]
+  },
+  {
+    "id": 25,
+    "scene": "A grower waves from her truck",
+    "script": "Rosa how much is the sweet corn today?",
+    "correct": "Rosa, how much is the sweet corn today?",
+    "question": "Which word takes a comma to show whom you’re asking?",
+    "options": [
+      "much",
+      "Rosa"
+    ],
+    "answer": 1,
+    "hint": "Listen for the person who can give you a price.",
+    "reason": "Rosa is the person being asked. The question starts with “how,” so the comma belongs just before that word.",
+    "practice": "Ask Rosa as if you were close enough to hand her a dollar.",
+    "theme": "A Sip of Water",
+    "stage": 7,
+    "level": "Gentle",
+    "page": 35,
+    "activity": "A025",
+    "after": [
+      13,
+      4
+    ]
+  },
+  {
+    "id": 29,
+    "scene": "A note comes from the cider stand",
+    "script": "Thanks for the cider neighbors!",
+    "correct": "Thanks for the cider, neighbors!",
+    "question": "Which word comes just before the comma that sets off your listeners?",
+    "options": [
+      "cider",
+      "the"
+    ],
+    "answer": 0,
+    "hint": "The people who brought the cider come last.",
+    "reason": "The thanks are for the cider. “Neighbors” tells us whom you’re thanking, so it stands apart at the end.",
+    "practice": "Picture a pitcher on the studio desk and a stack of cups. Make the last word count.",
+    "theme": "A Sip of Water",
+    "stage": 8,
+    "level": "Gentle",
+    "page": 39,
+    "activity": "A029",
+    "after": [
+      20,
+      14
+    ]
+  },
+  {
+    "id": 33,
+    "scene": "An usher watches the curtain",
+    "script": "When the curtain rises look for a red umbrella.",
+    "correct": "When the curtain rises, look for a red umbrella.",
+    "question": "After which word does a comma close the opening time clause?",
+    "options": [
+      "curtain",
+      "rises",
+      "red"
+    ],
+    "answer": 1,
+    "hint": "The first part tells you when to look.",
+    "reason": "“When the curtain rises” tells you when. A comma separates it from the instruction to look for the umbrella.",
+    "practice": "Hold an imaginary curtain cord. Pull it on “rises” and look up before the next word.",
+    "theme": "Behind the Curtain",
+    "stage": 9,
+    "level": "Steady",
+    "page": 43,
+    "activity": "A033",
+    "after": [
+      16,
+      22,
+      37
+    ]
+  },
+  {
+    "id": 37,
+    "scene": "The matinee sells out",
+    "script": "If you missed the matinee we’ve added a show on Friday.",
+    "correct": "If you missed the matinee, we’ve added a show on Friday.",
+    "question": "Where does a comma separate the opening condition from the news?",
+    "options": [
+      "matinee",
+      "added",
+      "missed"
+    ],
+    "answer": 0,
+    "hint": "Finish the thought that starts with “If.”",
+    "reason": "“If you missed the matinee” describes the listeners who might want another chance. The new show is the news that follows.",
+    "practice": "Picture a disappointed visitor at the ticket window. Let “Friday” carry the good news.",
+    "theme": "Behind the Curtain",
+    "stage": 10,
+    "level": "Steady",
+    "page": 47,
+    "activity": "A037",
+    "after": [
+      25,
+      37,
+      13
+    ]
+  },
+  {
+    "id": 41,
+    "scene": "A boatbuilder tries the spare pair",
+    "script": "Before we talk about the boat can you tell us who named it?",
+    "correct": "Before we talk about the boat, can you tell us who named it?",
+    "question": "Which word takes a comma at the end of the introduction to this question?",
+    "options": [
+      "talk",
+      "tell",
+      "boat"
+    ],
+    "answer": 2,
+    "hint": "Find where the question beginning with “can” starts.",
+    "reason": "Everything through “boat” tells us what comes first in the interview. The comma sets up the question about the name.",
+    "practice": "Read up to the comma while looking at the boat. Turn to your guest for the question.",
+    "theme": "Headphones for Two",
+    "stage": 11,
+    "level": "Steady",
+    "page": 51,
+    "activity": "A041",
+    "after": [
+      14,
+      42,
+      29
+    ]
+  },
+  {
+    "id": 45,
+    "scene": "A quilt maker shares a secret",
+    "script": "Although the squares look alike each one has a different stitch.",
+    "correct": "Although the squares look alike, each one has a different stitch.",
+    "question": "Where does a comma mark the turn from what looks alike to what differs?",
+    "options": [
+      "squares",
+      "alike",
+      "different"
+    ],
+    "answer": 1,
+    "hint": "Finish the idea introduced by “Although.”",
+    "reason": "The opening clause ends with “alike.” The next part gives the surprising detail about the stitches.",
+    "practice": "Let the first part sound certain. Then get a little quieter as you share the secret.",
+    "theme": "Headphones for Two",
+    "stage": 12,
+    "level": "Steady",
+    "page": 55,
+    "activity": "A045",
+    "after": [
+      20,
+      31,
+      56
+    ]
+  },
+  {
+    "id": 49,
+    "scene": "A scout spots the first float",
+    "script": "As the float passes the bank lower the music a little.",
+    "correct": "As the float passes the bank, lower the music a little.",
+    "question": "After which word do you need a comma before the sound crew’s instruction?",
+    "options": [
+      "bank",
+      "float",
+      "lower"
+    ],
+    "answer": 0,
+    "hint": "Name the whole landmark before you give the cue.",
+    "reason": "“As the float passes the bank” gives the timing. The sound crew’s instruction begins with “lower.”",
+    "practice": "Lower your own voice just a touch as you give the crew its cue.",
+    "theme": "A Palm-Down Cue",
+    "stage": 13,
+    "level": "Steady",
+    "page": 59,
+    "activity": "A049",
+    "after": [
+      28,
+      12,
+      34
+    ]
+  },
+  {
+    "id": 53,
+    "scene": "The horns go quiet",
+    "script": "While the trumpets rest we can hear the shoes on the pavement.",
+    "correct": "While the trumpets rest, we can hear the shoes on the pavement.",
+    "question": "Where does the comma go between the band’s break and what we hear?",
+    "options": [
+      "trumpets",
+      "hear",
+      "rest"
+    ],
+    "answer": 2,
+    "hint": "Listen for the end of the “While” clause.",
+    "reason": "“While the trumpets rest” describes the break. The comma marks the change to the sound of marching feet.",
+    "practice": "Stop at the comma for two soft taps on the tabletop. Then bring the shoes into the story.",
+    "theme": "A Palm-Down Cue",
+    "stage": 14,
+    "level": "Steady",
+    "page": 63,
+    "activity": "A053",
+    "after": [
+      18,
+      35,
+      23
+    ]
+  },
+  {
+    "id": 57,
+    "scene": "A cook phones in a tip",
+    "script": "Once the pan is warm add a spoonful of butter.",
+    "correct": "Once the pan is warm, add a spoonful of butter.",
+    "question": "Which word ends the opening clause and needs a comma before the next step?",
+    "options": [
+      "pan",
+      "warm",
+      "spoonful"
+    ],
+    "answer": 1,
+    "hint": "What has to happen before the butter goes in?",
+    "reason": "The opening clause tells you to wait for a warm pan. The comma comes before the instruction to add the butter.",
+    "practice": "Imagine someone listening with a spoon in hand. Give that cook a beat to catch up.",
+    "theme": "At the Kitchen Table",
+    "stage": 15,
+    "level": "Steady",
+    "page": 67,
+    "activity": "A057",
+    "after": [
+      12,
+      20,
+      35
+    ]
+  },
+  {
+    "id": 61,
+    "scene": "A family recipe takes a new turn",
+    "script": "Since we’re out of pears let’s try the apples from the yard.",
+    "correct": "Since we’re out of pears, let’s try the apples from the yard.",
+    "question": "Which word takes a comma between the reason and the suggestion?",
+    "options": [
+      "pears",
+      "apples",
+      "out"
+    ],
+    "answer": 0,
+    "hint": "The first part explains why a swap makes sense.",
+    "reason": "“Since we’re out of pears” is the reason. The comma separates it from the suggestion to use apples.",
+    "practice": "Sound a little doubtful at first. Let the idea come to you just after the pause.",
+    "theme": "At the Kitchen Table",
+    "stage": 16,
+    "level": "Steady",
+    "page": 71,
+    "activity": "A061",
+    "after": [
+      24,
+      45,
+      15
+    ]
+  },
+  {
+    "id": 65,
+    "scene": "The last bus gets a new stop",
+    "script": "The bus still leaves at six but the stop has moved to the library.",
+    "correct": "The bus still leaves at six, but the stop has moved to the library.",
+    "question": "After which word does a comma belong before the change in plans?",
+    "options": [
+      "leaves",
+      "moved",
+      "six"
+    ],
+    "answer": 2,
+    "hint": "Find two complete statements joined by “but.”",
+    "reason": "The departure time stays the same. The stop changes. A comma before “but” joins those two complete statements.",
+    "practice": "Give the familiar time an even beat. Slow down on the new stop so a rider can catch it.",
+    "theme": "Cue Cards in a Row",
+    "stage": 17,
+    "level": "Stretch",
+    "page": 75,
+    "activity": "A065",
+    "after": [
+      20,
+      50,
+      27
+    ]
+  },
+  {
+    "id": 69,
+    "scene": "Wind threatens the outdoor concert",
+    "script": "If the wind picks up before the concert the band will play in the gym.",
+    "correct": "If the wind picks up before the concert, the band will play in the gym.",
+    "question": "Which word needs a comma after the whole condition for moving indoors?",
+    "options": [
+      "concert",
+      "before",
+      "wind"
+    ],
+    "answer": 0,
+    "hint": "Keep “before the concert” with the weather forecast.",
+    "reason": "The opening condition includes the time limit “before the concert.” The main clause starts with “the band.”",
+    "practice": "Read the weather part like a forecast. Give the new location the ring of an announcement.",
+    "theme": "Cue Cards in a Row",
+    "stage": 18,
+    "level": "Stretch",
+    "page": 79,
+    "activity": "A069",
+    "after": [
+      39,
+      27,
+      11
+    ]
+  },
+  {
+    "id": 73,
+    "scene": "A night clerk reaches for a key",
+    "script": "The bell rang twice behind the desk and every door upstairs flew open.",
+    "correct": "The bell rang twice behind the desk, and every door upstairs flew open.",
+    "question": "Where does a comma join the two complete parts of the hotel scene?",
+    "options": [
+      "twice",
+      "desk",
+      "upstairs"
+    ],
+    "answer": 1,
+    "hint": "Find the word just before the joining word “and.”",
+    "reason": "The bell rang and the doors flew open. Each event has its own subject and verb, so the comma goes before “and.”",
+    "practice": "Ring an imaginary bell twice. Count one silent beat before those doors fly open.",
+    "theme": "A Bell and a Block",
+    "stage": 19,
+    "level": "Stretch",
+    "page": 83,
+    "activity": "A073",
+    "after": [
+      19,
+      35,
+      59
+    ]
+  },
+  {
+    "id": 77,
+    "scene": "The footsteps stop on the landing",
+    "script": "Just as the last footstep faded away a key turned in the lock.",
+    "correct": "Just as the last footstep faded away, a key turned in the lock.",
+    "question": "Which word ends the entire opening time clause and takes the comma?",
+    "options": [
+      "footstep",
+      "key",
+      "away"
+    ],
+    "answer": 2,
+    "hint": "Keep the words “faded away” together.",
+    "reason": "“Just as the last footstep faded away” sets the time. The comma comes before the key makes a new sound.",
+    "practice": "Let your voice fade with the footsteps. Make “key” as crisp as a click.",
+    "theme": "A Bell and a Block",
+    "stage": 20,
+    "level": "Stretch",
+    "page": 87,
+    "activity": "A077",
+    "after": [
+      25,
+      42,
+      36
+    ]
+  },
+  {
+    "id": 81,
+    "scene": "The caller waits for a nod",
+    "script": "I’ll call the first four steps and you can lead the turn back home.",
+    "correct": "I’ll call the first four steps, and you can lead the turn back home.",
+    "question": "Where does the comma go before the second caller’s part begins?",
+    "options": [
+      "four",
+      "steps",
+      "lead"
+    ],
+    "answer": 1,
+    "hint": "Listen for the change from “I’ll” to “you can.”",
+    "reason": "The first caller calls the steps. The second leads the turn. The comma goes before “and” because each part could stand alone.",
+    "practice": "Read up to the comma. Let a partner take the rest, or turn your head for the second voice.",
+    "theme": "Two Voices, One Mic",
+    "stage": 21,
+    "level": "Stretch",
+    "page": 91,
+    "activity": "A081",
+    "after": [
+      24,
+      30,
+      47
+    ]
+  },
+  {
+    "id": 85,
+    "scene": "A pair joins at the far end",
+    "script": "Even if the line stretches past the piano leave room for one more couple.",
+    "correct": "Even if the line stretches past the piano, leave room for one more couple.",
+    "question": "After which word does the opening condition end with a comma?",
+    "options": [
+      "piano",
+      "stretches",
+      "room"
+    ],
+    "answer": 0,
+    "hint": "Where does the direction to make space begin?",
+    "reason": "The line might reach past the piano. That whole condition comes before the instruction that begins with “leave.”",
+    "practice": "Look down the imaginary line. Let your voice open up as you make room for two more.",
+    "theme": "Two Voices, One Mic",
+    "stage": 22,
+    "level": "Stretch",
+    "page": 95,
+    "activity": "A085",
+    "after": [
+      41,
+      26,
+      52
+    ]
+  },
+  {
+    "id": 89,
+    "scene": "One light stays on after the show",
+    "script": "Our booth goes dark at ten but the night crew keeps a lamp in the window.",
+    "correct": "Our booth goes dark at ten, but the night crew keeps a lamp in the window.",
+    "question": "Where do you put the comma between the two parts of this contrast?",
+    "options": [
+      "dark",
+      "crew",
+      "ten"
+    ],
+    "answer": 2,
+    "hint": "Find the word linking the two complete statements.",
+    "reason": "The booth goes dark. The night crew keeps a light on. A comma just before “but” separates the two sides of that contrast.",
+    "practice": "Let the first half settle into darkness. Read the rest as if that lamp were meant for one person.",
+    "theme": "The Last Fader",
+    "stage": 23,
+    "level": "Stretch",
+    "page": 99,
+    "activity": "A089",
+    "after": [
+      19,
+      45,
+      26
+    ]
+  },
+  {
+    "id": 93,
+    "scene": "The early route makes one last stop",
+    "script": "When the last bus turns onto Main Street we’ll play your song again.",
+    "correct": "When the last bus turns onto Main Street, we’ll play your song again.",
+    "question": "Which word needs a comma after the full cue for starting the song?",
+    "options": [
+      "Street",
+      "bus",
+      "turns"
+    ],
+    "answer": 0,
+    "hint": "Keep the whole street name in the first part.",
+    "reason": "The opening clause tells us exactly when to play the song. It ends after both words of the street name, just before “we’ll.”",
+    "practice": "Watch the bus turn the corner in your mind. Then send the last few words straight to the driver.",
+    "theme": "The Last Fader",
+    "stage": 24,
+    "level": "Stretch",
+    "page": 103,
+    "activity": "A093",
+    "after": [
+      40,
+      17,
+      23
+    ]
+  }
+]

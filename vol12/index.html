@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; font-src 'none'; frame-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Bonus Radio Script Game · ACT Volume 12 · Wren &amp; Reason</title>
+<style>
+:root{--navy:#193C65;--ink:#162d49;--cream:#F7F1E3;--gold:#f4c576;--rust:#8a391d;--edge:#c3bba9;--good:#175040;--soft:#e5f3eb;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{font:112.5%/1.46 Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);overflow-wrap:anywhere}
+body,h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;color:var(--navy);text-wrap:balance}
+h1{font-size:clamp(1.6rem,4.9vw,2.4rem);color:var(--cream)}
+h2{font-size:clamp(1.6rem,4vw,2.1rem)}
+h3{font-size:1.4rem}
+button,input{appearance:none;min-width:52px;min-height:54px;font:inherit;line-height:1.25;font-weight:700;color:var(--navy);background:white;border:2px solid var(--navy);border-radius:10px;cursor:pointer;padding:10px 16px;touch-action:manipulation}
+button:disabled{cursor:default;color:#454f5b;border-color:#7d858b;background:#f1f0ec}
+button.solid{background:var(--navy);color:white}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:4px solid var(--rust);outline-offset:3px}
+[tabindex]{scroll-margin-block-start:14px}
+@media(hover:hover){button:enabled:hover{box-shadow:0 0 0 3px #d6ac64}}
+.wrap{width:min(860px,94%);margin:auto}
+header{background:var(--navy);border-bottom:5px solid var(--gold);color:var(--cream)}
+.mast,.row,.nav,.brand,.group{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mast{padding:20px 0;flex-wrap:nowrap;gap:20px}
+.brand{color:#ffe1a7;font-weight:bold;line-height:1.2;gap:8px;margin-bottom:6px}
+.mic{flex:none;width:78px}
+.wave{width:123px;margin-left:auto;flex:none}
+.nav{padding:16px 0;flex-wrap:nowrap;gap:20px}
+.meter{flex:auto;line-height:1.2;font-weight:bold}
+.track{margin-top:7px;height:10px;background:#ded6c6;border-radius:10px}
+#fill{height:100%;background:var(--navy);border-radius:10px}
+.row{justify-content:space-between;gap:8px}
+.panel{padding:clamp(16px,3vw,30px);border:1px solid var(--edge);border-radius:16px;background:white;box-shadow:0 4px 0 #e9e1d1;margin-bottom:20px}
+.stage{font-weight:700;color:var(--rust);margin-bottom:10px}
+#studio{border-top:5px solid var(--navy)}
+#scene{margin-top:7px}
+#script{font:700 clamp(1.45rem,4vw,1.9rem)/1.33 var(--serif);color:var(--navy);border-left:5px solid var(--gold);background:var(--cream);padding:17px 22px;margin:18px 0;border-radius:0 9px 9px 0}
+mark{background:#ffdf93;color:#58240e;border-radius:4px}
+#question{font-size:1.12rem;font-weight:700;line-height:1.35}
+#options{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0}
+#options button{flex:1 1 160px;display:flex;align-items:center;gap:12px;font-size:1.15rem;text-align:left;padding:10px 14px;min-height:60px}
+.letter{display:grid;place-items:center;flex:none;width:1.75rem;height:1.75rem;border-radius:50%;font-size:1rem;background:var(--navy);color:white}
+#options .yes{border-color:var(--good);color:var(--good);background:var(--soft)}
+#options .no{border-color:var(--rust);color:var(--rust);background:#fff1dc}
+#options .yes .letter{background:var(--good)}
+#options .no .letter{background:var(--rust)}
+.note{background:#fff3da;color:#653015;border-radius:10px;padding:15px 18px;margin-bottom:12px}
+.note.good{background:var(--soft);color:var(--good)}
+.note strong{display:block;margin-bottom:4px;font-size:1.12rem}
+.note p+p{margin-top:8px}
+#practice{font-family:var(--serif);font-size:1.16rem}
+#hintbox{background:#edf3f9;color:var(--navy);margin-top:12px}
+#unlock h2,#list h2{margin-bottom:10px}
+#unlock p{margin-bottom:12px}
+#code{width:8em;letter-spacing:.16em;cursor:text}
+#warning{font-weight:bold;color:var(--rust);margin-top:12px}
+#list h3{margin:20px 0 12px}
+#list .group{display:grid;grid-template-columns:repeat(4,1fr)}
+#list .group button{display:grid;justify-items:center;gap:5px;padding:10px 4px}
+#list .group button b{font:700 1.4rem/1.15 var(--serif)}
+#list [aria-current]{box-shadow:inset 0 -5px var(--navy);background:#eaf0f7}
+#list .checked{background:var(--soft);color:var(--good);border-color:var(--good)}
+footer{padding:4px 0 26px;text-align:center}
+footer p{margin-bottom:10px}
+#confirm{margin:14px 0}
+#confirm .group{justify-content:center}
+#status{font-weight:bold}
+@media(max-width:720px){.wave{display:none}.mic{width:56px}.mast{gap:14px;padding:14px 0}.nav{gap:12px;padding:12px 0}.nav button{padding-inline:10px}.brand{gap:4px}.group{gap:8px}#list .group{grid-template-columns:repeat(2,1fr)}#options{gap:10px}#script{padding:13px 14px;margin:14px 0}}
+@media(max-width:510px){#options button{flex-basis:100%;min-height:54px;padding:7px 12px}.mic{width:45px}.mast{gap:10px}.brand{letter-spacing:-.03em}#studio .row button{flex-grow:1}.stage{gap:2px 8px}}
+@media(max-width:365px){.mic{display:none}#list .group{gap:8px}.panel{padding:13px}}
+@media(forced-colors:active){#fill,.letter{border:2px solid CanvasText}.track{outline:1px solid CanvasText}}
+
+.wrap{width:min(1080px,94%)}
+.rail{padding-block:6px}
+.publisher{font:700 1.4rem/1 var(--serif);color:var(--navy);display:flex;align-items:center;gap:8px}
+#help{background:none;border:none;padding-inline:6px;text-decoration:underline;text-underline-offset:4px}
+dialog{max-width:min(90vw,510px);border-radius:16px;border:2px solid var(--navy);background:var(--cream);color:var(--ink);padding:24px}
+dialog::backdrop{background:#10263ebd}
+dialog p{margin:16px 0}
+.subtitle{font:1.17rem/1.25 var(--serif);margin-top:5px}
+.mast>div{flex:auto;text-align:center}
+.brand{justify-content:center;letter-spacing:.04em}
+.mast{padding:14px 0}
+header{border-block:4px solid #bf9045}
+.mic{width:88px;margin:0 16px}
+.wave{margin:0}
+#unlock .group label{width:100%}
+#unlock #code{flex:auto;width:6em;min-width:5em}
+#unlock h2{font-size:1.55rem}
+.panel{background:#fffdf7}
+#script{background:#f5edda}
+#script,#question{ text-wrap:balance }
+#scene,#why,#practice{ text-wrap:pretty }
+@media(min-width:910px) and (max-width:1060px){#options:has(button:nth-child(3)) button{flex-basis:100%}}
+#studio .stage{border-bottom:1px solid var(--edge);padding-bottom:12px}
+#reset{border-width:1px}
+#status{color:var(--good)}
+@media(min-width:910px){
+ main.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,34%);grid-template-rows:auto 1fr;gap:18px 22px;margin-top:22px;align-items:start}
+ .play{grid-area:1/1/3/2}
+ .nav,aside{grid-column:2;min-width:0}
+ .nav{flex-wrap:wrap;background:#fffdf7;padding:20px 24px;border:1px solid var(--edge);border-radius:16px;box-shadow:0 4px 0 #e9e1d1;gap:14px}
+ .meter,#toggle{width:100%}
+ .meter{font-size:1.17rem}
+ .track{height:14px;margin-top:12px}
+ #unlock{padding:21px}
+ #list .group{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:720px){
+ .mast>div{text-align:left}.brand{justify-content:flex-start}
+ .mic{width:55px;margin:0}
+ .publisher{font-size:1.17rem;gap:5px}
+ .mast{padding:10px 0}
+ .subtitle{font-size:1rem}
+ .rail{padding:1px 0}
+}
+@media(max-width:365px){.publisher{font-size:1rem}.publisher svg{width:30px}.rail{gap:0}}
+</style>
+</head>
+<body>
+<div class="wrap row rail">
+<div class="publisher"><!-- char_01 --><svg viewBox="0 0 100 100" width="42" height="42" aria-hidden="true">
+  <path fill="#193c65" d="M50 15Q28 12 14 4Q9 16 15 32C-3 68 25 90 50 90S103 68 85 32Q91 16 86 4Q72 12 50 15Z"/>
+  <path fill="#e7ac52" d="M18 12L36 20L20 28ZM82 12L64 20L80 28Z"/>
+  <ellipse cx="50" cy="60" rx="27" ry="26" fill="#fae6bc"/>
+  <path fill="#436685" d="M15 53Q28 52 31 82Q14 74 15 53M85 53Q72 52 69 82Q86 74 85 53"/>
+  <g stroke="#b77832" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M39 66l4 3 4-3m6 0 4 3 4-3m-15 9 4 3 4-3"/>
+  </g>
+  <g stroke="#193c65" stroke-width="4">
+    <circle cx="32" cy="40" r="20" fill="#fff9e8"/><circle cx="68" cy="40" r="20" fill="#fff9e8"/>
+  </g>
+  <circle cx="33" cy="40" r="10" fill="#193c65"/><circle cx="67" cy="40" r="10" fill="#193c65"/>
+  <circle cx="36" cy="36" r="3.4" fill="#fffdf4"/><circle cx="70" cy="36" r="3.4" fill="#fffdf4"/>
+  <path d="M41 51L50 46 59 51 50 63Z" fill="#efa941" stroke="#193c65" stroke-width="2"/>
+  <path d="M14 89H86" stroke="#193c65" stroke-width="6" stroke-linecap="round"/>
+  <path d="M32 86v6m7-6v6m22-6v6m7-6v6" stroke="#d49436" stroke-width="5" stroke-linecap="round"/>
+</svg>Wren &amp; Reason</div>
+<button id="help">How to play</button>
+</div>
+<dialog id="guide" aria-labelledby="how">
+<h2 id="how">Mark the pause</h2>
+<p>Read the line as if you were on the radio. One comma is missing. Choose the word that comes just before it.</p>
+<p>For example, in “Thanks, Sam!” the comma comes after “Thanks.”</p>
+<p>Try a hint whenever you like. After you place the comma, read the new line aloud or follow it silently. Nothing is recorded.</p>
+<button class="solid" id="back">Back to the booth</button>
+</dialog>
+<header>
+<div class="wrap mast">
+<svg class="mic" aria-hidden="true" viewBox="0 0 72 92" fill="none" stroke="#ffdfa2" stroke-linecap="round" stroke-width="4">
+<path d="M8 35v6a28 28 0 0 0 56 0v-6M36 69v14m-17 4h34"/>
+<rect x="17" y="4" width="38" height="55" rx="18" fill="#fbf5e7" stroke="#fbf5e7"/>
+<path stroke="#193C65" d="M18 19h11m-11 9h11m-11 9h11m14-18h11m-11 9h11m-11 9h11M31 48h10"/>
+</svg>
+<div>
+<div class="brand">ACT · Volume 12</div>
+<h1>The Radio Booth Is Yours</h1>
+<p class="subtitle">Bonus Radio Script Game</p>
+</div>
+<svg class="wave" aria-hidden="true" viewBox="0 0 124 76" stroke="#f4c576" stroke-width="4" stroke-linecap="round"><path d="M4 37v2m7-8v14m7-22v30m7-35v40m7-30v20m7-13v6m7-24v42m7-52v62m7-42v22m7-17v12m7-24v36m7-43v50m7-36v22m7-14v6m7-20v34m7-28v22m7-14v6m7-3v1"/></svg>
+</div>
+</header>
+<main class="wrap">
+<nav class="nav" aria-label="Game progress">
+<div class="meter"><span id="count"></span><div class="track" aria-hidden="true"><div id="fill"></div></div></div>
+<button id="toggle" aria-expanded="false" aria-controls="list">Stage list</button>
+</nav>
+<div class="play">
+<section id="list" class="panel" hidden aria-labelledby="board">
+<div class="row"><h2 id="board" tabindex="-1">Stage list</h2><button id="close">Back to script</button></div>
+<button id="toCode" class="solid">Unlock stages 3–24</button>
+<div id="grid"></div>
+</section>
+<section id="studio" class="panel" aria-labelledby="theme">
+<div class="stage row"><span id="number"></span><span id="page"></span></div>
+<h2 id="theme" tabindex="-1"></h2>
+<p id="scene"></p>
+<p id="script"></p>
+<p id="question"></p>
+<div id="options" role="group" aria-labelledby="question"></div>
+<div aria-live="polite" aria-atomic="true">
+<div id="feedback" hidden class="note">
+<strong id="result"></strong>
+<p id="why"></p>
+<p id="practice"></p>
+</div>
+</div>
+<div class="row">
+<button id="tip" aria-controls="hintbox" aria-expanded="false">Show hint</button>
+<button id="replay" hidden>Try again</button>
+<button id="next" class="solid" hidden>Next stage</button>
+</div>
+<p id="hintbox" class="note" hidden></p>
+</section>
+</div>
+<aside>
+<section id="unlock" aria-labelledby="key" class="panel">
+<h2 id="key">Open all 24 stages</h2>
+<p>Try stages 1 and 2 without a code. Find the four-digit code on the Bonus Radio Script Game page of your ACT Volume 12 book. It’s on page 191.</p>
+<div class="group">
+<label for="code">Book code</label>
+<input id="code" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="warning">
+<button class="solid" id="apply">Unlock</button>
+</div>
+<div id="warning" role="alert"></div>
+</section>
+<footer>
+<p aria-live="polite" id="status"></p>
+<p id="saved">Your place is saved on this device.</p>
+<button id="reset" aria-controls="confirm" aria-expanded="false">Reset progress</button>
+<div class="note" id="confirm" hidden>
+<p>Clear your completed stages and return to stage 1? Any unlocked stages will stay open.</p>
+<div class="group"><button id="cancel">Keep playing</button><button class="solid" id="clear">Clear progress</button></div>
+</div>
+<p style="margin-top:20px">Bonus Radio Script Game<br>Wren &amp; Reason · Eunju Song</p>
+</footer>
+</aside>
+</main>
+<script id="data" type="application/json">[
+  {
+    "id": 1,
+    "scene": "A window opens on Main Street",
+    "script": "Good morning Maple Falls!",
+    "correct": "Good morning, Maple Falls!",
+    "question": "Which word needs a comma after it to set off the town you’re greeting?",
+    "options": [
+      "Good",
+      "morning"
+    ],
+    "answer": 1,
+    "hint": "Listen for the greeting and the name of the town.",
+    "reason": "“Good morning” is the greeting. The comma sets the town’s name apart, just as it would a friend’s name.",
+    "practice": "Say it to one neighbor at the window. Then send it all the way down Main Street.",
+    "theme": "First Light at the Mic",
+    "stage": 1,
+    "level": "Gentle",
+    "page": 11,
+    "activity": "A001",
+    "after": [
+      4,
+      12
+    ]
+  },
+  {
+    "id": 5,
+    "scene": "A lamp goes on in the dispatch office",
+    "script": "Lou are the buses running yet?",
+    "correct": "Lou, are the buses running yet?",
+    "question": "After which word do you put a comma when you call Lou by name?",
+    "options": [
+      "Lou",
+      "buses"
+    ],
+    "answer": 0,
+    "hint": "Find the person you’re asking.",
+    "reason": "You’re asking Lou a question. His name comes first, so the comma goes between his name and the question.",
+    "practice": "Call to Lou across the room. Leave just enough space for him to look up.",
+    "theme": "First Light at the Mic",
+    "stage": 2,
+    "level": "Gentle",
+    "page": 15,
+    "activity": "A005",
+    "after": [
+      3,
+      17
+    ]
+  },
+  {
+    "id": 9,
+    "scene": "A request comes in from the barbershop",
+    "script": "Yes we can play that again.",
+    "correct": "Yes, we can play that again.",
+    "question": "Which word takes a comma before the rest of your reply?",
+    "options": [
+      "can",
+      "Yes"
+    ],
+    "answer": 1,
+    "hint": "Say the one-word reply by itself.",
+    "reason": "“Yes” answers the request on its own. The comma separates that short reply from the promise to play the tune again.",
+    "practice": "Let the yes sound like a favor you’ve been looking forward to doing.",
+    "theme": "The Volume Knob",
+    "stage": 3,
+    "level": "Gentle",
+    "page": 19,
+    "activity": "A009",
+    "after": [
+      10,
+      3
+    ]
+  },
+  {
+    "id": 13,
+    "scene": "The host checks the sound in the hall",
+    "script": "Can you hear us folks?",
+    "correct": "Can you hear us, folks?",
+    "question": "Where does a comma go before the people you’re speaking to?",
+    "options": [
+      "us",
+      "hear"
+    ],
+    "answer": 0,
+    "hint": "Try the question without the last word.",
+    "reason": "“Can you hear us?” makes sense on its own. The word “folks” names the listeners, so a comma goes just before it.",
+    "practice": "Ask the question as if the people in the back row were old friends.",
+    "theme": "The Volume Knob",
+    "stage": 4,
+    "level": "Gentle",
+    "page": 23,
+    "activity": "A013",
+    "after": [
+      15,
+      12
+    ]
+  },
+  {
+    "id": 17,
+    "scene": "A listener has picked a side",
+    "script": "No the slow tune is on the other side.",
+    "correct": "No, the slow tune is on the other side.",
+    "question": "Which word needs a comma to separate the short answer from the correction?",
+    "options": [
+      "No",
+      "tune"
+    ],
+    "answer": 0,
+    "hint": "Find the word that could answer a yes-or-no question.",
+    "reason": "The first word is a complete reply. What follows tells the caller where to find the slow tune.",
+    "practice": "Keep “No” gentle. Give “other” a small lift as you turn the record over.",
+    "theme": "A Record Spins",
+    "stage": 5,
+    "level": "Gentle",
+    "page": 27,
+    "activity": "A017",
+    "after": [
+      2,
+      16
+    ]
+  },
+  {
+    "id": 21,
+    "scene": "The drummer has a visitor",
+    "script": "Take a bow Eddie!",
+    "correct": "Take a bow, Eddie!",
+    "question": "After which word does a comma separate the invitation from Eddie’s name?",
+    "options": [
+      "a",
+      "bow"
+    ],
+    "answer": 1,
+    "hint": "Say what you’d like the drummer to do.",
+    "reason": "“Take a bow” is the whole invitation. A comma sets off Eddie, the person you’re inviting.",
+    "practice": "Picture Eddie stepping out from behind the drums. Give him time to stand up.",
+    "theme": "A Record Spins",
+    "stage": 6,
+    "level": "Gentle",
+    "page": 31,
+    "activity": "A021",
+    "after": [
+      6,
+      10
+    ]
+  },
+  {
+    "id": 25,
+    "scene": "A grower waves from her truck",
+    "script": "Rosa how much is the sweet corn today?",
+    "correct": "Rosa, how much is the sweet corn today?",
+    "question": "Which word takes a comma to show whom you’re asking?",
+    "options": [
+      "much",
+      "Rosa"
+    ],
+    "answer": 1,
+    "hint": "Listen for the person who can give you a price.",
+    "reason": "Rosa is the person being asked. The question starts with “how,” so the comma belongs just before that word.",
+    "practice": "Ask Rosa as if you were close enough to hand her a dollar.",
+    "theme": "A Sip of Water",
+    "stage": 7,
+    "level": "Gentle",
+    "page": 35,
+    "activity": "A025",
+    "after": [
+      13,
+      4
+    ]
+  },
+  {
+    "id": 29,
+    "scene": "A note comes from the cider stand",
+    "script": "Thanks for the cider neighbors!",
+    "correct": "Thanks for the cider, neighbors!",
+    "question": "Which word comes just before the comma that sets off your listeners?",
+    "options": [
+      "cider",
+      "the"
+    ],
+    "answer": 0,
+    "hint": "The people who brought the cider come last.",
+    "reason": "The thanks are for the cider. “Neighbors” tells us whom you’re thanking, so it stands apart at the end.",
+    "practice": "Picture a pitcher on the studio desk and a stack of cups. Make the last word count.",
+    "theme": "A Sip of Water",
+    "stage": 8,
+    "level": "Gentle",
+    "page": 39,
+    "activity": "A029",
+    "after": [
+      20,
+      14
+    ]
+  },
+  {
+    "id": 33,
+    "scene": "An usher watches the curtain",
+    "script": "When the curtain rises look for a red umbrella.",
+    "correct": "When the curtain rises, look for a red umbrella.",
+    "question": "After which word does a comma close the opening time clause?",
+    "options": [
+      "curtain",
+      "rises",
+      "red"
+    ],
+    "answer": 1,
+    "hint": "The first part tells you when to look.",
+    "reason": "“When the curtain rises” tells you when. A comma separates it from the instruction to look for the umbrella.",
+    "practice": "Hold an imaginary curtain cord. Pull it on “rises” and look up before the next word.",
+    "theme": "Behind the Curtain",
+    "stage": 9,
+    "level": "Steady",
+    "page": 43,
+    "activity": "A033",
+    "after": [
+      16,
+      22,
+      37
+    ]
+  },
+  {
+    "id": 37,
+    "scene": "The matinee sells out",
+    "script": "If you missed the matinee we’ve added a show on Friday.",
+    "correct": "If you missed the matinee, we’ve added a show on Friday.",
+    "question": "Where does a comma separate the opening condition from the news?",
+    "options": [
+      "matinee",
+      "added",
+      "missed"
+    ],
+    "answer": 0,
+    "hint": "Finish the thought that starts with “If.”",
+    "reason": "“If you missed the matinee” describes the listeners who might want another chance. The new show is the news that follows.",
+    "practice": "Picture a disappointed visitor at the ticket window. Let “Friday” carry the good news.",
+    "theme": "Behind the Curtain",
+    "stage": 10,
+    "level": "Steady",
+    "page": 47,
+    "activity": "A037",
+    "after": [
+      25,
+      37,
+      13
+    ]
+  },
+  {
+    "id": 41,
+    "scene": "A boatbuilder tries the spare pair",
+    "script": "Before we talk about the boat can you tell us who named it?",
+    "correct": "Before we talk about the boat, can you tell us who named it?",
+    "question": "Which word takes a comma at the end of the introduction to this question?",
+    "options": [
+      "talk",
+      "tell",
+      "boat"
+    ],
+    "answer": 2,
+    "hint": "Find where the question beginning with “can” starts.",
+    "reason": "Everything through “boat” tells us what comes first in the interview. The comma sets up the question about the name.",
+    "practice": "Read up to the comma while looking at the boat. Turn to your guest for the question.",
+    "theme": "Headphones for Two",
+    "stage": 11,
+    "level": "Steady",
+    "page": 51,
+    "activity": "A041",
+    "after": [
+      14,
+      42,
+      29
+    ]
+  },
+  {
+    "id": 45,
+    "scene": "A quilt maker shares a secret",
+    "script": "Although the squares look alike each one has a different stitch.",
+    "correct": "Although the squares look alike, each one has a different stitch.",
+    "question": "Where does a comma mark the turn from what looks alike to what differs?",
+    "options": [
+      "squares",
+      "alike",
+      "different"
+    ],
+    "answer": 1,
+    "hint": "Finish the idea introduced by “Although.”",
+    "reason": "The opening clause ends with “alike.” The next part gives the surprising detail about the stitches.",
+    "practice": "Let the first part sound certain. Then get a little quieter as you share the secret.",
+    "theme": "Headphones for Two",
+    "stage": 12,
+    "level": "Steady",
+    "page": 55,
+    "activity": "A045",
+    "after": [
+      20,
+      31,
+      56
+    ]
+  },
+  {
+    "id": 49,
+    "scene": "A scout spots the first float",
+    "script": "As the float passes the bank lower the music a little.",
+    "correct": "As the float passes the bank, lower the music a little.",
+    "question": "After which word do you need a comma before the sound crew’s instruction?",
+    "options": [
+      "bank",
+      "float",
+      "lower"
+    ],
+    "answer": 0,
+    "hint": "Name the whole landmark before you give the cue.",
+    "reason": "“As the float passes the bank” gives the timing. The sound crew’s instruction begins with “lower.”",
+    "practice": "Lower your own voice just a touch as you give the crew its cue.",
+    "theme": "A Palm-Down Cue",
+    "stage": 13,
+    "level": "Steady",
+    "page": 59,
+    "activity": "A049",
+    "after": [
+      28,
+      12,
+      34
+    ]
+  },
+  {
+    "id": 53,
+    "scene": "The horns go quiet",
+    "script": "While the trumpets rest we can hear the shoes on the pavement.",
+    "correct": "While the trumpets rest, we can hear the shoes on the pavement.",
+    "question": "Where does the comma go between the band’s break and what we hear?",
+    "options": [
+      "trumpets",
+      "hear",
+      "rest"
+    ],
+    "answer": 2,
+    "hint": "Listen for the end of the “While” clause.",
+    "reason": "“While the trumpets rest” describes the break. The comma marks the change to the sound of marching feet.",
+    "practice": "Stop at the comma for two soft taps on the tabletop. Then bring the shoes into the story.",
+    "theme": "A Palm-Down Cue",
+    "stage": 14,
+    "level": "Steady",
+    "page": 63,
+    "activity": "A053",
+    "after": [
+      18,
+      35,
+      23
+    ]
+  },
+  {
+    "id": 57,
+    "scene": "A cook phones in a tip",
+    "script": "Once the pan is warm add a spoonful of butter.",
+    "correct": "Once the pan is warm, add a spoonful of butter.",
+    "question": "Which word ends the opening clause and needs a comma before the next step?",
+    "options": [
+      "pan",
+      "warm",
+      "spoonful"
+    ],
+    "answer": 1,
+    "hint": "What has to happen before the butter goes in?",
+    "reason": "The opening clause tells you to wait for a warm pan. The comma comes before the instruction to add the butter.",
+    "practice": "Imagine someone listening with a spoon in hand. Give that cook a beat to catch up.",
+    "theme": "At the Kitchen Table",
+    "stage": 15,
+    "level": "Steady",
+    "page": 67,
+    "activity": "A057",
+    "after": [
+      12,
+      20,
+      35
+    ]
+  },
+  {
+    "id": 61,
+    "scene": "A family recipe takes a new turn",
+    "script": "Since we’re out of pears let’s try the apples from the yard.",
+    "correct": "Since we’re out of pears, let’s try the apples from the yard.",
+    "question": "Which word takes a comma between the reason and the suggestion?",
+    "options": [
+      "pears",
+      "apples",
+      "out"
+    ],
+    "answer": 0,
+    "hint": "The first part explains why a swap makes sense.",
+    "reason": "“Since we’re out of pears” is the reason. The comma separates it from the suggestion to use apples.",
+    "practice": "Sound a little doubtful at first. Let the idea come to you just after the pause.",
+    "theme": "At the Kitchen Table",
+    "stage": 16,
+    "level": "Steady",
+    "page": 71,
+    "activity": "A061",
+    "after": [
+      24,
+      45,
+      15
+    ]
+  },
+  {
+    "id": 65,
+    "scene": "The last bus gets a new stop",
+    "script": "The bus still leaves at six but the stop has moved to the library.",
+    "correct": "The bus still leaves at six, but the stop has moved to the library.",
+    "question": "After which word does a comma belong before the change in plans?",
+    "options": [
+      "leaves",
+      "moved",
+      "six"
+    ],
+    "answer": 2,
+    "hint": "Find two complete statements joined by “but.”",
+    "reason": "The departure time stays the same. The stop changes. A comma before “but” joins those two complete statements.",
+    "practice": "Give the familiar time an even beat. Slow down on the new stop so a rider can catch it.",
+    "theme": "Cue Cards in a Row",
+    "stage": 17,
+    "level": "Stretch",
+    "page": 75,
+    "activity": "A065",
+    "after": [
+      20,
+      50,
+      27
+    ]
+  },
+  {
+    "id": 69,
+    "scene": "Wind threatens the outdoor concert",
+    "script": "If the wind picks up before the concert the band will play in the gym.",
+    "correct": "If the wind picks up before the concert, the band will play in the gym.",
+    "question": "Which word needs a comma after the whole condition for moving indoors?",
+    "options": [
+      "concert",
+      "before",
+      "wind"
+    ],
+    "answer": 0,
+    "hint": "Keep “before the concert” with the weather forecast.",
+    "reason": "The opening condition includes the time limit “before the concert.” The main clause starts with “the band.”",
+    "practice": "Read the weather part like a forecast. Give the new location the ring of an announcement.",
+    "theme": "Cue Cards in a Row",
+    "stage": 18,
+    "level": "Stretch",
+    "page": 79,
+    "activity": "A069",
+    "after": [
+      39,
+      27,
+      11
+    ]
+  },
+  {
+    "id": 73,
+    "scene": "A night clerk reaches for a key",
+    "script": "The bell rang twice behind the desk and every door upstairs flew open.",
+    "correct": "The bell rang twice behind the desk, and every door upstairs flew open.",
+    "question": "Where does a comma join the two complete parts of the hotel scene?",
+    "options": [
+      "twice",
+      "desk",
+      "upstairs"
+    ],
+    "answer": 1,
+    "hint": "Find the word just before the joining word “and.”",
+    "reason": "The bell rang and the doors flew open. Each event has its own subject and verb, so the comma goes before “and.”",
+    "practice": "Ring an imaginary bell twice. Count one silent beat before those doors fly open.",
+    "theme": "A Bell and a Block",
+    "stage": 19,
+    "level": "Stretch",
+    "page": 83,
+    "activity": "A073",
+    "after": [
+      19,
+      35,
+      59
+    ]
+  },
+  {
+    "id": 77,
+    "scene": "The footsteps stop on the landing",
+    "script": "Just as the last footstep faded away a key turned in the lock.",
+    "correct": "Just as the last footstep faded away, a key turned in the lock.",
+    "question": "Which word ends the entire opening time clause and takes the comma?",
+    "options": [
+      "footstep",
+      "key",
+      "away"
+    ],
+    "answer": 2,
+    "hint": "Keep the words “faded away” together.",
+    "reason": "“Just as the last footstep faded away” sets the time. The comma comes before the key makes a new sound.",
+    "practice": "Let your voice fade with the footsteps. Make “key” as crisp as a click.",
+    "theme": "A Bell and a Block",
+    "stage": 20,
+    "level": "Stretch",
+    "page": 87,
+    "activity": "A077",
+    "after": [
+      25,
+      42,
+      36
+    ]
+  },
+  {
+    "id": 81,
+    "scene": "The caller waits for a nod",
+    "script": "I’ll call the first four steps and you can lead the turn back home.",
+    "correct": "I’ll call the first four steps, and you can lead the turn back home.",
+    "question": "Where does the comma go before the second caller’s part begins?",
+    "options": [
+      "four",
+      "steps",
+      "lead"
+    ],
+    "answer": 1,
+    "hint": "Listen for the change from “I’ll” to “you can.”",
+    "reason": "The first caller calls the steps. The second leads the turn. The comma goes before “and” because each part could stand alone.",
+    "practice": "Read up to the comma. Let a partner take the rest, or turn your head for the second voice.",
+    "theme": "Two Voices, One Mic",
+    "stage": 21,
+    "level": "Stretch",
+    "page": 91,
+    "activity": "A081",
+    "after": [
+      24,
+      30,
+      47
+    ]
+  },
+  {
+    "id": 85,
+    "scene": "A pair joins at the far end",
+    "script": "Even if the line stretches past the piano leave room for one more couple.",
+    "correct": "Even if the line stretches past the piano, leave room for one more couple.",
+    "question": "After which word does the opening condition end with a comma?",
+    "options": [
+      "piano",
+      "stretches",
+      "room"
+    ],
+    "answer": 0,
+    "hint": "Where does the direction to make space begin?",
+    "reason": "The line might reach past the piano. That whole condition comes before the instruction that begins with “leave.”",
+    "practice": "Look down the imaginary line. Let your voice open up as you make room for two more.",
+    "theme": "Two Voices, One Mic",
+    "stage": 22,
+    "level": "Stretch",
+    "page": 95,
+    "activity": "A085",
+    "after": [
+      41,
+      26,
+      52
+    ]
+  },
+  {
+    "id": 89,
+    "scene": "One light stays on after the show",
+    "script": "Our booth goes dark at ten but the night crew keeps a lamp in the window.",
+    "correct": "Our booth goes dark at ten, but the night crew keeps a lamp in the window.",
+    "question": "Where do you put the comma between the two parts of this contrast?",
+    "options": [
+      "dark",
+      "crew",
+      "ten"
+    ],
+    "answer": 2,
+    "hint": "Find the word linking the two complete statements.",
+    "reason": "The booth goes dark. The night crew keeps a light on. A comma just before “but” separates the two sides of that contrast.",
+    "practice": "Let the first half settle into darkness. Read the rest as if that lamp were meant for one person.",
+    "theme": "The Last Fader",
+    "stage": 23,
+    "level": "Stretch",
+    "page": 99,
+    "activity": "A089",
+    "after": [
+      19,
+      45,
+      26
+    ]
+  },
+  {
+    "id": 93,
+    "scene": "The early route makes one last stop",
+    "script": "When the last bus turns onto Main Street we’ll play your song again.",
+    "correct": "When the last bus turns onto Main Street, we’ll play your song again.",
+    "question": "Which word needs a comma after the full cue for starting the song?",
+    "options": [
+      "Street",
+      "bus",
+      "turns"
+    ],
+    "answer": 0,
+    "hint": "Keep the whole street name in the first part.",
+    "reason": "The opening clause tells us exactly when to play the song. It ends after both words of the street name, just before “we’ll.”",
+    "practice": "Watch the bus turn the corner in your mind. Then send the last few words straight to the driver.",
+    "theme": "The Last Fader",
+    "stage": 24,
+    "level": "Stretch",
+    "page": 103,
+    "activity": "A093",
+    "after": [
+      40,
+      17,
+      23
+    ]
+  }
+]
+</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const stages=JSON.parse(el("data").textContent);
+const key="wr_act_vol12_radio_v1";
+let current=0, all=false, completed=new Set(), afterUnlock=null;
+const available=i=>all||i<2;
+const label=i=>String(i+1).padStart(2,"0");
+const say=(id,t)=>{el(id).textContent=t};
+function storageNote(){say("saved","Progress is available in this tab until you reload.")}
+try{
+ const s=JSON.parse(localStorage.getItem(key));
+ if(s&&Array.isArray(s.done)){
+  all=s.all===true;
+  completed=new Set(s.done.filter(i=>Number.isInteger(i)&&i>=0&&i<24&&available(i)));
+  if(Number.isInteger(s.current)&&s.current>=0&&s.current<24&&available(s.current))current=s.current;
+ }
+}catch(e){storageNote()}
+function save(){
+ try{localStorage.setItem(key,JSON.stringify({all,current,done:[...completed]}))}
+ catch(e){storageNote()}
+}
+function move(id){
+ el(id).focus();
+ el(id).scrollIntoView({block:"nearest"});
+}
+function progress(){
+ say("count",completed.size+" of 24 complete");
+ el("fill").style.width=(completed.size/24*100)+"%";
+ el("unlock").hidden=el("toCode").hidden=all;
+ say("status",completed.size===24?"All 24 scripts complete.":all?"All 24 stages are open.":"");
+}
+function showList(on){
+ el("list").hidden=!on;
+ el("studio").hidden=on;
+ el("toggle").setAttribute("aria-expanded",String(on));
+ say("toggle",on?"Back to script":"Stage list");
+ if(!on)return;
+ const grid=el("grid");
+ grid.replaceChildren();
+ let row;
+ stages.forEach((s,i)=>{
+  if(i%8===0){
+   const h=document.createElement("h3");
+   h.textContent=s.level;
+   row=document.createElement("div");row.className="group";
+   grid.append(h,row);
+  }
+  const b=document.createElement("button");
+  const n=document.createElement("b");
+  n.textContent=label(i);
+  const state=completed.has(i)?"✓ Done":!available(i)?"Locked":i===current?"Current":"Play";
+  b.append(n,state);
+  b.dataset.stage=i+1;
+  b.setAttribute("aria-label","Stage "+(i+1)+", "+s.theme+", "+state);
+  if(i===current)b.setAttribute("aria-current","step");
+  if(completed.has(i)) b.className="checked";
+  b.disabled=!available(i);
+  b.onclick=()=>load(i);
+  row.append(b);
+ });
+}
+function toggleList(){
+ const open=el("list").hidden;
+ showList(open);
+ move(open?"board":"theme");
+}
+function hint(on){
+ el("tip").setAttribute("aria-expanded",String(on));
+ el("hintbox").hidden=!on;
+ say("tip",on?"Hide hint":"Show hint");
+}
+function load(i,jump=true){
+ if(!available(i))return;
+ current=i;afterUnlock=null;save();progress();showList(false);hint(false);
+ const s=stages[i];
+ say("number","Stage "+label(i)+" · "+s.level);
+ say("page","Page "+s.page+" · "+s.activity);
+ say("theme",s.theme);say("scene",s.scene);
+ say("script",s.script);say("question",s.question);say("hintbox",s.hint);
+ el("feedback").hidden=el("next").hidden=el("replay").hidden=true;
+ el("tip").hidden=false;
+ const options=el("options");
+ options.replaceChildren();
+ s.options.forEach((word,j)=>{
+  const b=document.createElement("button");
+  const letter=document.createElement("span");
+  letter.className="letter";letter.textContent="ABC"[j];
+  const txt=document.createElement("span");txt.textContent=word;
+  b.append(letter,txt);
+  b.setAttribute("aria-label","ABC"[j]+". After "+word);
+  b.onclick=()=>answer(j);
+  options.append(b);
+ });
+ if(jump){move("theme");el("studio").scrollIntoView({block:"start"})}
+}
+function answer(j){
+ if(!el("next").hidden)return;
+ const s=stages[current],ok=j===s.answer;
+ const opts=[...el("options").children];
+ opts.forEach(b=>b.className="");
+ const b=opts[j];
+ b.className=ok?"yes":"no";
+ el("feedback").className=ok?"note good":"note";
+ hint(false);
+ el("feedback").hidden=false;
+ if(!ok){
+  say("result","Try another word.");
+  say("why","After “"+s.options[j]+"”? "+s.hint);
+  say("practice","");
+  el("feedback").scrollIntoView({block:"nearest"});
+  return;
+ }
+ completed.add(current);progress();save();
+ const at=s.after[j], mark=document.createElement("mark");
+ mark.textContent=s.correct.slice(at-s.options[j].length,at+1);
+ el("script").replaceChildren(s.correct.slice(0,at-s.options[j].length),mark,s.correct.slice(at+1));
+ opts.forEach(button=>button.disabled=true);
+ say("result",(completed.size===24?"✓ All 24 complete · ":"✓ Correct · ")+"After “"+s.options[j]+"”");
+ say("why",s.reason);say("practice",s.practice);
+ el("tip").hidden=true;el("next").hidden=el("replay").hidden=false;
+ say("next",completed.size===24||current===23?"Stage list":!available(current+1)?"Enter book code":"Next stage →");
+ move("next");
+ if(el("next").getBoundingClientRect().bottom-el("script").getBoundingClientRect().top<innerHeight)el("script").scrollIntoView({block:"start"});
+}
+function requestCode(next){
+ afterUnlock=next;
+ move("code");
+}
+function unlock(){
+ if(el("code").value.trim()!=="2144"){
+  say("warning","That code didn’t match. Check the four digits on page 191 and try again.");
+  el("code").setAttribute("aria-invalid","true");
+  el("code").select();
+  return;
+ }
+ all=true;el("code").value="";save();progress();
+ if(afterUnlock!==null){load(afterUnlock);afterUnlock=null}
+ else if(!el("list").hidden){showList(true);move("board")}
+ else if(current===1&&!el("next").hidden){load(2)}
+ else{move("theme")}
+}
+el("tip").onclick=()=>{hint(el("hintbox").hidden);if(!el("hintbox").hidden)el("hintbox").scrollIntoView({block:"nearest"})};
+el("toggle").onclick=el("close").onclick=toggleList;
+el("toCode").onclick=()=>requestCode(null);
+el("apply").onclick=unlock;
+el("code").onkeydown=e=>{if(e.key==="Enter")unlock()};
+el("help").onclick=()=>el("guide").showModal();
+el("back").onclick=()=>el("guide").close();
+el("code").oninput=()=>{say("warning","");el("code").removeAttribute("aria-invalid")};
+el("next").onclick=()=>{
+ if(current===23||completed.size===24)toggleList();
+ else if(!available(current+1))requestCode(current+1);
+ else load(current+1);
+};
+el("replay").onclick=()=>load(current);
+function confirmReset(on){
+ el("confirm").hidden=!on;
+ el("reset").setAttribute("aria-expanded",String(on));
+ move(on?"cancel":"reset");
+}
+el("reset").onclick=()=>confirmReset(el("confirm").hidden);
+el("cancel").onclick=()=>confirmReset(false);
+el("clear").onclick=()=>{confirmReset(false);completed.clear();afterUnlock=null;load(0)};
+load(current,false);
+</script>
+</body>
+</html>
