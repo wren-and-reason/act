@@ -1,0 +1,450 @@
+[
+  {
+    "code": "A001",
+    "page": 11,
+    "theme": "Bakery Window, Front and Back",
+    "scene": "The first rolls are out of the oven.",
+    "title": "First batch",
+    "question": "What hides part of the loaf now?",
+    "choices": [
+      "Loaf",
+      "Roll"
+    ],
+    "reason": "The loaf stays put. In the second view, its lower edge disappears behind the round top of the roll. You can still follow the whole curve of the roll.",
+    "hint": "Look for a curved edge that crosses the bread.",
+    "id": 1,
+    "level": "Gentle",
+    "answer": "Roll",
+    "alt": "Before. Back shelf: loaf on the left. Front shelf: roll on the right. The pieces stand apart. After. Back shelf: loaf on the left. Front shelf: roll on the left. Roll crosses the lower outline of the loaf."
+  },
+  {
+    "code": "A005",
+    "page": 15,
+    "theme": "Bakery Window, Front and Back",
+    "scene": "There’s pie for one more customer.",
+    "title": "The last slice",
+    "question": "Which item comes fully into view when the cup moves?",
+    "choices": [
+      "Pie",
+      "Cup"
+    ],
+    "reason": "The cup moves off to one side. Now you can follow the pie all the way around, including the bit of crust that was behind the cup.",
+    "hint": "Notice what comes into view behind the cup.",
+    "id": 2,
+    "level": "Gentle",
+    "answer": "Pie",
+    "alt": "Before. Back shelf: pie on the left. Front shelf: cup near the center. Cup crosses the lower outline of the pie. After. Back shelf: pie on the left. Front shelf: cup on the right. The pieces stand apart."
+  },
+  {
+    "code": "A009",
+    "page": 19,
+    "theme": "The Florist’s Two Shelves",
+    "scene": "The florist finds a spot for a clay pot.",
+    "title": "A window in May",
+    "question": "Which piece loses part of its outline in the second view?",
+    "choices": [
+      "Clay pot",
+      "Vase"
+    ],
+    "reason": "The pot moves in front of the vase. The rim of the pot runs right across the spot where you used to see the bottom of the vase.",
+    "hint": "Follow the sides of the taller piece down.",
+    "id": 3,
+    "level": "Gentle",
+    "answer": "Vase",
+    "alt": "Before. Back shelf: vase on the left. Front shelf: clay pot on the right. The pieces stand apart. After. Back shelf: vase on the left. Front shelf: clay pot near the center. Clay pot crosses the lower outline of the vase."
+  },
+  {
+    "code": "A013",
+    "page": 23,
+    "theme": "The Florist’s Two Shelves",
+    "scene": "A cactus and a bowl share a sunny spot.",
+    "title": "A sunny shelf",
+    "question": "Which item starts in front and moves to one side?",
+    "choices": [
+      "Cactus",
+      "Bowl"
+    ],
+    "reason": "The cactus sits closer to the glass than the bowl. It slides along the front shelf until there’s a gap between the two pieces.",
+    "hint": "Compare the cactus with the nearest post.",
+    "id": 4,
+    "level": "Gentle",
+    "answer": "Cactus",
+    "alt": "Before. Back shelf: bowl on the left. Front shelf: cactus near the center. Cactus crosses the lower outline of the bowl. After. Back shelf: bowl on the left. Front shelf: cactus on the right. The pieces stand apart."
+  },
+  {
+    "code": "A017",
+    "page": 27,
+    "theme": "Books at the Bookshop",
+    "scene": "A shipment of hardcovers came in this morning.",
+    "title": "New arrivals",
+    "question": "What did the stack of books partly hide at first?",
+    "choices": [
+      "Book stack",
+      "Upright book"
+    ],
+    "reason": "The upright book never moves. It’s the stack in front that slides away, bringing the bottom of the upright book into view.",
+    "hint": "Look just above the pile in the first view.",
+    "id": 5,
+    "level": "Gentle",
+    "answer": "Upright book",
+    "alt": "Before. Back shelf: upright book on the left. Front shelf: book stack on the left. Book stack crosses the lower outline of the upright book. After. Back shelf: upright book on the left. Front shelf: book stack on the right. The pieces stand apart."
+  },
+  {
+    "code": "A021",
+    "page": 31,
+    "theme": "Books at the Bookshop",
+    "scene": "The store sets out a framed picture.",
+    "title": "An author visits",
+    "question": "Which piece is in front where the two overlap now?",
+    "choices": [
+      "Lamp",
+      "Frame"
+    ],
+    "reason": "The lamp holds its spot. One edge of the frame now runs across the lamp, so the frame is closer to the glass.",
+    "hint": "Look for the edge you can follow without a break.",
+    "id": 6,
+    "level": "Gentle",
+    "answer": "Frame",
+    "alt": "Before. Back shelf: lamp on the left. Front shelf: frame on the right. The pieces stand apart. After. Back shelf: lamp on the left. Front shelf: frame on the left. Frame crosses the lower outline of the lamp."
+  },
+  {
+    "code": "A025",
+    "page": 35,
+    "theme": "The General Store Sill",
+    "scene": "The grocer packs a lunch for the ball field.",
+    "title": "Picnic supplies",
+    "question": "What comes between the tin and the glass in the second view?",
+    "choices": [
+      "Basket",
+      "Tin"
+    ],
+    "reason": "The tin slides behind the basket. At the point where they meet, you can follow the basket’s outline across the tin.",
+    "hint": "View the two pieces from outside the store.",
+    "id": 7,
+    "level": "Gentle",
+    "answer": "Basket",
+    "alt": "Before. Back shelf: tin on the right. Front shelf: basket on the left. The pieces stand apart. After. Back shelf: tin on the left. Front shelf: basket on the left. Basket crosses the lower outline of the tin."
+  },
+  {
+    "code": "A029",
+    "page": 39,
+    "theme": "The General Store Sill",
+    "scene": "There’s a brass bell by a stoneware crock.",
+    "title": "The shop bell",
+    "question": "What sits behind the bell once the pieces overlap?",
+    "choices": [
+      "Crock",
+      "Bell"
+    ],
+    "reason": "The crock stays put as the bell moves across it. The bell’s outline is the one that continues through the overlap.",
+    "hint": "Start at the lip of the crock and look down.",
+    "id": 8,
+    "level": "Gentle",
+    "answer": "Crock",
+    "alt": "Before. Back shelf: crock on the left. Front shelf: bell on the right. The pieces stand apart. After. Back shelf: crock on the left. Front shelf: bell on the left. Bell crosses the lower outline of the crock."
+  },
+  {
+    "code": "A033",
+    "page": 43,
+    "theme": "Behind the Bread Basket",
+    "scene": "The birthday cake is ready for pickup.",
+    "title": "A birthday order",
+    "question": "Which dessert was just behind the basket at first?",
+    "choices": [
+      "Pie",
+      "Cake",
+      "Basket"
+    ],
+    "reason": "Start with the cake on the left. The basket hides part of its stand in the first view. The cake comes into full view when the basket moves in front of the pie.",
+    "hint": "Find the handle in the first view, then look just behind it.",
+    "id": 9,
+    "level": "Steady",
+    "answer": "Cake",
+    "alt": "Before. Back shelf: cake on the left, pie on the right. Front shelf: basket on the left. Basket crosses the lower outline of the cake. After. Back shelf: cake on the left, pie on the right. Front shelf: basket on the right. Basket crosses the lower outline of the pie."
+  },
+  {
+    "code": "A037",
+    "page": 47,
+    "theme": "Behind the Bread Basket",
+    "scene": "The baker makes time for a quick cup of coffee.",
+    "title": "Coffee break",
+    "question": "What covers the cake stand first and the bagel next?",
+    "choices": [
+      "Cake",
+      "Cup",
+      "Bagel"
+    ],
+    "reason": "At first, the cup cuts across the cake stand. In the second view, it cuts across the bagel. The two baked goods stay put.",
+    "hint": "Look for the same shape low in both pictures.",
+    "id": 10,
+    "level": "Steady",
+    "answer": "Cup",
+    "alt": "Before. Back shelf: bagel on the left, cake on the right. Front shelf: cup on the right. Cup crosses the lower outline of the cake. After. Back shelf: bagel on the left, cake on the right. Front shelf: cup on the left. Cup crosses the lower outline of the bagel."
+  },
+  {
+    "code": "A041",
+    "page": 51,
+    "theme": "Tall Vases, Low Pots",
+    "scene": "The florist is trying out a tall glass vase.",
+    "title": "Glass on the shelf",
+    "question": "Which piece slides along the back shelf?",
+    "choices": [
+      "Vase",
+      "Watering can",
+      "Clay pot"
+    ],
+    "reason": "The vase starts behind the watering can and ends behind the pot. Neither of the two front pieces changes position.",
+    "hint": "Compare the tops of all three pieces.",
+    "id": 11,
+    "level": "Steady",
+    "answer": "Vase",
+    "alt": "Before. Back shelf: vase on the right. Front shelf: clay pot on the left, watering can on the right. Watering can crosses the lower outline of the vase. After. Back shelf: vase on the left. Front shelf: clay pot on the left, watering can on the right. Clay pot crosses the lower outline of the vase."
+  },
+  {
+    "code": "A045",
+    "page": 55,
+    "theme": "Tall Vases, Low Pots",
+    "scene": "A glass bottle catches the sun on the rear shelf.",
+    "title": "Glass and clay",
+    "question": "Which piece stopped blocking the bottle?",
+    "choices": [
+      "Bowl",
+      "Clay pot",
+      "Bottle"
+    ],
+    "reason": "The bowl was in front of the bottle on the left. The bottle moves behind the pot instead, leaving a gap between the bowl and the bottle.",
+    "hint": "See where the bottle began, then look closer to the glass.",
+    "id": 12,
+    "level": "Steady",
+    "answer": "Bowl",
+    "alt": "Before. Back shelf: bottle on the left. Front shelf: bowl on the left, clay pot on the right. Bowl crosses the lower outline of the bottle. After. Back shelf: bottle on the right. Front shelf: bowl on the left, clay pot on the right. Clay pot crosses the lower outline of the bottle."
+  },
+  {
+    "code": "A049",
+    "page": 59,
+    "theme": "The Table and the Bookcase",
+    "scene": "A reader leaves a book open on the display table.",
+    "title": "Time to browse",
+    "question": "Which piece is partly behind the pages now?",
+    "choices": [
+      "Open book",
+      "Lamp",
+      "Clock"
+    ],
+    "reason": "The open book slides to the right. Its pages cover the bottom of the clock, leaving the lamp in full view.",
+    "hint": "Check the bottom of the clock and the base of the lamp.",
+    "id": 13,
+    "level": "Steady",
+    "answer": "Clock",
+    "alt": "Before. Back shelf: lamp on the left, clock on the right. Front shelf: open book on the left. Open book crosses the lower outline of the lamp. After. Back shelf: lamp on the left, clock on the right. Front shelf: open book on the right. Open book crosses the lower outline of the clock."
+  },
+  {
+    "code": "A053",
+    "page": 63,
+    "theme": "The Table and the Bookcase",
+    "scene": "A clock ticks in the quiet aisle.",
+    "title": "In the quiet aisle",
+    "question": "Which piece comes back into full view as the clock slides away?",
+    "choices": [
+      "Lamp",
+      "Frame",
+      "Clock"
+    ],
+    "reason": "The clock starts in front of the lamp and moves over to the frame. You can now see the part of the lamp that was hidden.",
+    "hint": "Find the clock’s old spot and look past it.",
+    "id": 14,
+    "level": "Steady",
+    "answer": "Lamp",
+    "alt": "Before. Back shelf: frame on the left, lamp on the right. Front shelf: clock on the right. Clock crosses the lower outline of the lamp. After. Back shelf: frame on the left, lamp on the right. Front shelf: clock near the center. Clock crosses the lower outline of the frame."
+  },
+  {
+    "code": "A057",
+    "page": 67,
+    "theme": "Spools and Boxes",
+    "scene": "Cotton thread goes on sale at the general store.",
+    "title": "Cotton thread",
+    "question": "What passes in front of the box and then the tin?",
+    "choices": [
+      "Spool",
+      "Box",
+      "Tin"
+    ],
+    "reason": "The box and tin stay on the back shelf. The spool slides from the box on the left to the tin on the right.",
+    "hint": "Look low on the sill for the piece that changes sides.",
+    "id": 15,
+    "level": "Steady",
+    "answer": "Spool",
+    "alt": "Before. Back shelf: box on the left, tin on the right. Front shelf: spool on the left. Spool crosses the lower outline of the box. After. Back shelf: box on the left, tin on the right. Front shelf: spool on the right. Spool crosses the lower outline of the tin."
+  },
+  {
+    "code": "A061",
+    "page": 71,
+    "theme": "Spools and Boxes",
+    "scene": "The clerk sets out a bowl of small odds and ends.",
+    "title": "Odds and ends",
+    "question": "Which piece did the bowl partly cover in the first view?",
+    "choices": [
+      "Spool",
+      "Bowl",
+      "Box"
+    ],
+    "reason": "The bowl starts on the right in front of the box. When it slides to the left, it covers part of the spool instead.",
+    "hint": "Look above the bowl in the first window.",
+    "id": 16,
+    "level": "Steady",
+    "answer": "Box",
+    "alt": "Before. Back shelf: spool on the left, box on the right. Front shelf: bowl on the right. Bowl crosses the lower outline of the box. After. Back shelf: spool on the left, box on the right. Front shelf: bowl on the left. Bowl crosses the lower outline of the spool."
+  },
+  {
+    "code": "A065",
+    "page": 75,
+    "theme": "Three Breads on Ledges",
+    "scene": "Three kinds of bread line the back ledge.",
+    "title": "Bread for the weekend",
+    "question": "Which bread is newly tucked behind the basket?",
+    "choices": [
+      "Bagel",
+      "Roll",
+      "Loaf"
+    ],
+    "reason": "The basket leaves the loaf on the left and crosses to the far right. There it covers part of the bagel. The roll in the middle stays clear.",
+    "hint": "Start at the handle in the second view. Look for the bread behind it.",
+    "id": 17,
+    "level": "Stretch",
+    "answer": "Bagel",
+    "alt": "Before. Back shelf: loaf on the left, roll near the center, bagel on the right. Front shelf: basket on the left. Basket crosses the lower outline of the loaf. After. Back shelf: loaf on the left, roll near the center, bagel on the right. Front shelf: basket on the right. Basket crosses the lower outline of the bagel."
+  },
+  {
+    "code": "A069",
+    "page": 79,
+    "theme": "Three Breads on Ledges",
+    "scene": "A plain loaf shares the window with two desserts.",
+    "title": "One plain loaf",
+    "question": "Which item stays clear of the bagel in both views?",
+    "choices": [
+      "Loaf",
+      "Cake",
+      "Pie"
+    ],
+    "reason": "The bagel starts in front of the cake and ends in front of the pie. The loaf on the right has a clear outline in both pictures.",
+    "hint": "Check both places the bagel sits. Look at the third spot.",
+    "id": 18,
+    "level": "Stretch",
+    "answer": "Loaf",
+    "alt": "Before. Back shelf: pie on the left, cake near the center, loaf on the right. Front shelf: bagel near the center. Bagel crosses the lower outline of the cake. After. Back shelf: pie on the left, cake near the center, loaf on the right. Front shelf: bagel on the left. Bagel crosses the lower outline of the pie."
+  },
+  {
+    "code": "A073",
+    "page": 83,
+    "theme": "Buds in Front, Blooms Behind",
+    "scene": "A tight bud has appeared at the front of the display.",
+    "title": "The first bud",
+    "question": "Which plant was partly covered by the bud and is now clear?",
+    "choices": [
+      "Fern",
+      "Bud",
+      "Rose"
+    ],
+    "reason": "The bud starts in front of the fern on the right. It slides in front of the rose in the middle. Now the whole fern is in view.",
+    "hint": "Follow the bud from right to center.",
+    "id": 19,
+    "level": "Stretch",
+    "answer": "Fern",
+    "alt": "Before. Back shelf: daisy on the left, rose near the center, fern on the right. Front shelf: bud on the right. Bud crosses the lower outline of the fern. After. Back shelf: daisy on the left, rose near the center, fern on the right. Front shelf: bud near the center. Bud crosses the lower outline of the rose."
+  },
+  {
+    "code": "A077",
+    "page": 87,
+    "theme": "Buds in Front, Blooms Behind",
+    "scene": "The florist has filled the can at the sink.",
+    "title": "Fresh water",
+    "question": "What does the can hide now that the bottle is clear?",
+    "choices": [
+      "Tulip",
+      "Watering can",
+      "Rose"
+    ],
+    "reason": "The can moves from the bottle in the middle to the flower on the left. That flower is the tulip. The rose is at the other end.",
+    "hint": "Compare the two flowers with the can’s new position.",
+    "id": 20,
+    "level": "Stretch",
+    "answer": "Tulip",
+    "alt": "Before. Back shelf: tulip on the left, bottle near the center, rose on the right. Front shelf: watering can near the center. Watering can crosses the lower outline of the bottle. After. Back shelf: tulip on the left, bottle near the center, rose on the right. Front shelf: watering can on the left. Watering can crosses the lower outline of the tulip."
+  },
+  {
+    "code": "A081",
+    "page": 91,
+    "theme": "Books Beside the Vase",
+    "scene": "The bookseller has found an old cut-glass vase.",
+    "title": "A vase of cut glass",
+    "question": "What moves from the lamp on the right to the stack on the left?",
+    "choices": [
+      "Vase",
+      "Book stack",
+      "Lamp"
+    ],
+    "reason": "The vase starts in front of the lamp on the right. It ends on the far left in front of the stack. The upright book stays in the middle.",
+    "hint": "Keep the upright book in sight as you compare the ends.",
+    "id": 21,
+    "level": "Stretch",
+    "answer": "Vase",
+    "alt": "Before. Back shelf: book stack on the left, upright book near the center, lamp on the right. Front shelf: vase on the right. Vase crosses the lower outline of the lamp. After. Back shelf: book stack on the left, upright book near the center, lamp on the right. Front shelf: vase on the left. Vase crosses the lower outline of the book stack."
+  },
+  {
+    "code": "A085",
+    "page": 95,
+    "theme": "Books Beside the Vase",
+    "scene": "An open guidebook features a walk across town.",
+    "title": "Across town",
+    "question": "What remains clear of the open pages from start to finish?",
+    "choices": [
+      "Frame",
+      "Globe",
+      "Vase"
+    ],
+    "reason": "The open book covers part of the vase, then part of the frame. The globe stays off to the left, clear of the pages in both pictures.",
+    "hint": "Rule out the pieces that share an edge with the book.",
+    "id": 22,
+    "level": "Stretch",
+    "answer": "Globe",
+    "alt": "Before. Back shelf: globe on the left, vase near the center, frame on the right. Front shelf: open book near the center. Open book crosses the lower outline of the vase. After. Back shelf: globe on the left, vase near the center, frame on the right. Front shelf: open book on the right. Open book crosses the lower outline of the frame."
+  },
+  {
+    "code": "A089",
+    "page": 99,
+    "theme": "Buttons in Front of the Basket",
+    "scene": "A large coat button rolls across the sill.",
+    "title": "A button comes loose",
+    "question": "Which item is partly behind the button in its new spot?",
+    "choices": [
+      "Basket",
+      "Tin",
+      "Spool"
+    ],
+    "reason": "The button leaves the basket and comes to rest in front of the spool. The tin on the right stays clear.",
+    "hint": "Find the round button first, then look above its rim.",
+    "id": 23,
+    "level": "Stretch",
+    "answer": "Spool",
+    "alt": "Before. Back shelf: basket on the left, spool near the center, tin on the right. Front shelf: button on the left. Button crosses the lower outline of the basket. After. Back shelf: basket on the left, spool near the center, tin on the right. Front shelf: button near the center. Button crosses the lower outline of the spool."
+  },
+  {
+    "code": "A093",
+    "page": 103,
+    "theme": "Buttons in Front of the Basket",
+    "scene": "The clerk is showing a spool of heavy thread.",
+    "title": "Thread by the yard",
+    "question": "Which piece does the spool uncover when it reaches the bowl?",
+    "choices": [
+      "Bowl",
+      "Jar",
+      "Spool"
+    ],
+    "reason": "The spool starts in front of the jar. As it moves to the other end of the sill, the rest of the jar comes into view.",
+    "hint": "Find the spool’s first stop and check what’s behind it.",
+    "id": 24,
+    "level": "Stretch",
+    "answer": "Jar",
+    "alt": "Before. Back shelf: jar on the left, basket near the center, bowl on the right. Front shelf: spool on the left. Spool crosses the lower outline of the jar. After. Back shelf: jar on the left, basket near the center, bowl on the right. Front shelf: spool on the right. Spool crosses the lower outline of the bowl."
+  }
+]
