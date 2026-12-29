@@ -1,0 +1,1433 @@
+[
+  {
+    "id": 1,
+    "level": "Gentle",
+    "page": 11,
+    "theme": "One Wheelbarrow, Two Teams",
+    "code": "A001",
+    "title": "First Trip",
+    "scene": "The wheelbarrow is just inside the shed.",
+    "question": "Which plan gets both loads to the gate?",
+    "jobs": [
+      "Get the wheelbarrow",
+      "Pick up the signs",
+      "Set out the signs",
+      "Deliver the pots"
+    ],
+    "teams": [
+      "Pot",
+      "Sign",
+      "Sign",
+      "Pot"
+    ],
+    "clues": [
+      "Start with A at the shed.",
+      "Do B before C.",
+      "Finish D before starting B."
+    ],
+    "rules": [
+      [
+        "at",
+        "A",
+        1
+      ],
+      [
+        "before",
+        "B",
+        "C"
+      ],
+      [
+        "before",
+        "D",
+        "B"
+      ]
+    ],
+    "options": [
+      "ADBC",
+      "ABDC",
+      "DBAC"
+    ],
+    "solution": "ADBC",
+    "hint": "Look for the handoff between D and B.",
+    "reason": "The Pot Team gets the wheelbarrow first. The pots have to come out before the signs can go in. That puts D before B, and the Sign Team ends the trip with C."
+  },
+  {
+    "id": 2,
+    "level": "Gentle",
+    "page": 15,
+    "theme": "One Wheelbarrow, Two Teams",
+    "code": "A005",
+    "title": "A Spot in the Shade",
+    "scene": "The teams agree to meet under the maple.",
+    "question": "Which plan leaves the wheelbarrow in the shade?",
+    "jobs": [
+      "Drop off the boards",
+      "Wheel the pots over",
+      "Park by the maple",
+      "Pick up two boards"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Pot",
+      "Sign"
+    ],
+    "clues": [
+      "End at the maple with C.",
+      "Follow D right away with A.",
+      "Do D before B."
+    ],
+    "rules": [
+      [
+        "at",
+        "C",
+        4
+      ],
+      [
+        "next",
+        "D",
+        "A"
+      ],
+      [
+        "before",
+        "D",
+        "B"
+      ]
+    ],
+    "options": [
+      "CDAB",
+      "DBAC",
+      "DABC"
+    ],
+    "solution": "DABC",
+    "hint": "Set aside the last spot for the maple.",
+    "reason": "The two board jobs stay together. Since the pickup comes before the pot trip, the drop-off has to come before it, too. The maple is the last stop."
+  },
+  {
+    "id": 3,
+    "level": "Gentle",
+    "page": 19,
+    "theme": "At the Potting Table",
+    "code": "A009",
+    "title": "A Scoop of Soil",
+    "scene": "Two long boxes are waiting on the table.",
+    "question": "Which plan has the soil ready for the violas?",
+    "jobs": [
+      "Carry in the soil",
+      "Add the name cards",
+      "Fill both boxes",
+      "Plant the violas"
+    ],
+    "teams": [
+      "Pot",
+      "Sign",
+      "Pot",
+      "Pot"
+    ],
+    "clues": [
+      "Make C the second job.",
+      "Do D before B.",
+      "Go straight from A to C."
+    ],
+    "rules": [
+      [
+        "at",
+        "C",
+        2
+      ],
+      [
+        "before",
+        "D",
+        "B"
+      ],
+      [
+        "next",
+        "A",
+        "C"
+      ]
+    ],
+    "options": [
+      "DCAB",
+      "DACB",
+      "ACDB"
+    ],
+    "solution": "ACDB",
+    "hint": "Find the job just before the boxes are full.",
+    "reason": "Filling the boxes is second. Bringing the soil comes right before it, so that trip must be first. Plant the violas before adding their names."
+  },
+  {
+    "id": 4,
+    "level": "Gentle",
+    "page": 23,
+    "theme": "At the Potting Table",
+    "code": "A013",
+    "title": "Water for the Flats",
+    "scene": "The watering cans are still by the pump.",
+    "question": "How will the teams get the seedlings watered?",
+    "jobs": [
+      "Replace the cards",
+      "Move the flats",
+      "Lift out the cards",
+      "Water the seedlings"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Sign",
+      "Pot"
+    ],
+    "clues": [
+      "Put D right after C.",
+      "Start with B, the seedling flats.",
+      "Put A right after D."
+    ],
+    "rules": [
+      [
+        "next",
+        "C",
+        "D"
+      ],
+      [
+        "at",
+        "B",
+        1
+      ],
+      [
+        "next",
+        "D",
+        "A"
+      ]
+    ],
+    "options": [
+      "BCDA",
+      "BDAC",
+      "BACD"
+    ],
+    "solution": "BCDA",
+    "hint": "Think about keeping the cards dry.",
+    "reason": "The flats move first. Lifting the cards, watering the seedlings and putting the cards back form a run of three jobs. That run fills the remaining spots."
+  },
+  {
+    "id": 5,
+    "level": "Gentle",
+    "page": 27,
+    "theme": "The Herb Walk",
+    "code": "A017",
+    "title": "Mint by the Path",
+    "scene": "A branch has fallen across the mint walk.",
+    "question": "Which plan clears a route to the mint bed?",
+    "jobs": [
+      "Sweep up the twigs",
+      "Line up the pots",
+      "Lift the branch",
+      "Wheel in the mint"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Sign",
+      "Pot"
+    ],
+    "clues": [
+      "Do A before D.",
+      "Begin with C on the walk.",
+      "Move straight from D to B."
+    ],
+    "rules": [
+      [
+        "before",
+        "A",
+        "D"
+      ],
+      [
+        "at",
+        "C",
+        1
+      ],
+      [
+        "next",
+        "D",
+        "B"
+      ]
+    ],
+    "options": [
+      "ACDB",
+      "CADB",
+      "CBAD"
+    ],
+    "solution": "CADB",
+    "hint": "Allow time for the broom before the mint.",
+    "reason": "The branch goes first. The twigs have to be swept up before the mint arrives, and lining up the pots follows the delivery at once."
+  },
+  {
+    "id": 6,
+    "level": "Gentle",
+    "page": 31,
+    "theme": "The Herb Walk",
+    "code": "A021",
+    "title": "Thyme and Twine",
+    "scene": "The thyme plants have outgrown their ribbons.",
+    "question": "Which order works for a new set of tags?",
+    "jobs": [
+      "Cut fresh twine",
+      "Snip the ribbons",
+      "Tie on the tags",
+      "Sort the tags"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Sign",
+      "Sign"
+    ],
+    "clues": [
+      "Do D right after B.",
+      "Go straight from D to A.",
+      "Do D before C."
+    ],
+    "rules": [
+      [
+        "next",
+        "B",
+        "D"
+      ],
+      [
+        "next",
+        "D",
+        "A"
+      ],
+      [
+        "before",
+        "D",
+        "C"
+      ]
+    ],
+    "options": [
+      "ABDC",
+      "BDAC",
+      "CBDA"
+    ],
+    "solution": "BDAC",
+    "hint": "Build a chain from the first two clues.",
+    "reason": "Snipping, sorting and cutting stay together. The tags go on after sorting, but cutting already follows sorting. Tying the tags must be last."
+  },
+  {
+    "id": 7,
+    "level": "Gentle",
+    "page": 35,
+    "theme": "Crates and Signboards",
+    "code": "A025",
+    "title": "The Long Board",
+    "scene": "An empty crate covers one end of a signboard.",
+    "question": "Which order gets the long board on its stand?",
+    "jobs": [
+      "Mount the board",
+      "Pick up the board",
+      "Bring back the crate",
+      "Move the crate"
+    ],
+    "teams": [
+      "Sign",
+      "Sign",
+      "Pot",
+      "Pot"
+    ],
+    "clues": [
+      "Fit A in before C.",
+      "Follow B at once with A.",
+      "Do D before B."
+    ],
+    "rules": [
+      [
+        "before",
+        "A",
+        "C"
+      ],
+      [
+        "next",
+        "B",
+        "A"
+      ],
+      [
+        "before",
+        "D",
+        "B"
+      ]
+    ],
+    "options": [
+      "DBAC",
+      "DCBA",
+      "BACD"
+    ],
+    "solution": "DBAC",
+    "hint": "Start where the board is pinned down.",
+    "reason": "The crate must move before the board can come up. Picking up the board and fitting it on the stand are consecutive jobs. The crate comes back afterward."
+  },
+  {
+    "id": 8,
+    "level": "Gentle",
+    "page": 39,
+    "theme": "Crates and Signboards",
+    "code": "A029",
+    "title": "Chalk on the Lid",
+    "scene": "A crate lid doubles as a board for directions.",
+    "question": "Which plan gets the lid ready for visitors?",
+    "jobs": [
+      "Prop up the lid",
+      "Chalk the route",
+      "Unpack the crate",
+      "Carry over the lid"
+    ],
+    "teams": [
+      "Sign",
+      "Sign",
+      "Pot",
+      "Pot"
+    ],
+    "clues": [
+      "Do C before A.",
+      "Follow D right away with B.",
+      "Follow B right away with A."
+    ],
+    "rules": [
+      [
+        "before",
+        "C",
+        "A"
+      ],
+      [
+        "next",
+        "D",
+        "B"
+      ],
+      [
+        "next",
+        "B",
+        "A"
+      ]
+    ],
+    "options": [
+      "CDBA",
+      "DCBA",
+      "DBCA"
+    ],
+    "solution": "CDBA",
+    "hint": "Can the lid jobs be split up?",
+    "reason": "Carrying, lettering and propping up the lid form one long stretch. Unpacking has to come before the lid goes up, so it belongs ahead of the whole stretch."
+  },
+  {
+    "id": 9,
+    "level": "Steady",
+    "page": 43,
+    "theme": "A Fork in the Path",
+    "code": "A033",
+    "title": "Right for the Roses",
+    "scene": "The right path leads to the rose beds.",
+    "question": "Which plan sends the pots down the right path?",
+    "jobs": [
+      "Flag the other path",
+      "Load the roses",
+      "Wheel roses right",
+      "Turn the arrow right",
+      "Check the right path"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Pot",
+      "Sign",
+      "Sign"
+    ],
+    "clues": [
+      "B, loading the roses, comes third.",
+      "Do D right after E.",
+      "Do C before A.",
+      "Set D ahead of C."
+    ],
+    "rules": [
+      [
+        "at",
+        "B",
+        3
+      ],
+      [
+        "next",
+        "E",
+        "D"
+      ],
+      [
+        "before",
+        "C",
+        "A"
+      ],
+      [
+        "before",
+        "D",
+        "C"
+      ]
+    ],
+    "options": [
+      "EDCAB",
+      "CABED",
+      "EDBCA"
+    ],
+    "solution": "EDBCA",
+    "hint": "Put the linked jobs on one side of B.",
+    "reason": "The check and the arrow take two spots in a row. They have to come before the trip, so they fit before loading. After loading, take the roses right and flag the other path."
+  },
+  {
+    "id": 10,
+    "level": "Steady",
+    "page": 47,
+    "theme": "A Fork in the Path",
+    "code": "A037",
+    "title": "A Choice of Paths",
+    "scene": "One path is gravel and the other is brick.",
+    "question": "Which order gets both paths marked for the tour?",
+    "jobs": [
+      "Compare the routes",
+      "Mark the gravel path",
+      "Walk the gravel path",
+      "Mark the brick path",
+      "Walk the brick path"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Pot",
+      "Sign",
+      "Sign"
+    ],
+    "clues": [
+      "Go straight from A to D.",
+      "Fit E in before B.",
+      "Start on the gravel with C.",
+      "Do E, then one other job, then D."
+    ],
+    "rules": [
+      [
+        "next",
+        "A",
+        "D"
+      ],
+      [
+        "before",
+        "E",
+        "B"
+      ],
+      [
+        "at",
+        "C",
+        1
+      ],
+      [
+        "gap",
+        "E",
+        "D",
+        1
+      ]
+    ],
+    "options": [
+      "CEADB",
+      "EADCB",
+      "CBEAD"
+    ],
+    "solution": "CEADB",
+    "hint": "Look for the job that leads right into D.",
+    "reason": "Walk the gravel path first. The brick marker comes right after the comparison, with one job between the brick walk and its marker. That leaves the gravel marker for last."
+  },
+  {
+    "id": 11,
+    "level": "Steady",
+    "page": 51,
+    "theme": "Under the Awning",
+    "code": "A041",
+    "title": "The First Raindrop",
+    "scene": "Rain dots the paper maps on the table.",
+    "question": "Which plan gets the maps under cover first?",
+    "jobs": [
+      "Set out a dry sign",
+      "Take the maps inside",
+      "Gather the maps",
+      "Move the seed tray",
+      "Spread a cover"
+    ],
+    "teams": [
+      "Sign",
+      "Sign",
+      "Sign",
+      "Pot",
+      "Pot"
+    ],
+    "clues": [
+      "With rain falling, begin with C.",
+      "Follow D right away with E.",
+      "Finish B before D.",
+      "Go from E straight to A."
+    ],
+    "rules": [
+      [
+        "at",
+        "C",
+        1
+      ],
+      [
+        "next",
+        "D",
+        "E"
+      ],
+      [
+        "before",
+        "B",
+        "D"
+      ],
+      [
+        "next",
+        "E",
+        "A"
+      ]
+    ],
+    "options": [
+      "CBEAD",
+      "CBDEA",
+      "CDEAB"
+    ],
+    "solution": "CBDEA",
+    "hint": "Look for three jobs that stay together.",
+    "reason": "Rain puts the maps first. After gathering them, take them inside before moving the tray. Moving the tray, covering it and setting out a dry sign take the last three spots."
+  },
+  {
+    "id": 12,
+    "level": "Steady",
+    "page": 55,
+    "theme": "Under the Awning",
+    "code": "A045",
+    "title": "Wind in the Guest Book",
+    "scene": "A gust flips a page of the garden guest book.",
+    "question": "Which plan keeps the pages out of the wind?",
+    "jobs": [
+      "Carry the box inside",
+      "Shut the guest book",
+      "Bring a box",
+      "Box up the book",
+      "Post a note"
+    ],
+    "teams": [
+      "Pot",
+      "Sign",
+      "Pot",
+      "Sign",
+      "Sign"
+    ],
+    "clues": [
+      "Do B, then one other job, then D.",
+      "Put A directly after D.",
+      "Do C before A.",
+      "Make D the third job."
+    ],
+    "rules": [
+      [
+        "gap",
+        "B",
+        "D",
+        1
+      ],
+      [
+        "next",
+        "D",
+        "A"
+      ],
+      [
+        "before",
+        "C",
+        "A"
+      ],
+      [
+        "at",
+        "D",
+        3
+      ]
+    ],
+    "options": [
+      "BCDAE",
+      "EBCDA",
+      "BEDAC"
+    ],
+    "solution": "BCDAE",
+    "hint": "Count two spots back from the boxed book.",
+    "reason": "Boxing up the book is third, so closing it is first. The box goes inside fourth. Bringing the box has to come before that trip, leaving only the second spot. The note goes up last."
+  },
+  {
+    "id": 13,
+    "level": "Steady",
+    "page": 59,
+    "theme": "Stepping Stones and Soil",
+    "code": "A049",
+    "title": "A Line for the Stones",
+    "scene": "The stone path will run along a length of string.",
+    "question": "How will the crews line up the first stone?",
+    "jobs": [
+      "Set the stone",
+      "Smooth the soil",
+      "Drive two stakes",
+      "Check the line",
+      "Tie the string"
+    ],
+    "teams": [
+      "Pot",
+      "Pot",
+      "Sign",
+      "Sign",
+      "Sign"
+    ],
+    "clues": [
+      "Follow A immediately with D.",
+      "Follow E immediately with B.",
+      "Do B before D.",
+      "Put C ahead of E."
+    ],
+    "rules": [
+      [
+        "next",
+        "A",
+        "D"
+      ],
+      [
+        "next",
+        "E",
+        "B"
+      ],
+      [
+        "before",
+        "B",
+        "D"
+      ],
+      [
+        "before",
+        "C",
+        "E"
+      ]
+    ],
+    "options": [
+      "EBCAD",
+      "CEBAD",
+      "CBEAD"
+    ],
+    "solution": "CEBAD",
+    "hint": "Keep smoothing right after tying the string.",
+    "reason": "The string goes on after the stakes, and smoothing follows the string right away. The stone and the line check stay together. Both have to follow the smoothing job."
+  },
+  {
+    "id": 14,
+    "level": "Steady",
+    "page": 63,
+    "theme": "Stepping Stones and Soil",
+    "code": "A053",
+    "title": "Past the Bench",
+    "scene": "The end of a bench sticks out over the new path.",
+    "question": "Which plan gets the stone past the bench?",
+    "jobs": [
+      "Lay the stone",
+      "Remove the mark",
+      "Mark a new spot",
+      "Shift the bench",
+      "Wheel in a stone"
+    ],
+    "teams": [
+      "Pot",
+      "Sign",
+      "Sign",
+      "Sign",
+      "Pot"
+    ],
+    "clues": [
+      "Do A before B.",
+      "Go straight from D to E.",
+      "Do C before A.",
+      "Go straight from C to D."
+    ],
+    "rules": [
+      [
+        "before",
+        "A",
+        "B"
+      ],
+      [
+        "next",
+        "D",
+        "E"
+      ],
+      [
+        "before",
+        "C",
+        "A"
+      ],
+      [
+        "next",
+        "C",
+        "D"
+      ]
+    ],
+    "options": [
+      "ABCDE",
+      "CDEAB",
+      "BCDEA"
+    ],
+    "solution": "CDEAB",
+    "hint": "Look for a run of three jobs starting with C.",
+    "reason": "Marking the spot, moving the bench and bringing the stone form a block. The stone must be set after the mark is made, so it comes after the whole block. The mark can then come off."
+  },
+  {
+    "id": 15,
+    "level": "Steady",
+    "page": 67,
+    "theme": "Flowers for the Benches",
+    "code": "A057",
+    "title": "A Bench of Blue",
+    "scene": "Pots of blue lobelia will fill the low bench.",
+    "question": "Which order sets up the blue display?",
+    "jobs": [
+      "Wipe the bench",
+      "Fill the pots",
+      "Set out empty pots",
+      "Add a blue flag",
+      "Bring the lobelia"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Pot",
+      "Sign",
+      "Pot"
+    ],
+    "clues": [
+      "Do C, then one other job, then B.",
+      "Start B immediately after E.",
+      "Get C done before D.",
+      "Follow A right away with C."
+    ],
+    "rules": [
+      [
+        "gap",
+        "C",
+        "B",
+        1
+      ],
+      [
+        "next",
+        "E",
+        "B"
+      ],
+      [
+        "before",
+        "C",
+        "D"
+      ],
+      [
+        "next",
+        "A",
+        "C"
+      ]
+    ],
+    "options": [
+      "ACEBD",
+      "CEBDA",
+      "DACEB"
+    ],
+    "solution": "ACEBD",
+    "hint": "Look at the jobs just before C and B.",
+    "reason": "Jobs C and B each have a partner right before them. That makes a run of four with the lobelia between setting out and filling the pots. The blue flag comes after the empty pots, so it goes last."
+  },
+  {
+    "id": 16,
+    "level": "Steady",
+    "page": 71,
+    "theme": "Flowers for the Benches",
+    "code": "A061",
+    "title": "A Seat in the Middle",
+    "scene": "The center of the bench will stay open for two.",
+    "question": "Which plan leaves room between the flowers?",
+    "jobs": [
+      "Lift the tape",
+      "Move the right pot",
+      "Mark the center",
+      "Move the left pot",
+      "Check seat width"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Sign",
+      "Pot",
+      "Sign"
+    ],
+    "clues": [
+      "D is the second job on the bench.",
+      "Do D, then one other job, then E.",
+      "Place C before A.",
+      "Move from D straight to B."
+    ],
+    "rules": [
+      [
+        "at",
+        "D",
+        2
+      ],
+      [
+        "gap",
+        "D",
+        "E",
+        1
+      ],
+      [
+        "before",
+        "C",
+        "A"
+      ],
+      [
+        "next",
+        "D",
+        "B"
+      ]
+    ],
+    "options": [
+      "CDAEB",
+      "CDBEA",
+      "ADBEC"
+    ],
+    "solution": "CDBEA",
+    "hint": "Start with the left pot and count ahead.",
+    "reason": "The left pot moves second and the right pot follows at once. That places the gap check fourth. Marking the seat must come before lifting the tape, so the two go first and last."
+  },
+  {
+    "id": 17,
+    "level": "Stretch",
+    "page": 75,
+    "theme": "The Gate Latch",
+    "code": "A065",
+    "title": "A Little Oil",
+    "scene": "The gate latch squeaks with every lift.",
+    "question": "Which plan puts the latch to the test?",
+    "jobs": [
+      "Oil the latch",
+      "Bring in the ferns",
+      "Swing the gate",
+      "Fetch the oil",
+      "Move the tall pots",
+      "Wipe the handle"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Sign",
+      "Sign",
+      "Pot",
+      "Sign"
+    ],
+    "clues": [
+      "E, moving the tall pots, comes third.",
+      "Do B before F.",
+      "Go straight from D to A.",
+      "Do A, then one other job, then C."
+    ],
+    "rules": [
+      [
+        "at",
+        "E",
+        3
+      ],
+      [
+        "before",
+        "B",
+        "F"
+      ],
+      [
+        "next",
+        "D",
+        "A"
+      ],
+      [
+        "gap",
+        "A",
+        "C",
+        1
+      ]
+    ],
+    "options": [
+      "DAECBF",
+      "DABCFE",
+      "DAECFB"
+    ],
+    "solution": "DAECBF",
+    "hint": "Can both oil jobs wait until after the pots?",
+    "reason": "The two oil jobs stay together. Two spots must follow the oiling, so both oil jobs fit only before the pots. Swing the gate fourth. Bring in the ferns before the final wipe."
+  },
+  {
+    "id": 18,
+    "level": "Stretch",
+    "page": 79,
+    "theme": "The Gate Latch",
+    "code": "A069",
+    "title": "A Ribbon on the Post",
+    "scene": "A ribbon marks the edge of the gate’s swing.",
+    "question": "Which order keeps the pots clear of the gate?",
+    "jobs": [
+      "Lift the latch",
+      "Pull the gate closed",
+      "Swing the gate wide",
+      "Set out pots",
+      "Tie the ribbon",
+      "Check the latch"
+    ],
+    "teams": [
+      "Sign",
+      "Sign",
+      "Sign",
+      "Pot",
+      "Sign",
+      "Sign"
+    ],
+    "clues": [
+      "Follow B at once with F.",
+      "Place A ahead of C.",
+      "Do C, then one other job, then D.",
+      "Do C before B."
+    ],
+    "rules": [
+      [
+        "next",
+        "B",
+        "F"
+      ],
+      [
+        "before",
+        "A",
+        "C"
+      ],
+      [
+        "gap",
+        "C",
+        "D",
+        1
+      ],
+      [
+        "before",
+        "C",
+        "B"
+      ]
+    ],
+    "options": [
+      "ACEDBF",
+      "ACDEBF",
+      "BFACED"
+    ],
+    "solution": "ACEDBF",
+    "hint": "Could the closing pair fit in a one-job gap?",
+    "reason": "The gate opens after the latch lifts. Closing and checking come after opening, but the pair cannot fit between opening and setting out pots. The ribbon fills that gap, leaving the pair last."
+  },
+  {
+    "id": 19,
+    "level": "Stretch",
+    "page": 83,
+    "theme": "Mats After the Rain",
+    "code": "A073",
+    "title": "Two Dry Strips",
+    "scene": "Rain has left the entrance streaked with mud.",
+    "question": "Which order gets two long mats in place?",
+    "jobs": [
+      "Unroll both mats",
+      "Rope off the entry",
+      "Remove the rope",
+      "Sweep the threshold",
+      "Carry out the mats",
+      "Check the edges"
+    ],
+    "teams": [
+      "Pot",
+      "Sign",
+      "Sign",
+      "Pot",
+      "Pot",
+      "Sign"
+    ],
+    "clues": [
+      "E, bringing out the mats, comes third.",
+      "Put A before F.",
+      "Do B before D.",
+      "Go straight from F to C.",
+      "Do A immediately after E."
+    ],
+    "rules": [
+      [
+        "at",
+        "E",
+        3
+      ],
+      [
+        "before",
+        "A",
+        "F"
+      ],
+      [
+        "before",
+        "B",
+        "D"
+      ],
+      [
+        "next",
+        "F",
+        "C"
+      ],
+      [
+        "next",
+        "E",
+        "A"
+      ]
+    ],
+    "options": [
+      "FCEABD",
+      "BAEFCD",
+      "BDEAFC"
+    ],
+    "solution": "BDEAFC",
+    "hint": "How many jobs must follow the delivery?",
+    "reason": "Carrying and unrolling take the middle spots. Checking the edges and taking down the rope come next as a pair. That leaves the first two spots for the rope and the broom, in that order."
+  },
+  {
+    "id": 20,
+    "level": "Stretch",
+    "page": 87,
+    "theme": "Mats After the Rain",
+    "code": "A077",
+    "title": "The Wheel Tracks",
+    "scene": "A wheel has tracked mud around the mat.",
+    "question": "Which order gives the mat a clean spot?",
+    "jobs": [
+      "Check the corners",
+      "Scrub the paving",
+      "Dry the stones",
+      "Roll up the mat",
+      "Unroll the mat",
+      "Move the barrow"
+    ],
+    "teams": [
+      "Sign",
+      "Pot",
+      "Pot",
+      "Sign",
+      "Sign",
+      "Pot"
+    ],
+    "clues": [
+      "Do B, then one other job, then E.",
+      "Place F before D.",
+      "Do E before A.",
+      "Go straight from D to B."
+    ],
+    "rules": [
+      [
+        "gap",
+        "B",
+        "E",
+        1
+      ],
+      [
+        "before",
+        "F",
+        "D"
+      ],
+      [
+        "before",
+        "E",
+        "A"
+      ],
+      [
+        "next",
+        "D",
+        "B"
+      ]
+    ],
+    "options": [
+      "FDBCEA",
+      "DBFECA",
+      "CFBDEA"
+    ],
+    "solution": "FDBCEA",
+    "hint": "Count the jobs on each side of the scrub.",
+    "reason": "Two jobs must come before scrubbing. Three must follow it, including a job before the mat goes back. That puts scrubbing third and drying fourth, between the scrub and the mat."
+  },
+  {
+    "id": 21,
+    "level": "Stretch",
+    "page": 91,
+    "theme": "Shelter for the Pots",
+    "code": "A081",
+    "title": "Inside the Shed",
+    "scene": "Rain is running down the sides of the pots.",
+    "question": "Which plan brings the pots in out of the rain?",
+    "jobs": [
+      "Wheel the pots in",
+      "Unload the pots",
+      "Close the shed",
+      "Load the pots",
+      "Move the spare signs",
+      "Open the shed"
+    ],
+    "teams": [
+      "Pot",
+      "Pot",
+      "Sign",
+      "Pot",
+      "Sign",
+      "Sign"
+    ],
+    "clues": [
+      "Follow D at once with A.",
+      "Do E before B.",
+      "D comes third on this rainy morning.",
+      "Follow A at once with B.",
+      "Start E only after F."
+    ],
+    "rules": [
+      [
+        "next",
+        "D",
+        "A"
+      ],
+      [
+        "before",
+        "E",
+        "B"
+      ],
+      [
+        "at",
+        "D",
+        3
+      ],
+      [
+        "next",
+        "A",
+        "B"
+      ],
+      [
+        "before",
+        "F",
+        "E"
+      ]
+    ],
+    "options": [
+      "FCDAEB",
+      "FEDABC",
+      "CFDEAB"
+    ],
+    "solution": "FEDABC",
+    "hint": "Find three jobs for the same load of pots.",
+    "reason": "Loading, wheeling and setting down the pots take spots three through five. Moving the signs must come before the pots go down and after the shed opens. Closing the shed is the only job left."
+  },
+  {
+    "id": 22,
+    "level": "Stretch",
+    "page": 95,
+    "theme": "Shelter for the Pots",
+    "code": "A085",
+    "title": "A Leak in the Roof",
+    "scene": "Rain drips onto a shelf in the shed.",
+    "question": "How can the crews find a dry spot for the pots?",
+    "jobs": [
+      "Move the marigolds",
+      "Set down the pots",
+      "Find a dry shelf",
+      "Catch drips in a pan",
+      "Mark the wet shelf",
+      "Post the new list"
+    ],
+    "teams": [
+      "Pot",
+      "Pot",
+      "Pot",
+      "Sign",
+      "Sign",
+      "Sign"
+    ],
+    "clues": [
+      "Save the fourth spot for C.",
+      "Do A before E.",
+      "Keep B ahead of F.",
+      "Follow A immediately with D.",
+      "Put B directly after C."
+    ],
+    "rules": [
+      [
+        "at",
+        "C",
+        4
+      ],
+      [
+        "before",
+        "A",
+        "E"
+      ],
+      [
+        "before",
+        "B",
+        "F"
+      ],
+      [
+        "next",
+        "A",
+        "D"
+      ],
+      [
+        "next",
+        "C",
+        "B"
+      ]
+    ],
+    "options": [
+      "ADFCBE",
+      "ADECBF",
+      "EADCBF"
+    ],
+    "solution": "ADECBF",
+    "hint": "Look for two jobs tied to the dry shelf.",
+    "reason": "Find a dry shelf fourth and put the pots there fifth. The list has to come later, so it goes last. The pan follows the marigolds at once, leaving the wet shelf to mark third."
+  },
+  {
+    "id": 23,
+    "level": "Stretch",
+    "page": 99,
+    "theme": "Opening the Garden",
+    "code": "A089",
+    "title": "One Last Handoff",
+    "scene": "The teams meet for one last wheelbarrow swap.",
+    "question": "Which order gives each team its turn?",
+    "jobs": [
+      "Park the barrow",
+      "Wheel the arrows in",
+      "Deliver the lilies",
+      "Pass the barrow",
+      "Load the arrows",
+      "Set up the arrows"
+    ],
+    "teams": [
+      "Pot",
+      "Sign",
+      "Pot",
+      "Pot",
+      "Sign",
+      "Sign"
+    ],
+    "clues": [
+      "Follow E right away with B.",
+      "Do C before D.",
+      "Follow B right away with F.",
+      "Put D before A.",
+      "Do C, then one other job, then E."
+    ],
+    "rules": [
+      [
+        "next",
+        "E",
+        "B"
+      ],
+      [
+        "before",
+        "C",
+        "D"
+      ],
+      [
+        "next",
+        "B",
+        "F"
+      ],
+      [
+        "before",
+        "D",
+        "A"
+      ],
+      [
+        "gap",
+        "C",
+        "E",
+        1
+      ]
+    ],
+    "options": [
+      "CDEABF",
+      "DCAEBF",
+      "CDEBFA"
+    ],
+    "solution": "CDEBFA",
+    "hint": "Find the only opening between the two loads.",
+    "reason": "Keep the three arrow jobs together. Only one job fits between the lilies and the arrows. The handoff must come before parking, so pass the wheelbarrow in that gap and park it last."
+  },
+  {
+    "id": 24,
+    "level": "Stretch",
+    "page": 103,
+    "theme": "Opening the Garden",
+    "code": "A093",
+    "title": "The First Greeting",
+    "scene": "Two neighbors can already see the garden arch.",
+    "question": "Which order sets the stage for a greeting?",
+    "jobs": [
+      "Set up the easel",
+      "Clear the entrance",
+      "Open the side gate",
+      "Pick up the tools",
+      "Straighten the pots",
+      "Add the welcome sign"
+    ],
+    "teams": [
+      "Sign",
+      "Sign",
+      "Sign",
+      "Pot",
+      "Pot",
+      "Sign"
+    ],
+    "clues": [
+      "Put E before B.",
+      "Do F, then one other job, then B.",
+      "Follow A immediately with F.",
+      "Job B takes the fifth spot.",
+      "Go straight from D to B."
+    ],
+    "rules": [
+      [
+        "before",
+        "E",
+        "B"
+      ],
+      [
+        "gap",
+        "F",
+        "B",
+        1
+      ],
+      [
+        "next",
+        "A",
+        "F"
+      ],
+      [
+        "at",
+        "B",
+        5
+      ],
+      [
+        "next",
+        "D",
+        "B"
+      ]
+    ],
+    "options": [
+      "CAFDBE",
+      "EAFDBC",
+      "CAFEBD"
+    ],
+    "solution": "EAFDBC",
+    "hint": "Work back from the entrance to the easel.",
+    "reason": "The entrance is cleared fifth, right after the tools are picked up. The welcome sign goes up third, right after the easel. Only the first spot is left for the pots before the entrance is cleared."
+  }
+]
